@@ -14,7 +14,7 @@ Kênh TikTok "Tam Linh Vũ Khúc" bắt đầu hoạt động từ ngày [30/09/
 |---|---|---|---|
 | **Giải trí (Entertainment)** | GĐ1 – Điểm Nhãn GĐ2 – Bách Luyện GĐ3 – Hiển Hách | [ ] | [ ] |
 | **Kiến thức và giải mã Lân Sư Rồng (Education)** | GĐ1 – Điểm Nhãn GĐ2 – Bách Luyện | [ ] | [ ] |
-| **Câu chuyện VĐV, HLV, đoàn/CLB (Inspiration)** | GĐ2 – Bách Luyện GĐ3 – Hiển Hách | [ ] | [ ] |
+| **Câu chuyện VĐV, HLV, đoàn/CLB (Inspiration)** | GĐ1 – Điểm Nhãn GĐ2 – Bách Luyện GĐ3 – Hiển Hách | [ ] | [ ] |
 | **Cập nhật thông tin và giải đấu (Promotion)** | Chuẩn bị GĐ1 – Điểm Nhãn GĐ2 – Bách Luyện GĐ3 – Hiển Hách | [ ] | [ ] |
 
 *Bảng X: Triển khai content pillar TikTok.*
@@ -29,7 +29,7 @@ The "Tam Linh Vũ Khúc" TikTok channel was launched on [September 30, 2026], an
 |---|---|---|---|
 | **Entertainment** | Phase 1 – Điểm Nhãn Phase 2 – Bách Luyện Phase 3 – Hiển Hách | [ ] | [ ] |
 | **Lân Sư Rồng Knowledge – Education** | Phase 1 – Điểm Nhãn Phase 2 – Bách Luyện | [ ] | [ ] |
-| **Stories of Athletes, Coaches & Troupes – Inspiration** | Phase 2 – Bách Luyện Phase 3 – Hiển Hách | [ ] | [ ] |
+| **Stories of Athletes, Coaches & Troupes – Inspiration** | Phase 1 – Điểm Nhãn Phase 2 – Bách Luyện Phase 3 – Hiển Hách | [ ] | [ ] |
 | **Project & Tournament Updates – Promotion** | Preparation Phase 1 – Điểm Nhãn Phase 2 – Bách Luyện Phase 3 – Hiển Hách | [ ] | [ ] |
 
 *Table X: Implement the Content pillar TikTok.*
