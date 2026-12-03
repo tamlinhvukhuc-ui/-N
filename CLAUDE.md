@@ -3,6 +3,7 @@
 - Trả lời bằng tiếng Việt.
 - Không dùng chữ "di sản" trong tên các hạng mục nội dung.
 - Máy chạy của mỗi phiên là tạm thời: làm xong phần nào thì commit và push lên GitHub phần đó, để phiên khác và máy khác thấy được.
+- Yêu cầu (03/12/2026): xong mỗi lệnh thì tự động commit và push thẳng lên nhánh `main` của kho tổng này, không cần hỏi lại. Việc sửa trực tiếp trên Google Drive (Docs, Sheets) thì ghi lại nội dung đã sửa vào `docs/nhat-ky/` rồi push.
 - Trước khi bắt đầu, chạy `git pull` để lấy thay đổi từ các phiên khác.
 - Tài liệu, ghi chú để trong `docs/`; mã nguồn để trong `src/`.
 
