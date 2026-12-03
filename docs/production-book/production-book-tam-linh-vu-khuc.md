@@ -599,7 +599,7 @@ Mô hình của Charles Osgood và Wilbur Schramm xem giao tiếp là một vòn
 
 ### 2.3.1. Mô hình Mức độ quan trọng của các bên liên quan (Stakeholder Salience Model)
 
-Mô hình của Mitchell, Agle và Wood (1997) xếp ưu tiên các bên liên quan theo ba thuộc tính: Quyền lực (khả năng gây ảnh hưởng), Tính chính danh (sự phù hợp của yêu cầu, hành động) và Tính cấp bách (nhu cầu cần được chú ý ngay). Bên có cả ba thuộc tính là Trọng yếu (Definitive); có hai thuộc tính là Kỳ vọng (Dominant, Dependent, Dangerous); có một thuộc tính là Tiềm ẩn (Dormant, Discretionary, Demanding). Kết quả áp dụng cho dự án được trình bày tại Bảng 3.11, mục 3.4.
+Mô hình của Mitchell, Agle và Wood (1997) xếp ưu tiên các bên liên quan theo ba thuộc tính: Quyền lực (khả năng gây ảnh hưởng), Tính chính danh (sự phù hợp của yêu cầu, hành động) và Tính cấp bách (nhu cầu cần được chú ý ngay). Bên có cả ba thuộc tính là Trọng yếu (Definitive); có hai thuộc tính là Kỳ vọng (Dominant, Dependent, Dangerous); có một thuộc tính là Tiềm ẩn (Dormant, Discretionary, Demanding). Kết quả áp dụng cho dự án được trình bày tại Bảng 3.12, mục 3.4.
 
 ### 2.3.2. Mô hình Hệ thống các cấp độ tác động (Hierarchy of Effects Model)
 
@@ -784,33 +784,52 @@ Phỏng vấn và khảo sát gặp nhau ở một điểm: người làm nghề
 
 ### 3.2.3. Đối tượng mục tiêu
 
-Đối tượng mục tiêu chính là cộng đồng Lân Sư Rồng: vận động viên, huấn luyện viên, nghệ nhân chế tác và các đoàn, CLB. Đây là nhóm có câu chuyện cần được kể, nhóm dự án muốn tôn vinh, và nhóm trực tiếp tham gia giải đấu.
+Tam Linh Vũ Khúc hướng đến hai nhóm. Nhóm thứ nhất là cộng đồng Lân Sư Rồng tại Hà Nội và các tỉnh phía Bắc: những người tập luyện, huấn luyện, chế tác và giữ cho các đoàn hoạt động quanh năm, nhưng ít được nhìn thấy ngoài mùa lễ hội. Nhóm thứ hai là người trẻ, nhất là Gen Z và Gen Alpha, những người có thiện cảm với bộ môn nhưng mới chỉ gặp nó qua vài màn múa dịp Trung Thu, Tết. Dựa trên định hướng chiến lược của chiến dịch, nhóm nghiên cứu chia đối tượng thành hai nhóm: đối tượng mục tiêu (chính) và đối tượng tiềm năng (thứ cấp).
 
-| Hạng mục | Cộng đồng Lân Sư Rồng |
+| **ĐỐI TƯỢNG MỤC TIÊU** | **Cộng đồng Lân Sư Rồng** |
 |---|---|
-| Nhân khẩu học | Vận động viên chủ yếu 15–30 tuổi; huấn luyện viên, trưởng đoàn, nghệ nhân phần lớn ở độ tuổi trung niên; các đoàn, CLB tại Hà Nội và các tỉnh phía Bắc; CLB sinh viên như FCOC |
-| Địa lý | Hà Nội và các tỉnh phía Bắc; mở rộng đến các đoàn miền Trung, miền Nam qua giải mở rộng |
-| Hành vi | Tập luyện quanh năm, cao điểm trước Tết và Trung Thu; biểu diễn, thi đấu theo mùa; theo dõi và chia sẻ thông tin qua fanpage của đoàn và các nhóm Facebook cộng đồng |
-| Nhu cầu | Được ghi nhận như vận động viên, nghệ sĩ; có sân chơi thi đấu gần, bài bản; có nguồn thu và hoạt động ổn định quanh năm; có lớp kế thừa |
-| Sự thật (truth) | Họ khổ luyện quanh năm, chịu chấn thương, nhưng chỉ được nhìn thấy trong vài ngày lễ |
-| Mâu thuẫn (tension) | Họ muốn được công nhận như vận động viên, nhưng xã hội vẫn gắn họ với hình ảnh "đoàn múa dạo ngày Tết" và định kiến "lông bông" |
-| Insight | Người làm nghề không thiếu sân khấu ngày hội. Cái họ thiếu là sự thấu hiểu với những năm tháng tập luyện phía sau, và một sân chơi để được công nhận như vận động viên thực thụ |
+| **NHÂN KHẨU HỌC** | |
+| Độ tuổi | Vận động viên khoảng 10–30 tuổi, tập trung ở nhóm 15–30; huấn luyện viên, trưởng đoàn, nghệ nhân chế tác phần lớn ở độ tuổi trung niên |
+| Giới tính | Nam và nữ |
+| Khu vực | Hà Nội và các tỉnh phía Bắc; mở rộng đến các đoàn miền Trung, miền Nam qua giải mở rộng |
+| Nghề nghiệp, vai trò | Vận động viên, nhạc công, huấn luyện viên, trưởng đoàn của các đoàn, võ đường, CLB Lân Sư Rồng; nghệ nhân chế tác đầu lân; CLB sinh viên như FPTU Cóc Gia Đường Club (FCOC) |
+| Mối quan tâm | (1) Kỹ thuật, thi đấu, biểu diễn: Tam bái, Hình pháp, vật bốc, Mai Hoa Thung, sự đồng bộ của đội Rồng.<br>(2) Sự ghi nhận dành cho người làm nghề, niềm tự hào về màu cờ sắc áo của đoàn. |
+| Hành vi | (1) Tập luyện quanh năm, cao điểm trước Tết và Trung Thu; đi biểu diễn, thi đấu theo mùa.<br>(2) Chủ động chia sẻ video tập luyện, biểu diễn trên Facebook, TikTok.<br>(3) Theo dõi giải đấu và các đoàn khác qua fanpage của đoàn và các nhóm Facebook cộng đồng. |
+| **INSIGHT** | |
+| Sự thật (Truth) | Họ khổ luyện quanh năm: một chiếc đầu lân nặng khoảng 5 kg, vận động viên cần ít nhất 2 năm để diễn suôn sẻ một bài Mai Hoa Thung, chấn thương là chuyện khó tránh. Niềm tự hào của họ đến từ khoảnh khắc làm chủ được một kỹ thuật khó, không chỉ từ tiếng vỗ tay. |
+| Mâu thuẫn (Tension) | Họ muốn được nhìn nhận như vận động viên, nghệ sĩ thực thụ, nhưng công chúng chỉ thấy họ vài ngày trong năm và vẫn gắn bộ môn với hình ảnh "đoàn múa dạo ngày Tết", với định kiến "lông bông". Các giải lớn tập trung ở miền Nam, miền Trung; phía Bắc, nhất là môi trường đại học, thiếu sân chơi thi đấu. Nhiều CLB thưa thành viên, lớp kế thừa ngần ngại vì chấn thương và thu nhập không ổn định. |
+| Động lực (Motivation) | Họ muốn có một sân chơi thi đấu bài bản ngay tại khu vực của mình để khẳng định vị thế của bộ môn và của đoàn. Ban chuyên môn FCOC chia sẻ kỳ vọng về một giải đấu chuyên nghiệp dành cho sinh viên ngay tại trường. Khi được ghi nhận, họ sẵn sàng mở cửa sân tập, xưởng chế tác để kể câu chuyện của mình. |
 
 *Bảng 3.6. Phân tích đối tượng mục tiêu chính*
 
 ### 3.2.4. Đối tượng tiềm năng
 
-Đối tượng tiềm năng là những nhóm chưa gắn bó với bộ môn nhưng có thể trở thành khán giả, người ủng hộ hoặc lớp kế thừa. Khi các nhóm này hiểu và trân trọng, người làm nghề có thêm động lực và nguồn lực.
-
-| Nhóm | Đặc điểm | Insight | Vai trò với dự án |
-|---|---|---|---|
-| Người hâm mộ Lân Sư Rồng | Theo dõi fanpage các đoàn, xem giải; đã có kết nối với bộ môn | Muốn xem các đoàn thi đấu ngoài mùa lễ hội và hiểu thêm về luật, kỹ thuật | Khán giả trung thành của giải; người chia sẻ nội dung |
-| Học sinh, sinh viên Gen Z – Gen Alpha | 15–22 tuổi; dùng TikTok nhiều nhất; tiếp cận văn hóa qua video ngắn; thích video cinematic và phim tài liệu ngắn | Không thờ ơ với Lân Sư Rồng, chỉ chưa từng gặp bộ môn ngoài mùa lễ hội và trong định dạng quen thuộc của mình | Khán giả nội dung số; người tham gia Tam Linh Kỳ Nguyện và cổ vũ tại giải; lớp kế thừa tiềm năng |
-| Sinh viên Trường ĐH FPT Hà Nội | Đã quen các giải Vovinam, Taekwondo trong trường; dễ tiếp cận qua sự kiện tại campus | Có sẵn văn hóa cổ vũ thể thao nhưng chưa có giải Lân Sư Rồng nào trong trường | Khán giả trực tiếp, tình nguyện viên, nhân sự Ban Tổ chức |
-| Gia đình vận động viên, cộng đồng yêu văn hóa | Phụ huynh, người lớn tuổi; nhiều người lo ngại về an toàn và tương lai nghề | Định kiến "lông bông" giảm khi thấy bộ môn có kỷ luật, có giải thưởng, có ghi nhận | Người ủng hộ để vận động viên trẻ gắn bó lâu dài |
-| Doanh nghiệp, nhà tài trợ | Doanh nghiệp truyền thông, giáo dục muốn tiếp cận người trẻ | Cần một sự kiện có quy mô và hình ảnh rõ ràng để gắn thương hiệu | Nguồn lực tài chính cho giải và các đoàn |
+| **ĐỐI TƯỢNG TIỀM NĂNG** | **Người trẻ Gen Z – Gen Alpha** |
+|---|---|
+| **NHÂN KHẨU HỌC** | |
+| Độ tuổi | 16–30 tuổi |
+| Giới tính | Nam và nữ |
+| Khu vực | Hà Nội và các khu vực lân cận |
+| Học vấn, nghề nghiệp | Chủ yếu là học sinh THPT và sinh viên, trong đó có sinh viên, cán bộ, giảng viên Trường Đại học FPT Hà Nội |
+| Mối quan tâm | (1) Văn hóa, giải trí, video ngắn và trải nghiệm trực tiếp.<br>(2) Hình ảnh hiện đại: 49,8% hứng thú với video cinematic, 31,7% với phim tài liệu ngắn; 43,7% muốn kết hợp truyền thống và hiện đại.<br>(3) Câu chuyện con người: khi được hỏi muốn thấy gì, người trẻ nhắc đến "nỗ lực thầm lặng", "cái đẹp sau cánh gà". |
+| Hành vi | (1) Tiếp cận nội dung chủ yếu qua TikTok, Facebook.<br>(2) Lướt nhanh, chỉ dừng lại ở nội dung hấp dẫn, có câu chuyện.<br>(3) Gặp Lân Sư Rồng chủ yếu theo mùa: 73,2% liên tưởng bộ môn với Trung Thu, 36,2% với lễ hội truyền thống, 27,2% với Tết.<br>(4) Sẵn sàng tham gia nếu có hoạt động phù hợp: 45,2% "có thể tham gia", 21,5% "rất sẵn sàng" tham gia giải đấu hoặc sự kiện Lân Sư Rồng; 46,2% chọn hoạt động trải nghiệm là yếu tố kết nối. |
+| Tâm lý | (1) Cởi mở với trải nghiệm văn hóa nhưng hiểu biết về bộ môn còn hạn chế.<br>(2) Xếp Lân Sư Rồng vào văn hóa lễ hội (42%) hoặc nghệ thuật dân gian (38,8%); chỉ 7,1% xem đây là môn thể thao có hệ thống thi đấu.<br>(3) Không có thái độ tiêu cực, rào cản nằm ở cơ hội tiếp xúc: 42,9% cho rằng "chưa có nhiều hoạt động trải nghiệm", 18,8% thấy nội dung khó tiếp cận. |
+| **INSIGHT** | "Tôi không thờ ơ với Lân Sư Rồng, chỉ là tôi mới thấy nó vài ngày dịp Trung Thu, Tết. Nếu được biết câu chuyện của những người tập luyện phía sau, được tận mắt xem họ thi đấu, tôi sẵn sàng đến cổ vũ." |
 
 *Bảng 3.7. Phân tích đối tượng tiềm năng*
+
+Ngoài người trẻ, dự án còn tính đến các nhóm có vai trò hỗ trợ:
+
+| Nhóm | Vai trò với dự án |
+|---|---|
+| Người hâm mộ Lân Sư Rồng | Khán giả trung thành của giải; người chia sẻ nội dung |
+| Sinh viên Trường ĐH FPT Hà Nội | Khán giả trực tiếp, tình nguyện viên, nhân sự Ban Tổ chức; đã quen văn hóa cổ vũ qua các giải Vovinam, Taekwondo trong trường |
+| Gia đình vận động viên | Người ủng hộ để vận động viên trẻ gắn bó lâu dài |
+| Doanh nghiệp, nhà tài trợ | Nguồn lực tài chính cho giải và các đoàn |
+
+*Bảng 3.8. Các nhóm hỗ trợ khác*
+
+**[CẦN XÁC NHẬN DỮ LIỆU]** Độ tuổi đối tượng tiềm năng theo chiến lược là 16–30, nhưng mẫu khảo sát chủ yếu 15–18 tuổi (92,4%) và 94,2% là học sinh THPT. Các tỷ lệ trong bảng phản ánh nhóm học sinh nhiều hơn nhóm sinh viên, người đi làm.
 
 ### 3.2.5. Chân dung đối tượng
 
@@ -825,7 +844,7 @@ Các persona dưới đây là hình mẫu giả định xây dựng từ dữ l
 | Kênh tiếp cận | Fanpage đoàn, nhóm cộng đồng Lân Sư Rồng, TikTok | Facebook, nhóm Zalo/Facebook các đoàn, quan hệ trực tiếp | TikTok, Facebook Reels, sự kiện tại trường |
 | Thông điệp chạm tới | "Công sức của bạn xứng đáng được nhìn thấy" | "Những năm tháng giữ nghề của anh được tôn vinh" | "Phía sau màn múa là cả một hành trình khổ luyện" |
 
-*Bảng 3.8. Chân dung đối tượng (persona minh họa)*
+*Bảng 3.9. Chân dung đối tượng (persona minh họa)*
 
 ## 3.3. Phân tích kênh truyền thông
 
@@ -840,7 +859,7 @@ Việc chọn kênh dựa trên ba căn cứ: nơi cộng đồng Lân Sư Rồn
 | Nhóm cộng đồng các đoàn tham gia giải | Kênh nội bộ cộng đồng | Cần nơi thông báo chính thức, thảo luận và hỗ trợ truyền thông cho các đoàn | Thông báo giải, chia sẻ của các đoàn, thảo luận chuyên môn | Cần người vận hành lâu dài sau dự án |
 | Kênh hỗ trợ: fanpage FCOC, các đoàn Lân Sư Rồng, đơn vị bảo trợ truyền thông (Giải Trí Văn Hóa, YOUTH+), đại sứ, kênh Đoàn Thanh niên, PDP và nhà trường | Khuếch đại | Có sẵn tệp người theo dõi phù hợp | Chia sẻ lại nội dung chính, bài giới thiệu riêng | Không kiểm soát được lịch đăng |
 
-*Bảng 3.9. Phân tích kênh truyền thông online*
+*Bảng 3.10. Phân tích kênh truyền thông online*
 
 Facebook được chọn làm kênh chính vì đối tượng chính (cộng đồng Lân Sư Rồng) đang hoạt động ở đây, và fanpage sẽ được bàn giao cho thầy Trần Quân vận hành sau dự án. TikTok là kênh vệ tinh để đưa nội dung ra khỏi cộng đồng sẵn có, tới đối tượng tiềm năng.
 
@@ -854,7 +873,7 @@ Facebook được chọn làm kênh chính vì đối tượng chính (cộng đ
 | Sinh hoạt các CLB trong trường | Sinh viên | Tiếp cận sinh viên ngoài cộng đồng Lân Sư Rồng với chi phí thấp | Giới thiệu giải, kêu gọi cổ vũ, tuyển tình nguyện viên |
 | Ấn phẩm in tại sự kiện | Khán giả trực tiếp | Tăng nhận diện tại điểm chạm | Standee, banner, cờ cổ vũ trao cho các đoàn |
 
-*Bảng 3.10. Phân tích kênh truyền thông offline*
+*Bảng 3.11. Phân tích kênh truyền thông offline*
 
 ## 3.4. Phân tích các bên liên quan
 
@@ -872,7 +891,7 @@ Nhóm áp dụng mô hình Stakeholder Salience (mục 2.3.1). Bên có cả ba 
 | Liên đoàn Lân Sư Rồng Việt Nam | Cao | Cao | Thấp | Chi phối (dominant) | Đã gửi hồ sơ đề xuất bảo trợ; do tổ chức có biến động nội bộ, nhóm chuyển sang mời cố vấn cá nhân và Đoàn Tứ Kỳ bảo trợ chuyên môn **[CẦN XÁC NHẬN DỮ LIỆU: cách diễn đạt về tình trạng Liên đoàn]** |
 | Sinh viên, khán giả | Thấp | Trung bình | Thấp | Tùy ý (discretionary) | Tiếp cận qua kênh truyền thông, booth và giải đấu |
 
-*Bảng 3.11. Phân tích các bên liên quan theo mô hình Stakeholder Salience*
+*Bảng 3.12. Phân tích các bên liên quan theo mô hình Stakeholder Salience*
 
 Dự án phụ thuộc lớn vào hai bên then chốt: FCOC (chuyên môn) và Đoàn Thanh niên, PDP (pháp lý, tổ chức). Nhóm vì vậy giữ liên lạc thường xuyên và chuẩn bị hồ sơ đầy đủ cho hai bên này. Trường hợp đề xuất bảo trợ với Liên đoàn cho thấy rủi ro khi dựa vào một đơn vị bảo trợ duy nhất; nhóm đã có phương án thay thế trước khi phải dùng đến.
 
@@ -887,7 +906,7 @@ Tam Linh Vũ Khúc không có đối thủ thương mại theo nghĩa thông th�
 | Liên hoan Lân, Sư, Rồng quốc tế Quy Nhơn – Gia Lai (8/2026) | Gắn với Năm Du lịch quốc gia; lễ hội đường phố thu hút công chúng | Thiên về quảng bá du lịch hơn tôn vinh người làm nghề | Kết hợp thi đấu và hoạt động cộng đồng để thu hút khán giả |
 | 1 Kiếp 2 Vibe (ĐH FPT Cần Thơ) | Khai thác hành trình khổ luyện phía sau múa lân | Phạm vi phía Nam; chủ yếu là nội dung truyền thông | Câu chuyện người tập có sức chạm; Tam Linh Vũ Khúc bổ sung giải đấu thật và tôn vinh cả nghệ nhân chế tác |
 
-*Bảng 3.12. Phân tích đối thủ cạnh tranh trực tiếp*
+*Bảng 3.13. Phân tích đối thủ cạnh tranh trực tiếp*
 
 | Đối thủ | Điểm mạnh | Hạn chế | Bài học cho Tam Linh Vũ Khúc |
 |---|---|---|---|
@@ -896,7 +915,7 @@ Tam Linh Vũ Khúc không có đối thủ thương mại theo nghĩa thông th�
 | Kỳ mộng dân gian (Học viện Báo chí và Tuyên truyền, 2026) | Dùng LED mapping kể lại truyện dân gian | Chi phí công nghệ cao | Ngôn ngữ thị giác hiện đại thu hút người trẻ, nhưng cần cân đối ngân sách |
 | FPT Tích Tịch Tình Tang 2026 | Cuộc thi nhạc cụ dân tộc toàn quốc của ĐH FPT; giải thưởng lớn; có sẵn hệ thống truyền thông của trường | Tập trung vào âm nhạc, không chạm tới Lân Sư Rồng | Cạnh tranh sự chú ý của sinh viên FPT cùng thời điểm; cần lịch truyền thông riêng, tránh trùng |
 
-*Bảng 3.13. Phân tích đối thủ cạnh tranh gián tiếp*
+*Bảng 3.14. Phân tích đối thủ cạnh tranh gián tiếp*
 
 **Điểm khác biệt của Tam Linh Vũ Khúc.**
 
@@ -906,7 +925,7 @@ Tam Linh Vũ Khúc không có đối thủ thương mại theo nghĩa thông th�
 | Tôn vinh cả "sàn đấu" lẫn "xưởng nghề" | Vận động viên, huấn luyện viên và nghệ nhân chế tác cùng được kể |
 | Một giải đấu thật trong trường đại học phía Bắc | Tạo sân chơi ở nơi các giải lớn chưa vươn tới |
 
-*Bảng 3.14. Điểm khác biệt của Tam Linh Vũ Khúc so với các đối thủ*
+*Bảng 3.15. Điểm khác biệt của Tam Linh Vũ Khúc so với các đối thủ*
 
 ---
 
