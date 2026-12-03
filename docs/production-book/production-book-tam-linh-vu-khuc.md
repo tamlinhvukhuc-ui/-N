@@ -873,6 +873,22 @@ Việc chọn kênh dựa trên ba căn cứ: nơi cộng đồng Lân Sư Rồn
 
 ### 3.3.1. Kênh truyền thông online
 
+#### 3.3.1.1. Facebook
+
+Theo **DataReportal (Digital 2026: Vietnam)**, Việt Nam có 79,0 triệu danh tính mạng xã hội. Riêng Facebook có khoảng **88,5 triệu tài khoản** tại Việt Nam tính đến tháng 5/2026 (**NapoleonCat**). Con số này đếm tài khoản, không đếm người, nên chỉ dùng như chỉ báo quy mô nền tảng.
+
+Với Tam Linh Vũ Khúc, Facebook là nơi cộng đồng Lân Sư Rồng đang sinh hoạt: các đoàn, CLB vận hành fanpage riêng, trao đổi qua các nhóm cộng đồng và theo dõi giải đấu tại đây. Nền tảng hỗ trợ nhiều định dạng, từ bài viết dài, album ảnh đến livestream và công chiếu video, phù hợp để kể câu chuyện người làm nghề và cập nhật giải trực tiếp. Fanpage cũng sẽ được bàn giao cho thầy Trần Quân vận hành sau dự án, nên đây là kênh có giá trị lâu dài nhất.
+
+#### 3.3.1.2. TikTok
+
+TikTok là nền tảng tăng trưởng nhanh tại Việt Nam, đặc biệt với người trẻ. Nền tảng có khoảng **70 triệu người dùng hằng tháng** (**Tuoi Tre News**, 10/2025) và mức sử dụng hằng tuần đạt **82%** năm 2026 (**Q&Me**). Trong khảo sát của nhóm, **73,7%** người trả lời cho biết TikTok là nền tảng họ dùng nhiều nhất.
+
+Thế mạnh của TikTok nằm ở video dọc ngắn, nhịp nhanh, tạo cảm xúc ngay trong vài giây đầu. Thuật toán đề xuất theo hành vi và sở thích giúp nội dung đến được với người chưa theo dõi kênh, điều Facebook khó làm với Gen Z. Với Lân Sư Rồng, tiếng trống, động tác bay nhảy và góc quay POV vốn hợp với định dạng này. Thách thức là kiến thức chuyên môn phải được rút gọn mà không mất chiều sâu, nên dự án dùng TikTok làm kênh vệ tinh, đưa người xem từ video ngắn về fanpage và giải đấu.
+
+#### 3.3.1.3. Nhóm cộng đồng và các kênh hỗ trợ
+
+Nhóm cộng đồng các đoàn tham gia giải là nơi thông báo chính thức và để các đoàn trò chuyện với nhau. Các kênh hỗ trợ gồm fanpage FCOC, fanpage các đoàn, đơn vị bảo trợ truyền thông, đại sứ và kênh của nhà trường, giúp khuếch đại nội dung tới những tệp người theo dõi có sẵn.
+
 | Kênh | Vai trò | Căn cứ lựa chọn | Nội dung phù hợp | Hạn chế |
 |---|---|---|---|---|
 | Fanpage Facebook Tam Linh Vũ Khúc | Kênh chính | Quy mô nền tảng lớn tại Việt Nam; các đoàn Lân Sư Rồng đã hoạt động sẵn qua fanpage và nhóm cộng đồng | Bài dài, album ảnh, công bố hoạt động, live update giải, công chiếu phim | Tiếp cận tự nhiên thấp với Gen Z; phụ thuộc thuật toán |
@@ -882,9 +898,19 @@ Việc chọn kênh dựa trên ba căn cứ: nơi cộng đồng Lân Sư Rồn
 
 *Bảng 3.11. Phân tích kênh truyền thông online*
 
-Facebook được chọn làm kênh chính vì đối tượng chính (cộng đồng Lân Sư Rồng) đang hoạt động ở đây, và fanpage sẽ được bàn giao cho thầy Trần Quân vận hành sau dự án. TikTok là kênh vệ tinh để đưa nội dung ra khỏi cộng đồng sẵn có, tới đối tượng tiềm năng.
-
 ### 3.3.2. Kênh truyền thông offline
+
+#### 3.3.2.1. Sự kiện và trải nghiệm trực tiếp
+
+Lân Sư Rồng là bộ môn cần được xem tận mắt: tiếng trống, độ cao của cọc, sự đồng bộ của cả đội Rồng khó truyền tải trọn vẹn qua màn hình. Xu hướng 2025–2026 cho thấy sức hút của giải đấu trực tiếp, khi Giải Vô địch các đội mạnh toàn quốc lần thứ II lấp kín quảng trường sức chứa 30 nghìn người. Khảo sát của nhóm cũng chỉ ra rào cản lớn nhất với người trẻ không phải thái độ mà là cơ hội tiếp xúc: 42,9% cho rằng "chưa có nhiều hoạt động trải nghiệm", 46,2% chọn hoạt động trải nghiệm là yếu tố giúp họ gắn kết với bộ môn, và 66,7% sẵn sàng hoặc có thể tham gia một sự kiện Lân Sư Rồng.
+
+Vì vậy, tổ chức sự kiện là cách phù hợp để đưa người trẻ đến gần người làm nghề, đồng thời trao cho các đoàn một sân chơi để được nhìn nhận như vận động viên. Giải "Thiên Linh Tranh Vũ" đáp ứng cả hai nhu cầu này, đúng với kỳ vọng của Ban chuyên môn FCOC về một giải đấu chuyên nghiệp ngay tại trường.
+
+#### 3.3.2.2. Các kênh offline khác
+
+| **Giới thiệu tại CLB (Club Tour)** | **Booth trải nghiệm** |
+|---|---|
+| Giới thiệu tại CLB là hoạt động truyền miệng trực tiếp tại buổi sinh hoạt của các CLB trong trường, nơi sinh viên, đối tượng tiềm năng của dự án, tập trung đông. Qua các buổi giới thiệu ngắn, nhóm có thể trò chuyện trực tiếp, trả lời câu hỏi và mời sinh viên đến cổ vũ, làm tình nguyện viên cho giải, với chi phí thấp. | Booth đặt tại sảnh các tòa nhà Trường ĐH FPT Hà Nội, nơi sinh viên đi qua hằng ngày giữa các ca học. Đây là điểm chạm nhẹ: ai cũng có thể dừng lại vài phút, xem ấn phẩm, viết một lời chúc gửi các đoàn. Lời chúc được in lên cờ cổ vũ trao cho các đoàn tại lễ khai mạc, nối người trẻ với người làm nghề bằng một sản phẩm cụ thể. |
 
 | Kênh | Đối tượng | Căn cứ lựa chọn | Ứng dụng trong dự án |
 |---|---|---|---|
