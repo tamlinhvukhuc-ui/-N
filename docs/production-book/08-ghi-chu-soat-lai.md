@@ -92,7 +92,7 @@ Mức ưu tiên:
 | 6.3 | "Livestream giải Vô địch các đội mạnh 2026 thu hút hàng chục nghìn lượt xem đồng thời" | 2.2 (PESTEL) | Bổ sung nguồn | B |
 | 6.4 | Thông tin các giải 2025–2026 (Đà Lạt, Nam Sư Quốc tế, Đại hội Thể thao toàn quốc lần thứ X) | 1.1, 3.1 | Bổ sung nguồn báo chí | B |
 | 6.5 | Tiết mục của FTIC và Blazie trong mô hình U&G | 2.3 | Đối chiếu agenda thực tế | C |
-| 6.6 | Đối thủ cạnh tranh: (1) bổ sung thông tin "Vũ Sư Phách" (đơn vị thực hiện, kênh, thời gian, kết quả); (2) thông tin công khai của "1 Kiếp 2 Vibe"; (3) số đội giải Hưng Yên 2026 (14 hay 19); (4) FINAL REPORT ghi "Giải Lân Sư Rồng quốc tế TP.HCM 4/2026, 15 đoàn" thực ra là Giải Nam Sư quốc tế, khác Cúp Chợ Lớn HTV; (5) FINAL REPORT mục SWOT viết phía Bắc "thiếu sân chơi thi đấu chuyên nghiệp", trong khi Bắc Ninh (6/2026) và Hưng Yên (2024–2026) đã có giải | 1.1, 2.2, 2.4 (SWOT), 2.5 (STP), 3.5 | Bổ sung, chỉnh câu chữ | A |
+| 6.6 | Đối thủ cạnh tranh: (1) số người theo dõi hiện tại các kênh của "Xin Chào Việt Nam"; (2) thông tin công khai của "1 Kiếp 2 Vibe"; (3) số đội giải Hưng Yên 2026 (14 hay 19); (4) FINAL REPORT ghi "Giải Lân Sư Rồng quốc tế TP.HCM 4/2026, 15 đoàn" thực ra là Giải Nam Sư quốc tế, khác Cúp Chợ Lớn HTV; (5) FINAL REPORT mục SWOT viết phía Bắc "thiếu sân chơi thi đấu chuyên nghiệp", trong khi Bắc Ninh (6/2026) và Hưng Yên (2024–2026) đã có giải | 1.1, 2.2, 2.4 (SWOT), 2.5 (STP), 3.5 | Bổ sung, chỉnh câu chữ | A |
 
 ## 7. Chương 7 và hình ảnh
 
