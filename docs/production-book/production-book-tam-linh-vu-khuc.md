@@ -2612,6 +2612,7 @@ Mức ưu tiên:
 | 5.4 | Ngày phỏng vấn FCOC: 26/5 hay 27/5 | 3.2.2 | Xác nhận | C |
 | 5.5 | Cỡ mẫu và thời gian thu khảo sát định lượng; nội dung câu Q15–Q17; tên giải đấu quan sát tháng 6/2026 | 3.2.2 | Bổ sung | B |
 | 5.6 | Ngày ký duyệt của giảng viên hướng dẫn và Hội đồng | Trang đầu | Bổ sung | C |
+| 5.7 | Hai persona dùng tên thật (anh Nguyễn Thanh Tú, anh Phùng Đăng Trung); hôn nhân, học vấn, tính cách, lối sống là thông tin minh họa do người biên soạn viết | 3.2.5 | Nhờ hai anh xem lại, sửa cho đúng và đồng ý trước khi dùng tên, ảnh | A |
 
 ## 6. Trích dẫn và nội dung lý thuyết
 
