@@ -63,6 +63,7 @@ GRA497_G23 · Fall 2026 · Trường Đại học FPT Hà Nội
 ## MỤC LỤC
 
 **CHƯƠNG 01. GIỚI THIỆU**
+
 - 1.1. Giới thiệu dự án – Tam Linh Vũ Khúc
 - 1.2. Lý do lựa chọn dự án
 - 1.3. Tổng quan dự án
@@ -75,6 +76,7 @@ GRA497_G23 · Fall 2026 · Trường Đại học FPT Hà Nội
 - 1.7. Cấu trúc của Production Book
 
 **CHƯƠNG 02. KHUNG LÝ THUYẾT VỀ LÂN SƯ RỒNG VÀ TRUYỀN THÔNG VỀ LÂN SƯ RỒNG**
+
 - 2.1. Khung lý thuyết về Lân Sư Rồng và truyền thông về Lân Sư Rồng
   - 2.1.1. Tổng quan về Lân Sư Rồng
   - 2.1.2. Giá trị văn hóa – xã hội của Lân Sư Rồng
@@ -84,6 +86,7 @@ GRA497_G23 · Fall 2026 · Trường Đại học FPT Hà Nội
 - 2.3. Các lý thuyết truyền thông khác
 
 **CHƯƠNG 03. NGHIÊN CỨU VÀ PHÂN TÍCH**
+
 - 3.1. Xu hướng truyền thông liên quan đến Lân Sư Rồng
 - 3.2. Nghiên cứu đối tượng mục tiêu
   - 3.2.1. Nghiên cứu thứ cấp
@@ -98,6 +101,7 @@ GRA497_G23 · Fall 2026 · Trường Đại học FPT Hà Nội
 - 3.5. Phân tích đối thủ cạnh tranh
 
 **CHƯƠNG 04. PHÁT TRIỂN CHIẾN LƯỢC**
+
 - 4.1. Tổng quan kế hoạch tổng thể
 - 4.2. Mục đích và mục tiêu
   - 4.2.1. Mục đích
@@ -119,6 +123,7 @@ GRA497_G23 · Fall 2026 · Trường Đại học FPT Hà Nội
 - 4.9. Tổng ngân sách dự kiến
 
 **CHƯƠNG 05. TIỀN KỲ VÀ SẢN XUẤT**
+
 - 5.1. Định hướng nội dung và trụ cột nội dung
   - 5.1.1. Định hướng nội dung
   - 5.1.2. Trụ cột nội dung
@@ -153,6 +158,7 @@ GRA497_G23 · Fall 2026 · Trường Đại học FPT Hà Nội
   - 5.6.5. Truyền thông trả phí (Paid Media)
 
 **CHƯƠNG 06. TRIỂN KHAI**
+
 - 6.1. Tiến độ triển khai thực tế
 - 6.2. Triển khai hoạt động truyền thông offline
   - 6.2.1. Giải Lân Sư Rồng "Thiên Linh Tranh Vũ"
@@ -173,6 +179,7 @@ GRA497_G23 · Fall 2026 · Trường Đại học FPT Hà Nội
 - 6.5. Tổng chi phí chiến dịch
 
 **CHƯƠNG 07. HẬU KỲ VÀ ĐÁNH GIÁ**
+
 - 7.1. Hiệu quả truyền thông tổng thể
 - 7.2. Đánh giá kết quả so với mục tiêu
 - 7.3. Khảo sát sau chiến dịch

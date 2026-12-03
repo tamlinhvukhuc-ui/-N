@@ -3,6 +3,7 @@
 Danh sách dưới đây tổng hợp những điểm chưa rõ ràng, thiếu căn cứ hoặc mâu thuẫn giữa các nguồn, để nhóm tự kiểm tra trước khi hoàn thiện bản cuối. Trong thân bài, các điểm này được đánh dấu **[CẦN XÁC NHẬN DỮ LIỆU]**.
 
 Mức ưu tiên:
+
 - **A**: ảnh hưởng đến kết luận hoặc số liệu chính, cần xử lý trước khi nộp.
 - **B**: cần bổ sung để bản cuối đầy đủ.
 - **C**: chi tiết nhỏ, chuẩn hóa tên gọi, trích dẫn.
