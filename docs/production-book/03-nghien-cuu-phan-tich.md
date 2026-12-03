@@ -4,7 +4,20 @@ Chương này trình bày những gì nhóm tìm hiểu trước khi lập kế 
 
 ## 3.1. Xu hướng truyền thông liên quan đến Lân Sư Rồng
 
-Nhóm theo dõi báo chí, mạng xã hội và các dự án sinh viên trong giai đoạn 2025–2026, rút ra năm xu hướng:
+Những năm gần đây, Lân Sư Rồng xuất hiện ngày càng nhiều trên các sân đấu chuyên nghiệp. Tiêu biểu là Giải Vô địch các đội mạnh Lân Sư Rồng toàn quốc lần thứ II (8–10/4/2026, Quảng trường Lâm Viên, Đà Lạt) với 16 đoàn tham dự, tăng 6 đoàn so với lần đầu, thu hút khán giả kín quảng trường sức chứa 30 nghìn người. Bộ môn đang có thêm chỗ đứng trên sàn thi đấu, bên cạnh sân khấu lễ hội.
+
+| **Trên môi trường số,** | **Trong xu hướng chuyên nghiệp hóa,** |
+|---|---|
+| video Lân Sư Rồng lan truyền mạnh trên TikTok, Reels mỗi dịp Tết, Trung Thu, rồi gần như biến mất khi mùa lễ hội qua đi. | Lân Sư Rồng lần đầu có mặt tại Đại hội Thể thao toàn quốc lần thứ X **[CẦN XÁC NHẬN DỮ LIỆU: nguồn báo chí]**, nhưng phần lớn công chúng vẫn chỉ biết đến bộ môn qua lễ hội. |
+
+> **Thách thức lớn với người làm nghề:**
+> *Làm sao để công chúng nhìn thấy những năm khổ luyện phía sau vài phút trình diễn, và nhớ đến bộ môn cả khi mùa lễ hội đã qua?*
+
+| **Anh Nguyễn Sỹ Long, Trưởng ban Chuyên môn CLB FPTU Cóc Gia Đường (FCOC), chia sẻ:** | **Thực tế trên các nền tảng số,** |
+|---|---|
+| Theo anh, Lân Sư Rồng vừa là nghệ thuật vừa là thể thao, nên chấn thương là điều khó tránh. Anh từng gặp nhiều chấn thương, nặng nhất là trẹo chân khi biểu diễn một động tác khó. Anh không nản mà coi đó là bài học để cẩn trọng hơn ở những buổi diễn sau. Lần đầu đi diễn, anh hồi hộp và lo lắng, nhưng khi bước lên sân khấu, nỗi sợ biến mất, chỉ còn niềm vui trước tiếng vỗ tay của khán giả. Với anh, câu lạc bộ là mái nhà thứ hai, nơi các thành viên cùng đam mê và sẵn sàng truyền lại kinh nghiệm cho lớp sau. **[CẦN XÁC NHẬN DỮ LIỆU: thuật lại từ ghi chú phỏng vấn 1/6/2026, chưa phải nguyên văn]** | video ngắn khó truyền tải trọn vẹn quá trình khổ luyện kéo dài nhiều năm phía sau vài phút trình diễn. Nội dung hậu trường như buổi tập, chấn thương hay công việc chế tác khó lan truyền nếu thiếu cách kể phù hợp. Bộ môn rơi vào thế khó: chỉ dừng ở hình ảnh rực rỡ thì tiếp tục bị xem là trò giải trí mùa vụ; chỉ nói về kỹ thuật thì nội dung lại khó tiếp cận với công chúng phổ thông. Khảo sát của nhóm cho thấy 73,2% người trẻ liên tưởng Lân Sư Rồng với Trung Thu, chỉ 7,1% xem đây là môn thể thao có hệ thống thi đấu. |
+
+Chi tiết các xu hướng nhóm theo dõi trong giai đoạn 2025–2026:
 
 | Xu hướng | Dữ liệu quan sát | Nguồn | Hệ quả cho dự án |
 |---|---|---|---|
@@ -16,7 +29,9 @@ Nhóm theo dõi báo chí, mạng xã hội và các dự án sinh viên trong g
 
 *Bảng 3.1. Xu hướng truyền thông liên quan đến Lân Sư Rồng giai đoạn 2025–2026*
 
-Từ năm xu hướng, nhóm chốt ba định hướng: dùng video ngắn làm điểm chạm chính với người trẻ; lấy câu chuyện người làm nghề làm chất liệu cốt lõi; dùng mô hình giải đấu để đưa ra một góc nhìn về Lân Sư Rồng như bộ môn nghệ thuật – thể thao. Khoảng trống dự án nhắm tới là giai đoạn ngoài mùa lễ hội, khi gần như không có nội dung nào về bộ môn.
+**Kết luận nhỏ.** Những năm gần đây, Lân Sư Rồng có thêm những sân đấu quy mô lớn, có mặt tại Đại hội Thể thao toàn quốc và lan truyền mạnh trên video ngắn mỗi mùa lễ hội. Báo chí cũng bắt đầu chú ý đến câu chuyện hậu trường của vận động viên. Tuy vậy, sự hiện diện ấy vẫn theo mùa, và phần lớn công chúng chưa thấy được quá trình khổ luyện phía sau. Thách thức nằm ở cách kể: đủ hấp dẫn để người trẻ dừng lại xem, đủ chuẩn mực để người làm nghề thấy mình được tôn trọng. Trong bối cảnh đó, Tam Linh Vũ Khúc chọn kể câu chuyện của chính người làm nghề bằng video ngắn, phim tài liệu và một giải đấu thật, để đưa Lân Sư Rồng đến gần hơn với người trẻ ngoài mùa lễ hội.
+
+*[Hình 3.1. Nghiên cứu xu hướng truyền thông liên quan đến Lân Sư Rồng – dàn trang theo bố cục ô]*
 
 ## 3.2. Nghiên cứu đối tượng mục tiêu
 
@@ -72,7 +87,7 @@ Nhóm dùng hai phương pháp bổ trợ nhau: phỏng vấn sâu để lắng 
 
 *Bảng 3.4. Kết quả khảo sát định lượng theo nhóm câu hỏi*
 
-*[Hình 3.1 – 3.4. Biểu đồ kết quả Q4, Q5, Q8, Q10 – chèn ảnh]*
+*[Hình 3.2 – 3.5. Biểu đồ kết quả Q4, Q5, Q8, Q10 – chèn ảnh]*
 
 Lưu ý khi đọc kết quả: 92,4% người trả lời ở độ tuổi 15–18 và 94,2% là học sinh THPT, trong khi đối tượng thứ cấp của dự án được xác định là 16–30 tuổi, chủ yếu sinh viên. Kết quả vì vậy phản ánh tốt nhóm học sinh THPT hơn nhóm sinh viên; nhóm thừa nhận đây là giới hạn của mẫu.
 
