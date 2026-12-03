@@ -697,7 +697,21 @@ Chi tiết các xu hướng nhóm theo dõi trong giai đoạn 2025–2026:
 
 ### 3.2.1. Nghiên cứu thứ cấp
 
-Nghiên cứu thứ cấp giúp nhóm nắm bối cảnh số và thực trạng của bộ môn trước khi thiết kế bảng hỏi và bộ câu hỏi phỏng vấn.
+Tại Việt Nam, người trẻ Gen Z và Gen Alpha tiếp cận nội dung chủ yếu qua mạng xã hội và video ngắn. Theo **DataReportal (Digital 2026: Vietnam)**, Việt Nam có 85,6 triệu người dùng Internet và 79,0 triệu danh tính mạng xã hội. **Decision Lab** ghi nhận Facebook vẫn mạnh nhưng đang giảm sức hút với Gen Z.
+
+| **70 TRIỆU** | **82%** |
+|---|---|
+| người dùng TikTok hằng tháng tại Việt Nam (Tuoi Tre News, 10/2025) | mức sử dụng TikTok hằng tuần năm 2026 (Q&Me) **[CẦN XÁC NHẬN DỮ LIỆU: nhóm đối tượng của số liệu 82%]** |
+
+*[Hình 3.2. Nghiên cứu thứ cấp – dàn trang hai ô số liệu]*
+
+| **THÁCH THỨC HIỆN TẠI** | **BỐI CẢNH THUẬN LỢI** |
+|---|---|
+| Các bài viết trên **VnExpress**, **Báo Pháp luật**, **Báo Văn hóa**, **Nhân Dân** và nghiên cứu của **Zhang, Mahakhan & Tongdecharoen (2026)** cho thấy:<br>• Vận động viên cần ít nhất 2 năm để diễn suôn sẻ một bài Mai Hoa Thung, trong khi còn ít nơi đào tạo bài bản.<br>• Múa lân từng không được xem là một "nghề đàng hoàng".<br>• Đưa Lân Sư Rồng vào trường học gặp rào cản: thiếu nguồn lực, thiếu giáo viên được đào tạo, thiếu hỗ trợ thể chế.<br>• Các giải lớn tập trung ở miền Nam và miền Trung.<br><br>→ Công sức khổ luyện lớn nhưng ít được ghi nhận, trong khi phía Bắc, nhất là môi trường đại học, thiếu sân chơi thi đấu. | Các văn bản của **Thủ tướng Chính phủ** và tin bài trên **Báo Văn hóa**, **Nhân Dân** cho thấy:<br>• Chiến lược phát triển văn hóa đến năm 2030 (QĐ 1909/QĐ-TTg) và Chiến lược phát triển thể dục, thể thao đến năm 2030, tầm nhìn 2045 (QĐ 1189/QĐ-TTg) khuyến khích phát triển văn hóa, thể thao gắn với cộng đồng.<br>• Giải Vô địch các đội mạnh toàn quốc 2026 do Cục Thể dục Thể thao, Liên đoàn Lân Sư Rồng Việt Nam và Sở VHTTDL Lâm Đồng phối hợp tổ chức.<br>• Lân Sư Rồng góp mặt tại Đại hội Thể thao toàn quốc lần thứ X năm 2026.<br><br>→ Bộ môn đang được chú ý ở cấp quốc gia, tạo căn cứ để dự án xin phép tổ chức giải và kêu gọi tài trợ. |
+
+> Theo **Huỳnh Hồng Diễm (2025)**, Tạp chí Khoa học Trường ĐHSP Hà Nội 2, nhà trường hiện chưa có chương trình riêng cho múa dân gian dân tộc. Trong khi đó, nghiên cứu theo dõi 12 tháng đăng trên **International Journal of Physical Activity and Health (2026)** cho thấy tập luyện Lân Sư Rồng thi đấu mang lại lợi ích về thể chất, tâm lý và xã hội cho vận động viên. Hai nghiên cứu gợi ra một khoảng trống: bộ môn có lợi ích rõ với người tập, nhưng người trẻ còn ít cơ hội tiếp cận trong nhà trường.
+
+Bảng tổng hợp nguồn nghiên cứu thứ cấp:
 
 | Nhóm thông tin | Nội dung chính | Nguồn | Hệ quả cho dự án |
 |---|---|---|---|
@@ -706,7 +720,7 @@ Nghiên cứu thứ cấp giúp nhóm nắm bối cảnh số và thực trạng
 | Thực trạng nghề | Vận động viên cần ít nhất 2 năm để diễn suôn sẻ một bài Mai Hoa Thung; ít lò đào tạo bài bản; múa lân từng không được xem là "nghề đàng hoàng" | VnExpress, Báo Pháp luật | Chất liệu cho thông điệp khổ luyện và phim tài liệu |
 | Hệ thống thi đấu | Giải các đội mạnh toàn quốc 2026 do Cục TDTT, Liên đoàn Lân Sư Rồng Việt Nam và Sở VHTTDL Lâm Đồng tổ chức; các giải lớn tập trung ở miền Nam và miền Trung | Báo Văn hóa, Nhân Dân | Phía Bắc và môi trường đại học thiếu sân chơi thi đấu |
 | Chính sách | Chiến lược phát triển văn hóa đến 2030 (QĐ 1909/QĐ-TTg); Chiến lược phát triển TDTT đến 2030 (QĐ 1189/QĐ-TTg) | Thủ tướng Chính phủ | Căn cứ để xin phép tổ chức và kêu gọi tài trợ |
-| Học thuật | Rào cản đưa Lân Sư Rồng vào trường học: thiếu nguồn lực, giáo viên, hỗ trợ thể chế; lợi ích thể chất, tâm lý của tập luyện thi đấu | Zhang và cộng sự (2026); International Journal of Physical Activity and Health (2026) | Củng cố lựa chọn trường đại học làm không gian triển khai |
+| Học thuật | Rào cản đưa Lân Sư Rồng vào trường học: thiếu nguồn lực, giáo viên, hỗ trợ thể chế; lợi ích thể chất, tâm lý của tập luyện thi đấu; nhà trường chưa có chương trình riêng cho múa dân gian dân tộc | Zhang và cộng sự (2026); International Journal of Physical Activity and Health (2026); Huỳnh Hồng Diễm (2025) | Củng cố lựa chọn trường đại học làm không gian triển khai |
 
 *Bảng 3.2. Tổng hợp nghiên cứu thứ cấp*
 
@@ -747,7 +761,7 @@ Nhóm dùng hai phương pháp bổ trợ nhau: phỏng vấn sâu để lắng 
 
 *Bảng 3.4. Kết quả khảo sát định lượng theo nhóm câu hỏi*
 
-*[Hình 3.2 – 3.5. Biểu đồ kết quả Q4, Q5, Q8, Q10 – chèn ảnh]*
+*[Hình 3.3 – 3.6. Biểu đồ kết quả Q4, Q5, Q8, Q10 – chèn ảnh]*
 
 Lưu ý khi đọc kết quả: 92,4% người trả lời ở độ tuổi 15–18 và 94,2% là học sinh THPT, trong khi đối tượng thứ cấp của dự án được xác định là 16–30 tuổi, chủ yếu sinh viên. Kết quả vì vậy phản ánh tốt nhóm học sinh THPT hơn nhóm sinh viên; nhóm thừa nhận đây là giới hạn của mẫu.
 
