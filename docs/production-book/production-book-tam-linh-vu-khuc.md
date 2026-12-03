@@ -924,6 +924,22 @@ Vì vậy, tổ chức sự kiện là cách phù hợp để đưa người tr�
 
 *Bảng 3.12. Phân tích kênh truyền thông offline*
 
+#### 3.3.2.3. Các kênh truyền thông khác
+
+| **Báo chí** | **Đại sứ truyền thông** |
+|---|---|
+| Báo chí vẫn là kênh đại chúng chủ đạo đưa Lân Sư Rồng đến công chúng: mỗi dịp Tết, Trung Thu, các đài truyền hình và báo thường làm phóng sự về các đoàn, phỏng vấn vận động viên, nghệ nhân. Những năm gần đây, các báo như VnExpress, Báo Pháp luật bắt đầu khai thác câu chuyện hậu trường, cho thấy báo chí đã quan tâm đến con người phía sau màn diễn. Nhóm lập danh sách 79 đơn vị báo điện tử, trang tin, trang cộng đồng để gửi thư mời đồng hành. | Đại sứ truyền thông giúp thông điệp đi ra khỏi fanpage của dự án, đến với tệp người theo dõi sẵn có của từng người. Dự án chọn đại sứ ở cả hai phía: gương mặt sinh viên (TikToker, gương mặt có nội dung viral, "Cóc phong trào", "Cóc vàng", chủ nhiệm CLB) để tiếp cận người trẻ, và chủ nhiệm các CLB Lân Sư Rồng để tiếp cận cộng đồng người làm nghề. Đại sứ dùng frame avatar và caption mẫu để lan tỏa thống nhất. |
+| **Kênh hỗ trợ truyền thông** | **Bảo trợ truyền thông** |
+| Kênh hỗ trợ là các kênh có sẵn người theo dõi phù hợp, giúp mở rộng độ phủ mà không tốn chi phí: fanpage FCOC, fanpage các đoàn Lân Sư Rồng, kênh Đoàn Thanh niên, Phòng Phát triển Cá nhân (PDP) và các kênh của Trường Đại học FPT như Cóc Đọc, FPT University, FPTU Hà Nội, Phòng Công tác Sinh viên. Mỗi kênh chạm tới một nhóm khác nhau: các đoàn chạm tới người trong nghề, kênh nhà trường chạm tới sinh viên. | Bảo trợ truyền thông tăng độ phủ và độ tin cậy cho chiến dịch nhờ uy tín của đơn vị đồng hành. Dự án mời hai nhóm: trang truyền thông cho người trẻ (Giải Trí Văn Hóa, YOUTH+) và các đoàn Lân Sư Rồng (Nhơn Nghĩa Đường, Tứ Câu Đà Nẵng, Long Nghĩa Đường, Tứ Kỳ – Hà Nội, Quang Châu Đường, Hoàng Thư). Khi chính các đoàn trong nghề đứng tên bảo trợ, thông điệp tôn vinh người làm nghề trở nên thuyết phục hơn với cộng đồng. |
+| **Nội dung do người dùng tạo (UGC)** | **Người có ảnh hưởng (KOL)** |
+| UGC giúp thông điệp lan bằng chính tiếng nói của người tham gia, tạo cảm giác chân thật hơn nội dung do dự án tự đăng. Cộng đồng Lân Sư Rồng vốn có thói quen chia sẻ video tập luyện, biểu diễn; dự án tận dụng thói quen này bằng bộ công cụ mở gồm frame avatar, hashtag #TamLinhVuKhuc, #ThienLinhTranhVu2026 và hướng dẫn quay video giới thiệu đoàn (dọc 9:16, 13–15 giây). Với người trẻ, tác phẩm dự thi và lời chúc gửi các đoàn là những dạng UGC dễ tham gia. | Trong cộng đồng Lân Sư Rồng, người có ảnh hưởng không chỉ là người nổi tiếng trên mạng mà là những người được giới trong nghề tin tưởng: huấn luyện viên, nghệ nhân, trọng tài, trưởng các đoàn có tiếng. Vì vậy, dự án ưu tiên những gương mặt có uy tín chuyên môn (cố vấn, giám khảo, Hội đồng trọng tài, đoàn bảo trợ chuyên môn), kết hợp gương mặt sinh viên có tệp người theo dõi phù hợp với đối tượng tiềm năng. |
+
+| **Truyền thông lan truyền (Earned Media)** |
+|---|
+| Earned media là sự xuất hiện không trả phí của dự án trên kênh của bên thứ ba: bài báo, kênh nhà trường, bài chia sẻ của các đoàn, đại sứ và khán giả. Với một dự án sinh viên không dùng quảng cáo trả phí, đây là nguồn mở rộng tiếp cận chính. Khi chính các đoàn, trọng tài và đơn vị bảo trợ nhắc đến giải, thông điệp có thêm độ tin cậy mà nội dung tự đăng khó có được. |
+
+*[Hình 3.9. Các kênh truyền thông khác – dàn trang theo bố cục ô]*
+
 ## 3.4. Phân tích các bên liên quan
 
 Nhóm áp dụng mô hình Stakeholder Salience (mục 2.3.1). Bên có cả ba thuộc tính ở mức cao là nhóm then chốt và được ưu tiên làm việc sát sao nhất.
