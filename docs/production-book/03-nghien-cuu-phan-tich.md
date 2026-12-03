@@ -173,7 +173,7 @@ Ngoài người trẻ, dự án còn tính đến các nhóm có vai trò hỗ t
 
 ### 3.2.5. Chân dung đối tượng
 
-Hai persona dưới đây đại diện cho hai vai trò cốt lõi của đối tượng mục tiêu: người chế tác linh vật và người truyền nghề trên sân tập. Các mục khó khăn, thói quen, mối quan tâm được xây dựng từ dữ liệu nghiên cứu về nhóm nghệ nhân, huấn luyện viên (Mục 2.1, 3.2.2); hai nhân vật là người làm nghề xuất hiện trong phim tài liệu "Tam Linh Bách Luyện".
+Hai persona dưới đây đại diện cho hai vai trò cốt lõi của đối tượng mục tiêu: người chế tác linh vật và người truyền nghề trên sân tập. Các mục khó khăn, thói quen, mối quan tâm được xây dựng từ dữ liệu nghiên cứu về nhóm nghệ nhân, huấn luyện viên (Mục 2.1, 3.2.2).
 
 | **NGUYỄN THANH TÚ** | Họa sĩ vẽ Lân Sư Rồng, phụ trách phần vẽ hoa văn, tạo "thần thái" cho linh vật |
 |---|---|
@@ -188,20 +188,20 @@ Hai persona dưới đây đại diện cho hai vai trò cốt lõi của đối
 
 *[Hình 3.7. Persona 1 – chèn ảnh chân dung (cần sự đồng ý của nhân vật)]*
 
-| **PHÙNG ĐĂNG TRUNG** | Huấn luyện viên trưởng Đoàn Lân Sư Rồng Tứ Kỳ – Hà Nội |
+| **TRẦN QUÂN** | Huấn luyện viên FPTU Cóc Gia Đường Club (FCOC), cố vấn chuyên môn dự án Tam Linh Vũ Khúc |
 |---|---|
-| **Thông tin** | **Tuổi:** 38<br>**Giới tính:** Nam<br>**Tình trạng hôn nhân:** Đã kết hôn<br>**Nơi sống, làm việc:** Hà Nội<br>**Trình độ học vấn:** Cử nhân Giáo dục thể chất<br>**Chuyên môn:** Huấn luyện Lân Sư Rồng; Đoàn Tứ Kỳ thi đấu nội dung Lân Địa Bửu tại giải Thiên Linh Tranh Vũ |
-| **MỐI QUAN TÂM** | • Kỹ thuật và thi đấu: Tam bái, Hình pháp, vật bốc, Mai Hoa Thung, sự đồng bộ của đội Rồng.<br>• Sự ghi nhận dành cho vận động viên và vị thế của đoàn; Đoàn Tứ Kỳ nhận vai trò bảo trợ chuyên môn của giải và đồng hành sản xuất phim "Tam Linh Bách Luyện". |
-| **TÍNH CÁCH** | • Nghiêm khắc trên sân tập, gần gũi với học trò ngoài giờ tập.<br>• Điềm tĩnh, coi trọng kỷ luật và tinh thần đồng đội. |
-| **LỐI SỐNG** | Năng động, duy trì tập thể lực đều đặn; dành phần lớn thời gian ngoài giờ làm cho đoàn và sân tập. |
-| **THÓI QUEN** | • Duy trì tập luyện quanh năm, cao điểm trước Tết và Trung Thu.<br>• Theo dõi, chia sẻ thông tin qua fanpage của đoàn và các nhóm Facebook cộng đồng Lân Sư Rồng.<br>• Xuất hiện trong phim tài liệu "Tam Linh Bách Luyện" cùng các vận động viên của đoàn. |
-| **KHÓ KHĂN** | • Đoàn tự chủ kinh phí, nguồn thu phụ thuộc mùa lễ hội; chi phí mua sắm, sửa chữa đạo cụ cao.<br>• Khó giữ vận động viên trẻ vì chấn thương, định kiến "lông bông", gia đình ngăn cản; các giải lớn tập trung ở phía Nam, đoàn phía Bắc ít cơ hội cọ xát. |
+| **Thông tin** | **Tuổi:** 38<br>**Giới tính:** Nam<br>**Tình trạng hôn nhân:** Đã kết hôn<br>**Nơi sống, làm việc:** Hà Nội<br>**Trình độ học vấn:** Cử nhân Giáo dục thể chất<br>**Chuyên môn:** Huấn luyện Lân Sư Rồng cho sinh viên; tham vấn chuyên môn cho nội dung và giải đấu của dự án |
+| **MỐI QUAN TÂM** | • Kỹ thuật và thi đấu: Tam bái, Hình pháp, vật bốc, Mai Hoa Thung, sự đồng bộ của đội Rồng.<br>• Một giải đấu chuyên nghiệp ngay tại trường để sinh viên có sân chơi và CLB khẳng định vị thế; FCOC thi đấu cả hai nội dung tại giải Thiên Linh Tranh Vũ. |
+| **TÍNH CÁCH** | • Nghiêm khắc trên sân tập, gần gũi với học trò ngoài giờ tập.<br>• Điềm tĩnh, coi trọng kỷ luật, tinh thần võ đạo và tình anh em trong CLB. |
+| **LỐI SỐNG** | Năng động, duy trì tập thể lực đều đặn; dành phần lớn thời gian ngoài giờ làm cho CLB và sân tập. |
+| **THÓI QUEN** | • Kèm cặp trực tiếp từng lớp vận động viên; ban chuyên môn FCOC trông vào sự hướng dẫn của thầy và đàn anh để nâng trình độ cho lớp sau.<br>• Theo dõi các đoàn, giải đấu qua fanpage và các nhóm Facebook cộng đồng Lân Sư Rồng. |
+| **KHÓ KHĂN** | • CLB sinh viên thưa thành viên, việc huấn luyện và truyền nghề khó duy trì; một bộ phận người trẻ tham gia vì sở thích nhất thời.<br>• Các giải lớn tập trung ở phía Nam, đoàn phía Bắc và CLB sinh viên ít cơ hội thi đấu, cọ xát. |
 
-*Bảng 3.10. Persona 2 – Huấn luyện viên trưởng*
+*Bảng 3.10. Persona 2 – Huấn luyện viên, cố vấn chuyên môn*
 
 *[Hình 3.8. Persona 2 – chèn ảnh chân dung (cần sự đồng ý của nhân vật)]*
 
-Ghi chú: anh Nguyễn Thanh Tú và anh Phùng Đăng Trung là nhân vật trong phim tài liệu "Tam Linh Bách Luyện". Các thông tin về hôn nhân, học vấn, tính cách, lối sống được viết để minh họa cho persona, chưa phải thông tin do hai anh cung cấp. **[CẦN XÁC NHẬN DỮ LIỆU: nhờ hai anh xem lại và đồng ý trước khi dùng tên, ảnh]**
+Ghi chú: anh Nguyễn Thanh Tú là nhân vật trong phim tài liệu "Tam Linh Bách Luyện"; thầy Trần Quân là cố vấn chuyên môn của dự án. Các thông tin về tuổi (persona 2), hôn nhân, học vấn, tính cách, lối sống được viết để minh họa cho persona, chưa phải thông tin do hai người cung cấp. **[CẦN XÁC NHẬN DỮ LIỆU: nhờ anh Tú và thầy Quân xem lại, đồng ý trước khi dùng tên, ảnh]**
 
 ## 3.3. Phân tích kênh truyền thông
 
