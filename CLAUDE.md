@@ -7,6 +7,11 @@
 - Trước khi bắt đầu, chạy `git pull` để lấy thay đổi từ các phiên khác.
 - Tài liệu, ghi chú để trong `docs/`; mã nguồn để trong `src/`.
 
+## Quy tắc nội dung FINAL REPORT (03/12/2026)
+- Đề mục đánh số tối đa 3 cấp (ví dụ 5.1.2). Không dùng đề mục cấp 4 (5.1.2.1); nội dung dưới cấp 3 trình bày bằng dấu chấm hoặc gạch đầu dòng.
+- Không đưa nội dung về group/nhóm cộng đồng các đoàn tham gia giải vào báo cáo.
+- Mọi đầu việc chỉ ghi người phụ trách (PIC) là 4 thành viên nhóm: Nguyễn Minh Trang, Lê Hải Ngân, Ngô Bảo Ngân, Trần Xuân Triển. Việc do người ngoài nhóm làm vẫn ghi một trong 4 người chịu trách nhiệm.
+
 ## Tài liệu dự án trên Google Drive
 - Bản sao Docs, Sheets, Word và PDF của folder Drive dự án nằm trong `docs/drive/`, giữ nguyên cấu trúc thư mục trên Drive. Đọc `docs/drive/README.md` trước: file này ghi định dạng và danh sách các PDF lớn chưa có trong kho.
 - Trang đã quyết định (03/12/2026) giữ kho public và upload toàn bộ tài liệu, kể cả file có thông tin nhân sự.
