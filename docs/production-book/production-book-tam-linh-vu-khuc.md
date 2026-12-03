@@ -601,7 +601,7 @@ Mô hình của Charles Osgood và Wilbur Schramm xem giao tiếp là một vòn
 
 ### 2.3.1. Mô hình Mức độ quan trọng của các bên liên quan (Stakeholder Salience Model)
 
-Mô hình của Mitchell, Agle và Wood (1997) xếp ưu tiên các bên liên quan theo ba thuộc tính: Quyền lực (khả năng gây ảnh hưởng), Tính chính danh (sự phù hợp của yêu cầu, hành động) và Tính cấp bách (nhu cầu cần được chú ý ngay). Bên có cả ba thuộc tính là Trọng yếu (Definitive); có hai thuộc tính là Kỳ vọng (Dominant, Dependent, Dangerous); có một thuộc tính là Tiềm ẩn (Dormant, Discretionary, Demanding). Kết quả áp dụng cho dự án được trình bày tại Bảng 3.13, mục 3.4.
+Mô hình của Mitchell, Agle và Wood (1997) xếp ưu tiên các bên liên quan theo ba thuộc tính: Quyền lực (khả năng gây ảnh hưởng), Tính chính danh (sự phù hợp của yêu cầu, hành động) và Tính cấp bách (nhu cầu cần được chú ý ngay). Bên có cả ba thuộc tính là Trọng yếu (Definitive); có hai thuộc tính là Kỳ vọng (Dominant, Dependent, Dangerous); có một thuộc tính là Tiềm ẩn (Dormant, Discretionary, Demanding). Kết quả áp dụng cho dự án được trình bày tại Bảng 3.14, mục 3.4.
 
 ### 2.3.2. Mô hình Hệ thống các cấp độ tác động (Hierarchy of Effects Model)
 
@@ -942,7 +942,21 @@ Vì vậy, tổ chức sự kiện là cách phù hợp để đưa người tr�
 
 ## 3.4. Phân tích các bên liên quan
 
-Nhóm áp dụng mô hình Stakeholder Salience (mục 2.3.1). Bên có cả ba thuộc tính ở mức cao là nhóm then chốt và được ưu tiên làm việc sát sao nhất.
+Phân tích các bên liên quan giúp nhóm xác định ai đang giữ những nguồn lực mà Tam Linh Vũ Khúc cần: chuyên môn, tính chính danh, địa điểm, kinh phí và kênh lan tỏa. Hai bên nòng cốt là FPTU Cóc Gia Đường Club (FCOC) và Trường Đại học FPT Hà Nội, một bên bảo đảm chuyên môn, một bên bảo đảm khung tổ chức cho giải đấu. Người làm nghề và các đoàn là trung tâm của câu chuyện, còn các đơn vị truyền thông, nhà tài trợ giúp thông điệp đi xa hơn. Sự phối hợp giữa các bên quyết định giải đấu có diễn ra được hay không, và thông điệp tôn vinh người làm nghề có đủ thuyết phục với chính cộng đồng hay không.
+
+| Đơn vị, tổ chức | Tổng quan | Mức độ liên quan đến chiến dịch | Mức độ tác động |
+|---|---|---|---|
+| FPTU Cóc Gia Đường Club (FCOC), thầy Trần Quân | CLB Lân Sư Rồng của sinh viên Trường Đại học FPT Hà Nội, do thầy Trần Quân huấn luyện. Ban chuyên môn gồm những sinh viên tập luyện và biểu diễn thường xuyên. | Đối tác chuyên môn nòng cốt: Ban chuyên môn tham gia phỏng vấn nghiên cứu; thầy Trần Quân là cố vấn chuyên môn, duyệt nội dung chuyên môn; FCOC đồng hành tổ chức giải, thi đấu cả hai nội dung, biểu diễn khai mạc và nhận bàn giao fanpage sau dự án. | Rất cao |
+| Trường Đại học FPT Hà Nội (Đoàn Thanh niên, Phòng Phát triển Cá nhân – PDP) | Trường đại học có môi trường sinh viên năng động, đã quen với các giải thể thao như Vovinam, Taekwondo trong trường. | Đơn vị đồng tổ chức giải: phê duyệt kế hoạch, ban hành công văn (điều chỉnh lịch thi đấu ngày 06/11), cung cấp địa điểm Omega Hub, hỗ trợ kinh phí sân khấu, giải thưởng và cán bộ đồng hành (chị Trần Ngọc Ánh); giảng viên hướng dẫn đồng hành suốt quá trình. | Rất cao |
+| Người làm nghề và các đoàn Lân Sư Rồng | Vận động viên, huấn luyện viên, nghệ nhân chế tác và các đoàn tại Hà Nội, các tỉnh phía Bắc; 19 đoàn đăng ký thi đấu, 1 đoàn biểu diễn khai mạc. | Là nhân vật trung tâm của chiến dịch. Câu chuyện tập luyện, chế tác của họ là chất liệu cho phim "Tam Linh Bách Luyện" và các tuyến bài; các đoàn là chủ thể của giải đấu và tạo nội dung giới thiệu đoàn. | Rất cao |
+| Đoàn Lân Sư Rồng Tứ Kỳ – Hà Nội | Đoàn Lân Sư Rồng tại Hà Nội, thi đấu nội dung Lân Địa Bửu tại giải. | Bảo trợ chuyên môn cho giải; đồng hành sản xuất phim tài liệu; bảo trợ truyền thông cho dự án. | Cao |
+| Cố vấn chuyên môn, Hội đồng trọng tài | Cô Nguyễn Thị Phương Lan **[CẦN XÁC NHẬN DỮ LIỆU: chức danh]**; 15 trọng tài của giải. | Thẩm định chuyên môn, bảo đảm giải áp dụng đúng Luật thi đấu 2024; họp chuyên môn, bốc thăm, chấm điểm. Uy tín của họ quyết định tính công bằng và giá trị của giải với các đoàn. | Cao |
+| Các đơn vị truyền thông, báo chí | Trang truyền thông cho người trẻ (Giải Trí Văn Hóa, YOUTH+), các đoàn bảo trợ truyền thông, kênh của nhà trường và danh sách 79 đơn vị báo, trang tin được mời. | Chia sẻ, đưa tin và lan tỏa nội dung tới tệp người theo dõi sẵn có, mở rộng tiếp cận ra ngoài fanpage dự án và tăng độ tin cậy với công chúng. | Trung bình/Cao |
+| Nhà tài trợ | Công ty Cổ phần DL Media Group (Nhà tài trợ Bạc); Trung tâm Ngoại ngữ BlueSky (Nhà tài trợ Đồng hành). | Bổ sung kinh phí tổ chức giải; nhận quyền lợi hiển thị trên ấn phẩm và kênh truyền thông của dự án. | Trung bình |
+
+*Bảng 3.13. Tổng quan các bên liên quan*
+
+Để xác định mức độ ưu tiên khi làm việc, nhóm phân loại thêm theo mô hình Stakeholder Salience (mục 2.3.1). Bên có cả ba thuộc tính ở mức cao là nhóm then chốt và được ưu tiên làm việc sát sao nhất.
 
 | Bên liên quan | Quyền lực | Chính danh | Cấp thiết | Phân loại | Cách làm việc |
 |---|---|---|---|---|---|
@@ -956,7 +970,7 @@ Nhóm áp dụng mô hình Stakeholder Salience (mục 2.3.1). Bên có cả ba 
 | Liên đoàn Lân Sư Rồng Việt Nam | Cao | Cao | Thấp | Chi phối (dominant) | Đã gửi hồ sơ đề xuất bảo trợ; do tổ chức có biến động nội bộ, nhóm chuyển sang mời cố vấn cá nhân và Đoàn Tứ Kỳ bảo trợ chuyên môn **[CẦN XÁC NHẬN DỮ LIỆU: cách diễn đạt về tình trạng Liên đoàn]** |
 | Sinh viên, khán giả | Thấp | Trung bình | Thấp | Tùy ý (discretionary) | Tiếp cận qua kênh truyền thông, booth và giải đấu |
 
-*Bảng 3.13. Phân tích các bên liên quan theo mô hình Stakeholder Salience*
+*Bảng 3.14. Phân tích các bên liên quan theo mô hình Stakeholder Salience*
 
 Dự án phụ thuộc lớn vào hai bên then chốt: FCOC (chuyên môn) và Đoàn Thanh niên, PDP (pháp lý, tổ chức). Nhóm vì vậy giữ liên lạc thường xuyên và chuẩn bị hồ sơ đầy đủ cho hai bên này. Trường hợp đề xuất bảo trợ với Liên đoàn cho thấy rủi ro khi dựa vào một đơn vị bảo trợ duy nhất; nhóm đã có phương án thay thế trước khi phải dùng đến.
 
@@ -971,7 +985,7 @@ Tam Linh Vũ Khúc không có đối thủ thương mại theo nghĩa thông th�
 | Liên hoan Lân, Sư, Rồng quốc tế Quy Nhơn – Gia Lai (8/2026) | Gắn với Năm Du lịch quốc gia; lễ hội đường phố thu hút công chúng | Thiên về quảng bá du lịch hơn tôn vinh người làm nghề | Kết hợp thi đấu và hoạt động cộng đồng để thu hút khán giả |
 | 1 Kiếp 2 Vibe (ĐH FPT Cần Thơ) | Khai thác hành trình khổ luyện phía sau múa lân | Phạm vi phía Nam; chủ yếu là nội dung truyền thông | Câu chuyện người tập có sức chạm; Tam Linh Vũ Khúc bổ sung giải đấu thật và tôn vinh cả nghệ nhân chế tác |
 
-*Bảng 3.14. Phân tích đối thủ cạnh tranh trực tiếp*
+*Bảng 3.15. Phân tích đối thủ cạnh tranh trực tiếp*
 
 | Đối thủ | Điểm mạnh | Hạn chế | Bài học cho Tam Linh Vũ Khúc |
 |---|---|---|---|
@@ -980,7 +994,7 @@ Tam Linh Vũ Khúc không có đối thủ thương mại theo nghĩa thông th�
 | Kỳ mộng dân gian (Học viện Báo chí và Tuyên truyền, 2026) | Dùng LED mapping kể lại truyện dân gian | Chi phí công nghệ cao | Ngôn ngữ thị giác hiện đại thu hút người trẻ, nhưng cần cân đối ngân sách |
 | FPT Tích Tịch Tình Tang 2026 | Cuộc thi nhạc cụ dân tộc toàn quốc của ĐH FPT; giải thưởng lớn; có sẵn hệ thống truyền thông của trường | Tập trung vào âm nhạc, không chạm tới Lân Sư Rồng | Cạnh tranh sự chú ý của sinh viên FPT cùng thời điểm; cần lịch truyền thông riêng, tránh trùng |
 
-*Bảng 3.15. Phân tích đối thủ cạnh tranh gián tiếp*
+*Bảng 3.16. Phân tích đối thủ cạnh tranh gián tiếp*
 
 **Điểm khác biệt của Tam Linh Vũ Khúc.**
 
@@ -990,7 +1004,7 @@ Tam Linh Vũ Khúc không có đối thủ thương mại theo nghĩa thông th�
 | Tôn vinh cả "sàn đấu" lẫn "xưởng nghề" | Vận động viên, huấn luyện viên và nghệ nhân chế tác cùng được kể |
 | Một giải đấu thật trong trường đại học phía Bắc | Tạo sân chơi ở nơi các giải lớn chưa vươn tới |
 
-*Bảng 3.16. Điểm khác biệt của Tam Linh Vũ Khúc so với các đối thủ*
+*Bảng 3.17. Điểm khác biệt của Tam Linh Vũ Khúc so với các đối thủ*
 
 ---
 

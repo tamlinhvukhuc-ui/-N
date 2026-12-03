@@ -201,7 +201,7 @@ Mô hình của Charles Osgood và Wilbur Schramm xem giao tiếp là một vòn
 
 ### 2.3.1. Mô hình Mức độ quan trọng của các bên liên quan (Stakeholder Salience Model)
 
-Mô hình của Mitchell, Agle và Wood (1997) xếp ưu tiên các bên liên quan theo ba thuộc tính: Quyền lực (khả năng gây ảnh hưởng), Tính chính danh (sự phù hợp của yêu cầu, hành động) và Tính cấp bách (nhu cầu cần được chú ý ngay). Bên có cả ba thuộc tính là Trọng yếu (Definitive); có hai thuộc tính là Kỳ vọng (Dominant, Dependent, Dangerous); có một thuộc tính là Tiềm ẩn (Dormant, Discretionary, Demanding). Kết quả áp dụng cho dự án được trình bày tại Bảng 3.13, mục 3.4.
+Mô hình của Mitchell, Agle và Wood (1997) xếp ưu tiên các bên liên quan theo ba thuộc tính: Quyền lực (khả năng gây ảnh hưởng), Tính chính danh (sự phù hợp của yêu cầu, hành động) và Tính cấp bách (nhu cầu cần được chú ý ngay). Bên có cả ba thuộc tính là Trọng yếu (Definitive); có hai thuộc tính là Kỳ vọng (Dominant, Dependent, Dangerous); có một thuộc tính là Tiềm ẩn (Dormant, Discretionary, Demanding). Kết quả áp dụng cho dự án được trình bày tại Bảng 3.14, mục 3.4.
 
 ### 2.3.2. Mô hình Hệ thống các cấp độ tác động (Hierarchy of Effects Model)
 
