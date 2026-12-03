@@ -264,7 +264,7 @@ Tam Linh Vũ Khúc đứng giữa hai phía ấy. Chiến dịch không đi "gi�
 
 Bằng chữ: Một trăm mười bốn triệu một trăm bảy mươi nghìn đồng. Trong đó các khoản ghi "Nhà trường, PDP hỗ trợ" cộng lại 49.500.000 đồng; phần còn lại 64.670.000 đồng huy động từ nhà tài trợ, quỹ dự án và FCOC.
 
-**[CẦN XÁC NHẬN DỮ LIỆU]** (1) Masterplan giải ghi tổng 123.371.000 đồng (112.371.000 + 10.000.000 phát sinh), khác bảng trên; cần chốt một con số. (2) Bảng dự trù tính 12 trọng tài, thực tế Hội đồng có 15 trọng tài. (3) Giải Triển vọng có trong chương trình nhưng không có dòng tiền thưởng. (4) Bảng chưa tách phần nhà tài trợ, quỹ dự án và FCOC đóng góp.
+**[CẦN XÁC NHẬN DỮ LIỆU]** (1) Sheet ngân sách trong masterplan giải ghi tổng 122.371.000 đồng (112.371.000 + 10.000.000 phát sinh), còn trang Overview của masterplan và Đề án ghi 123.371.000 đồng; cả hai khác bảng trên. Cần chốt một con số. (2) Bảng dự trù tính 12 trọng tài, thực tế Hội đồng có 15 trọng tài. (3) Giải Triển vọng có trong chương trình nhưng không có dòng tiền thưởng. (4) Bảng chưa tách phần nhà tài trợ, quỹ dự án và FCOC đóng góp.
 
 #### 4.7.1.2. Các hoạt động truyền thông hỗ trợ
 
