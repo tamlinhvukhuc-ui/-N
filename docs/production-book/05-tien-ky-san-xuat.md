@@ -68,37 +68,44 @@ Tên chuỗi "Tam Linh Khí Fact" xuất phát từ góp ý của giảng viên 
 
 ### 5.1.2. Trụ cột nội dung (Content Pillar)
 
-| Trụ cột | Mục đích | Tỷ trọng |
-|---|---|---|
-| Kiến thức và giải mã Lân Sư Rồng | Cung cấp kiến thức nền, giải đáp hiểu lầm | **[CẦN XÁC NHẬN DỮ LIỆU]** |
-| Câu chuyện vận động viên, huấn luyện viên, đoàn | Kết nối cảm xúc, tôn vinh người làm nghề | |
-| Ý nghĩa bài biểu diễn | Giúp công chúng hiểu chiều sâu của bộ môn | |
-| Giá trị con người trong bộ môn | Làm rõ vai trò từng vị trí | |
-| Nội dung giải trí | Tăng tương tác, lan tỏa | |
-| Cập nhật thông tin, giải đấu | Cung cấp thông tin chính thức | |
+Hệ thống nội dung gồm sáu trụ cột, xuất phát từ sáu chủ đề trong kế hoạch nội dung của nhóm. Mỗi trụ cột được đặt một tên gọi lấy từ chính chất liệu của dự án và bộ môn, để người viết, người dựng nhận ra ngay tuyến bài mình đang làm. Cùng một trụ cột, Facebook và TikTok đảm nhận vai trò khác nhau: Facebook giải thích, lưu giữ và cập nhật chính thức; TikTok tạo điểm chạm nhanh, đưa người xem chưa biết đến bộ môn vào hành trình.
+
+| Trụ cột | Chủ đề gốc trong kế hoạch | Mục tiêu | Giai đoạn trọng tâm |
+|---|---|---|---|
+| "Khí Fact" (Kiến thức) | Kiến thức văn hóa và giải mã Lân Sư Rồng | Cung cấp kiến thức nền, giải đáp hiểu lầm | GĐ1 – Điểm Nhãn |
+| "Bách Luyện" (Truyền cảm hứng) | Câu chuyện của huấn luyện viên, vận động viên, đoàn/CLB | Kết nối cảm xúc, tôn vinh người làm nghề | GĐ2 – Bách Luyện |
+| "Khai Quang" (Ý nghĩa) | Ý nghĩa bài biểu diễn | Giúp người xem hiểu chiều sâu của từng nghi thức, bài múa | GĐ1, GĐ3 |
+| "Đầu – Đuôi" (Giá trị con người) | Giá trị con người trong bộ môn | Làm rõ vai trò của từng vị trí trong một màn diễn | GĐ2, GĐ3 |
+| "Trống Hội" (Giải trí) | Meme phỏng vấn, nội dung giải trí | Tăng tương tác, lan tỏa tới người trẻ | Xuyên suốt, chủ yếu trên TikTok |
+| "Hiển Hách" (Quảng bá) | Cập nhật thông tin; giải đấu | Cung cấp thông tin chính thức, kêu gọi tham gia | Xuyên suốt, cao điểm GĐ3 – Hiển Hách |
 
 *Bảng 5.5. Hệ thống trụ cột nội dung*
 
-**Trụ cột nội dung trên Facebook.**
+> Ghi chú biên soạn: tên gọi các trụ cột ("Khí Fact" là tên chuỗi đã dùng; năm tên còn lại) do người biên soạn đề xuất để thống nhất cách gọi. **[CẦN XÁC NHẬN DỮ LIỆU: nhóm duyệt hoặc đổi tên]**
 
-| Trụ cột | Định dạng | Nội dung tiêu biểu |
-|---|---|---|
-| Kiến thức và giải mã | Ảnh, thiết kế, Reels | Giới thiệu dàn nhạc cụ; đầu sư tử cổ miền Bắc; ba linh vật; truyền thuyết; Khai quang Điểm nhãn |
-| Câu chuyện người làm nghề | Reels, phim, bài dài | Phim "Tam Linh Bách Luyện"; "Điều gì khiến bạn vẫn kiên trì với đam mê"; tôn vinh nữ vận động viên; phỏng vấn vận động viên; "Người truyền lửa" (20/11) |
-| Ý nghĩa bài biểu diễn | Reels, thiết kế | Các bài trình diễn trong Lân Sư Rồng; các bài múa thi đấu |
-| Giá trị con người | Reels | "Đầu Lân hay đuôi Lân, vị trí nào quan trọng hơn" |
-| Cập nhật thông tin, giải đấu | Thiết kế, ảnh, live update | Kick-off; giới thiệu đại sứ, bảo trợ; cuộc thi; điều lệ, địa điểm, trọng tài, agenda; live update; kết quả; tri ân |
+#### 5.1.2.1. Trụ cột nội dung trên Facebook
+
+| Trụ cột | Mô tả | Góc nội dung (Content Angle) | Định dạng |
+|---|---|---|---|
+| "Khí Fact" (Kiến thức) | Nội dung cung cấp kiến thức nền để người xem hiểu đúng và đủ về Lân Sư Rồng: linh vật, nhạc cụ, đạo cụ, vị trí của bộ môn trong đời sống thể thao hiện nay. Đây là trụ cột được đẩy mạnh nhất ở GĐ1, đặt nền hiểu biết trước khi người xem bước vào câu chuyện con người và giải đấu. | • Giải mã những hiểu lầm phổ biến về Lân Sư Rồng (là môn võ, chỉ dành cho nam…).<br>• Bộ nhạc cụ trống – xã – lố: vai trò của từng nhạc cụ, cách tiếng trống dẫn nhịp cho linh vật ("Khi hùng âm Tam Linh vang dội").<br>• Đầu sư tử cổ truyền miền Bắc: hình dáng, đặc điểm.<br>• Cột mốc của bộ môn: Lân Sư Rồng lần đầu có mặt tại Đại hội Thể thao toàn quốc. | Graphic, Image, Reel |
+| "Bách Luyện" (Truyền cảm hứng) | Nội dung khắc họa hành trình khổ luyện, câu chuyện nghề và góc nhìn của vận động viên, huấn luyện viên, nghệ nhân chế tác. Trụ cột tập trung tạo đồng cảm, cho người xem thấy phần công sức phía sau vài phút trình diễn, đúng tinh thần "Vinh Tâm Sức". Đây là trụ cột chính của GĐ2. | • Phim tài liệu "Tam Linh Bách Luyện": teaser, poster, trailer, đếm ngược, công chiếu.<br>• "Điều gì khiến bạn vẫn kiên trì với đam mê": lời chia sẻ của vận động viên các đoàn.<br>• "Sáng đi học, chiều đi tập": nhịp sống của vận động viên sinh viên.<br>• Tôn vinh nữ vận động viên; tinh thần đoàn kết, tương trợ trong CLB.<br>• "Người truyền lửa": tri ân huấn luyện viên dịp 20/11; phỏng vấn vận động viên trước giải. | Video, Reel, Image |
+| "Khai Quang" (Ý nghĩa) | Nội dung giải thích ý nghĩa phía sau các nghi thức và bài diễn, giúp người xem hiểu mình đang xem gì khi đứng trước một màn múa. Trụ cột chuẩn bị cho khán giả trước giải đấu, để họ theo dõi các phần thi một cách trọn vẹn. | • Nghi thức Khai quang Điểm nhãn: vì sao linh vật phải được "mở mắt" trước khi múa.<br>• Truyền thuyết về Lân Sư Rồng; ý nghĩa của màn hái lộc trong múa Lân.<br>• Các bài trình diễn trong Lân Sư Rồng.<br>• Các bài múa thi đấu: Mai Hoa Thung, Địa Bửu, Rồng truyền thống, Rồng dạ quang. | Reel, Graphic |
+| "Đầu – Đuôi" (Giá trị con người) | Nội dung làm rõ vai trò của từng vị trí trong một màn diễn: người múa đầu, người múa đuôi, nhạc công, người làm đạo cụ. Trụ cột cho thấy mỗi màn diễn là thành quả của cả một tập thể, không có vị trí nào là phụ. | • "Đầu Lân hay đuôi Lân, vị trí nào quan trọng hơn".<br>• Vai trò của nhạc công trong việc giữ nhịp cho cả đội.<br>• Nghệ nhân chế tác: người làm nên "thần thái" của linh vật. | Reel, Graphic |
+| "Trống Hội" (Giải trí) | Nội dung giải trí nhẹ, dùng ngôn ngữ của người trẻ để kéo tương tác và giữ fanpage sôi động giữa các bài thông tin. Trên Facebook, trụ cột xuất hiện qua các Reels đăng song song với TikTok. | • "Mở mắt nếu bạn đã từng…": những trải nghiệm chỉ người tập Lân Sư Rồng mới hiểu.<br>• Meme phỏng vấn: "Hỏi xoáy đáp xoay", "Nhân vật 10 năm trước và 10 năm sau".<br>• Transition Lân; video meme kêu gọi tham gia cuộc thi. | Reel |
+| "Hiển Hách" (Quảng bá) | Nội dung truyền thông cho các mốc chính của chiến dịch: ra mắt dự án, cuộc thi, booth, phim, giải đấu, cùng lời cảm ơn đơn vị đồng hành. Trụ cột cung cấp thông tin chính thức, kêu gọi hành động rõ ràng và cập nhật trước, trong, sau mỗi sự kiện. | • Ra mắt dự án: chuỗi hint, coming soon, kick-off "Chạm Tam Linh, Vinh Tâm Sức", frame avatar.<br>• Đối tác: giới thiệu đại sứ, đơn vị bảo trợ truyền thông, bảo trợ chuyên môn, nhà tài trợ.<br>• Hoạt động: thể lệ, giải thưởng, giám khảo "Tam Linh Khắc Họa"; thông báo "Tam Linh Kỳ Nguyện", địa điểm booth, live update.<br>• Giải đấu: kick-off, điều lệ, địa điểm Omega Hub, Hội đồng trọng tài, Ban Tổ chức, đếm ngược, hướng dẫn di chuyển, agenda, thứ tự thi đấu, live update, kết quả, recap.<br>• Dùng các câu đánh giá trên Google Maps để giải đáp thắc mắc và quảng bá giải. | Graphic, Image, Video |
 
 *Bảng 5.6. Trụ cột nội dung trên Facebook*
 
-**Trụ cột nội dung trên TikTok.**
+#### 5.1.2.2. Trụ cột nội dung trên TikTok
 
-| Trụ cột | Định dạng | Nội dung tiêu biểu |
-|---|---|---|
-| Kiến thức và giải mã | Video ngắn | "Tam Linh Khí Fact": ba linh vật, truyền thuyết, Khai quang Điểm nhãn, vẻ đẹp nghệ thuật Lân Sư Rồng |
-| Giải trí | POV, meme, trend | POV múa đầu Lân, múa Rồng, đánh trống, đánh lố, đánh xã; video meme cuộc thi; "Tôi ngã rồi bạn ra kéo tôi với"; transition Lân; "Mở mắt nếu…" |
-| Câu chuyện người làm nghề | Trích đoạn | Teaser, trailer, short film #1, #2 từ phim "Tam Linh Bách Luyện" |
-| Cập nhật giải đấu | Video ngắn | Hé lộ giải; video giới thiệu đoàn; recap |
+| Trụ cột | Mô tả | Góc nội dung (Content Angle) | Định dạng |
+|---|---|---|---|
+| "Khí Fact" (Kiến thức) | Chuỗi video ngắn mang tên "Tam Linh Khí Fact", chuyển kiến thức chuyên môn thành những "fact" dễ nhớ trong dưới 60 giây. Trụ cột mở đầu kênh TikTok ở GĐ1, giúp người xem mới làm quen với bộ môn. | • Ba linh vật Lân, Sư, Rồng khác nhau thế nào.<br>• Truyền thuyết về Lân Sư Rồng.<br>• Nghi thức Khai quang Điểm nhãn.<br>• Vẻ đẹp nghệ thuật của Lân Sư Rồng. | Video dọc 9:16 |
+| "Trống Hội" (Giải trí) | Trụ cột chủ lực trên TikTok. Nội dung đặt người xem vào vị trí của người tập bằng góc quay POV, dùng âm thanh thật của trống – xã – lố và nhịp dựng nhanh để giữ chân người xem ngay từ 3 giây đầu. | • Chuỗi POV "Khi tôi trở thành…": múa đầu Lân, múa Rồng, đánh trống, đánh lố, đánh xã.<br>• "Tôi ngã rồi bạn ra kéo tôi với": khoảnh khắc vấp ngã khi tập.<br>• "Mở mắt nếu như phiên bản vận động viên Lân Sư Rồng".<br>• Transition Lân; video meme cuộc thi. | Video dọc 9:16, POV, trend |
+| "Bách Luyện" (Truyền cảm hứng) | Trích đoạn từ phim tài liệu và các câu chuyện người làm nghề, cắt ngắn cho TikTok để dẫn người xem về bản phim đầy đủ trên fanpage. | • Teaser, trailer, đếm ngược 24 giờ phim "Tam Linh Bách Luyện".<br>• Short film #1, #2: trích đoạn theo nhân vật.<br>• Tôn vinh nữ vận động viên; "Điều gì khiến bạn vẫn kiên trì với đam mê". | Video dọc 9:16 |
+| "Đầu – Đuôi" (Giá trị con người) | Video ngắn đặt câu hỏi gây tò mò về vai trò từng vị trí, mời người xem bình luận, tranh luận. | • "Đầu Lân hay đuôi Lân, vị trí nào quan trọng hơn". | Video dọc 9:16 |
+| "Khai Quang" (Ý nghĩa) | Video ngắn giới thiệu các bài múa thi đấu trước giải, giúp người xem nhận ra từng bài khi xem trực tiếp. | • Các bài múa thi đấu trong Lân Sư Rồng. | Video dọc 9:16 |
+| "Hiển Hách" (Quảng bá) | Video thông báo các mốc chính và nội dung do các đoàn tham gia tạo ra, đưa không khí giải đấu lên TikTok. | • Coming soon dự án; hé lộ giải "Thiên Linh Tranh Vũ".<br>• Video giới thiệu các đoàn "sẵn sàng tham gia Thiên Linh Tranh Vũ" (13–15 giây).<br>• Recap giải. | Video dọc 9:16 |
 
 *Bảng 5.7. Trụ cột nội dung trên TikTok*
 

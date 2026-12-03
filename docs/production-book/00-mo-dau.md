@@ -127,6 +127,8 @@ GRA497_G23 · Fall 2026 · Trường Đại học FPT Hà Nội
 - 5.1. Định hướng nội dung và trụ cột nội dung
   - 5.1.1. Định hướng nội dung
   - 5.1.2. Trụ cột nội dung
+    - 5.1.2.1. Trụ cột nội dung trên Facebook
+    - 5.1.2.2. Trụ cột nội dung trên TikTok
 - 5.2. Sản xuất thiết kế
   - 5.2.1. Bảng màu chủ đạo
   - 5.2.2. Logo
