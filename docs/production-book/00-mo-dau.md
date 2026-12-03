@@ -98,7 +98,7 @@ GRA497_G23 · Fall 2026 · Trường Đại học FPT Hà Nội
   - 3.3.1. Kênh truyền thông online
   - 3.3.2. Kênh truyền thông offline
 - 3.4. Phân tích các bên liên quan
-- 3.5. Phân tích đối thủ cạnh tranh
+- 3.5. Phân tích đối thủ cạnh tranh/đối tác tiềm năng
 
 **CHƯƠNG 04. PHÁT TRIỂN CHIẾN LƯỢC**
 

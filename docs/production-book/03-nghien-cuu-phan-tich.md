@@ -309,18 +309,22 @@ Phân tích các bên liên quan giúp nhóm xác định ai đang giữ những
 
 Dự án phụ thuộc lớn vào hai bên then chốt: FCOC (chuyên môn) và Đoàn Thanh niên, PDP (pháp lý, tổ chức). Nhóm vì vậy giữ liên lạc thường xuyên và chuẩn bị hồ sơ đầy đủ cho hai bên này. Trường hợp đề xuất bảo trợ với Liên đoàn cho thấy rủi ro khi dựa vào một đơn vị bảo trợ duy nhất; nhóm đã có phương án thay thế trước khi phải dùng đến.
 
-## 3.5. Phân tích đối thủ cạnh tranh
+## 3.5. Phân tích đối thủ cạnh tranh/đối tác tiềm năng
 
-Tam Linh Vũ Khúc không có đối thủ thương mại theo nghĩa thông thường. Nhóm xem "đối thủ" là các sự kiện, dự án cùng tranh sự chú ý của đối tượng mục tiêu, chia thành đối thủ trực tiếp (giải đấu, dự án về Lân Sư Rồng) và gián tiếp (dự án văn hóa nghệ thuật của sinh viên cùng hướng tới người trẻ).
+Năm 2026, Lân Sư Rồng xuất hiện dày hơn trên các sân đấu quy mô lớn: Giải Vô địch các đội mạnh toàn quốc lần thứ II tại Đà Lạt, Giải Lân Sư Rồng quốc tế tại TP.HCM, Liên hoan Lân, Sư, Rồng quốc tế Quy Nhơn – Gia Lai. Trong hệ thống Trường Đại học FPT cũng đã có dự án truyền thông về bộ môn của sinh viên. Tuy vậy, các sân chơi này tập trung ở phía Nam và miền Trung; khu vực phía Bắc, đặc biệt là môi trường đại học, vẫn thiếu một giải đấu dành cho các đoàn. Nhóm nghiên cứu bốn sự kiện, dự án tiêu biểu để xem cách làm nào hiệu quả, khoảng trống nào chưa được lấp, từ đó rút ra bài học cho Tam Linh Vũ Khúc. Các đơn vị này cùng tranh sự chú ý của công chúng với dự án, nhưng cũng là nơi nhóm có thể học hỏi và kết nối về sau.
 
-| Đối thủ | Điểm mạnh | Hạn chế | Bài học cho Tam Linh Vũ Khúc |
+| Đối thủ cạnh tranh | Điểm mạnh | Điểm yếu | Bài học rút ra |
 |---|---|---|---|
-| Giải Vô địch các đội mạnh toàn quốc lần II (Đà Lạt, 4/2026) | Quy mô quốc gia, 16 đoàn mạnh; đơn vị tổ chức uy tín; truyền thông số lan rộng | Xa các đoàn phía Bắc; tập trung vào thành tích, ít kể chuyện người làm nghề | Khoảng trống sân chơi ở phía Bắc và trong trường đại học |
-| Giải Lân Sư Rồng quốc tế (TP.HCM, 4/2026) | 15 đoàn, trong đó 5 đoàn quốc tế; trình độ chuyên môn cao | Hướng tới đoàn chuyên nghiệp hàng đầu, khó với đoàn nhỏ, CLB sinh viên | Mở cửa cho đoàn nhỏ và CLB sinh viên |
-| Liên hoan Lân, Sư, Rồng quốc tế Quy Nhơn – Gia Lai (8/2026) | Gắn với Năm Du lịch quốc gia; lễ hội đường phố thu hút công chúng | Thiên về quảng bá du lịch hơn tôn vinh người làm nghề | Kết hợp thi đấu và hoạt động cộng đồng để thu hút khán giả |
-| 1 Kiếp 2 Vibe (ĐH FPT Cần Thơ) | Khai thác hành trình khổ luyện phía sau múa lân | Phạm vi phía Nam; chủ yếu là nội dung truyền thông | Câu chuyện người tập có sức chạm; Tam Linh Vũ Khúc bổ sung giải đấu thật và tôn vinh cả nghệ nhân chế tác |
+| **Giải Vô địch các đội mạnh Lân Sư Rồng toàn quốc lần II** (Quảng trường Lâm Viên, Đà Lạt, 8–10/4/2026) | Quy mô quốc gia, 16 đoàn tinh hoa tham dự, tăng 6 đoàn so với lần đầu.<br>Đơn vị tổ chức có uy tín.<br>Quảng trường sức chứa 30 nghìn người kín chỗ; giải lan rộng trên nền tảng số và được báo chí đưa tin (Nhân Dân, Báo Lâm Đồng). | Tổ chức xa các đoàn phía Bắc.<br>Truyền thông tập trung vào thành tích thi đấu, ít kể câu chuyện người làm nghề phía sau màn trình diễn. | Một giải đấu được truyền thông bài bản có thể trở thành sản phẩm truyền thông, không chỉ là sự kiện thể thao.<br>Phía Bắc và môi trường đại học còn trống sân chơi, đây là chỗ đứng của giải "Thiên Linh Tranh Vũ".<br>Đặt câu chuyện người làm nghề song song với kết quả thi đấu. |
+| **Giải Lân Sư Rồng quốc tế** (TP.HCM, 4/2026) | 15 đoàn tham dự, trong đó có 5 đoàn quốc tế.<br>Trình độ chuyên môn cao, nâng tầm bộ môn. | Hướng tới các đoàn chuyên nghiệp hàng đầu, khó tiếp cận với đoàn nhỏ và CLB sinh viên.<br>Các đoàn phía Bắc ít có cơ hội góp mặt để cọ xát. | Mở cửa cho đoàn nhỏ và CLB sinh viên, để giải đấu là nơi cọ xát, học hỏi chứ không chỉ là nơi tranh thành tích.<br>Chuẩn chuyên môn vẫn cần được giữ, thông qua cố vấn chuyên môn và đội ngũ trọng tài. |
+| **Liên hoan Lân, Sư, Rồng quốc tế Quy Nhơn – Gia Lai** (8/2026) | Gắn với Năm Du lịch quốc gia.<br>Lễ hội đường phố đưa bộ môn đến gần và thu hút công chúng. | Mục tiêu quảng bá du lịch nhiều hơn tôn vinh người làm nghề.<br>Diễn ra theo dịp, tổ chức ở miền Trung. | Kết hợp thi đấu với các hoạt động cộng đồng (biểu diễn khai mạc, booth "Tam Linh Kỳ Nguyện", cuộc thi "Tam Linh Khắc Họa") để khán giả có chỗ tham gia, không chỉ ngồi xem.<br>Giữ người làm nghề ở vị trí trung tâm của thông điệp. |
+| **1 Kiếp 2 Vibe** (Trường Đại học FPT Cần Thơ) | Khai thác hành trình khổ luyện phía sau múa lân, một chất liệu có sức chạm.<br>Là dự án truyền thông về Lân Sư Rồng trong cùng hệ thống Trường Đại học FPT. | Phạm vi ở phía Nam.<br>Chủ yếu là nội dung truyền thông, chưa tạo ra một sân chơi thực tế cho các đoàn. | Câu chuyện người tập là chất liệu có sức chạm; Tam Linh Vũ Khúc kể tiếp bằng phim tài liệu "Tam Linh Bách Luyện".<br>Bổ sung một giải đấu thật và mở rộng sự tôn vinh tới cả nghệ nhân chế tác.<br>Nhóm tham khảo dự án này khi đặt mục tiêu chiến dịch (mục 4.2). |
 
-*Bảng 3.15. Phân tích đối thủ cạnh tranh trực tiếp*
+*Bảng 3.15. Phân tích đối thủ cạnh tranh/đối tác tiềm năng*
+
+> Ghi chú: FINAL REPORT (mục 1.1) nhắc tới Giải Lân Sư Rồng quốc tế mở rộng – Cúp Chợ Lớn HTV tại TP.HCM, lần thứ VIII năm 2026, gần 50 đoàn trong nước và quốc tế. **[CẦN XÁC NHẬN DỮ LIỆU: đây có phải cùng giải "15 đoàn, 5 đoàn quốc tế" ở bảng trên không]**
+
+Ngoài bốn đối thủ trực tiếp, nhóm cũng xem xét các dự án văn hóa nghệ thuật của sinh viên cùng hướng tới người trẻ. Các dự án này không nói về Lân Sư Rồng nhưng cùng tranh sự chú ý của đối tượng mục tiêu, và cho thấy những cách làm có thể tham khảo.
 
 | Đối thủ | Điểm mạnh | Hạn chế | Bài học cho Tam Linh Vũ Khúc |
 |---|---|---|---|
@@ -329,7 +333,7 @@ Tam Linh Vũ Khúc không có đối thủ thương mại theo nghĩa thông th�
 | Kỳ mộng dân gian (Học viện Báo chí và Tuyên truyền, 2026) | Dùng LED mapping kể lại truyện dân gian | Chi phí công nghệ cao | Ngôn ngữ thị giác hiện đại thu hút người trẻ, nhưng cần cân đối ngân sách |
 | FPT Tích Tịch Tình Tang 2026 | Cuộc thi nhạc cụ dân tộc toàn quốc của ĐH FPT; giải thưởng lớn; có sẵn hệ thống truyền thông của trường | Tập trung vào âm nhạc, không chạm tới Lân Sư Rồng | Cạnh tranh sự chú ý của sinh viên FPT cùng thời điểm; cần lịch truyền thông riêng, tránh trùng |
 
-*Bảng 3.16. Phân tích đối thủ cạnh tranh gián tiếp*
+*Bảng 3.16. Các dự án văn hóa nghệ thuật cùng hướng tới người trẻ (đối thủ gián tiếp)*
 
 **Điểm khác biệt của Tam Linh Vũ Khúc.**
 
