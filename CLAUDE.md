@@ -7,7 +7,7 @@
 - Tài liệu, ghi chú để trong `docs/`; mã nguồn để trong `src/`.
 
 ## Tài liệu dự án trên Google Drive
-- Tài liệu (Docs, Sheets, Word) nằm trên Google Drive, không upload lên kho này. Khi cần thì đọc thẳng từ Drive bằng Google Drive connector.
-- Bắt đầu bằng cách tìm và đọc Google Doc tên **"[CLAUDE] MỤC LỤC DRIVE – TAM LINH VŨ KHÚC"** (Drive `search_files` với `title contains 'MỤC LỤC DRIVE'`). Doc này có tóm tắt dự án, ID và nội dung chính của từng file.
-- Kho này đang công khai: **không** chép ID file Drive, số điện thoại, email hay dữ liệu cá nhân nào vào kho.
-- Có file mới trên Drive thì cập nhật vào Google Doc mục lục, không cập nhật vào kho.
+- Bản sao Docs, Sheets, Word và PDF của folder Drive dự án nằm trong `docs/drive/`, giữ nguyên cấu trúc thư mục trên Drive. Đọc `docs/drive/README.md` trước: file này ghi định dạng và danh sách các PDF lớn chưa có trong kho.
+- Trang đã quyết định (03/12/2026) giữ kho public và upload toàn bộ tài liệu, kể cả file có thông tin nhân sự.
+- Bản gốc mới nhất vẫn ở trên Drive. Khi cần bản mới thì đọc từ Drive bằng Google Drive connector rồi cập nhật lại `docs/drive/`.
+- Google Doc **"[CLAUDE] MỤC LỤC DRIVE – TAM LINH VŨ KHÚC"** (tìm bằng `title contains 'MỤC LỤC DRIVE'`) có tóm tắt dự án và nội dung chính của từng file.
