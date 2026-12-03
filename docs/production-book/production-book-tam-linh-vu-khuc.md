@@ -1005,6 +1005,8 @@ Năm 2026, Lân Sư Rồng có mặt dày hơn trên các sân đấu, không ch
 
 *Bảng 3.17. Điểm khác biệt của Tam Linh Vũ Khúc so với các đối thủ*
 
+**Kết luận Chương 03.** Ở chương này, nhóm đã nắm được các xu hướng truyền thông liên quan đến Lân Sư Rồng, hiểu rõ đặc điểm của đối tượng mục tiêu và các bên liên quan, đánh giá thế mạnh của từng kênh truyền thông, đồng thời rút ra bài học từ các dự án, giải đấu cùng lĩnh vực. Đây là cơ sở để nhóm xây dựng chiến lược và chiến thuật phù hợp cho từng giai đoạn của chiến dịch, từ "Tam Linh Điểm Nhãn", "Tam Linh Bách Luyện" đến "Tam Linh Hiển Hách". Mục tiêu là chọn đúng cách truyền thông, tiếp cận đúng đối tượng, lan tỏa thông điệp "Chạm Tam Linh, Vinh Tâm Sức", và tạo nền tảng cho phần "Phát triển chiến lược" ở chương tiếp theo.
+
 ---
 
 # CHƯƠNG 04. PHÁT TRIỂN CHIẾN LƯỢC
