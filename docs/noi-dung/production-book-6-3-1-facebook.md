@@ -49,3 +49,22 @@ Throughout the campaign, the Tam Linh Vũ Khúc Fanpage implemented content acro
 - Bài về phim "Tam Linh Bách Luyện" xếp vào pillar Câu chuyện (Inspiration), theo Bảng 5.4 trong FINAL REPORT.
 - "Các vị trí trong một phần thi đấu" và "Các động tác viral" lấy từ TIMELINE TỔNG của MTP Tam Linh Vũ Khúc.
 - Tổng kế hoạch: 80 bài. Thực tế 89 bài, nhiều hơn vì có thêm chuỗi 14 video các đoàn và các bài phát sinh trong giải.
+
+
+## Số bài thực tế giai đoạn 06/11 – 03/12/2026 (từ file Meta theo bài viết)
+
+Nguồn: `docs/so-lieu/facebook/Nov-06-2026_Dec-03-2026_bai-viet.csv` (63 bài). Bảng phân loại từng bài: `docs/so-lieu/facebook/phan-loai-pillar-06-11_03-12.csv`.
+
+| Content pillar | Số bài | Gồm |
+|---|---|---|
+| Kiến thức và giải mã Lân Sư Rồng | 0 | |
+| Ý nghĩa bài biểu diễn | 1 | Khám phá các bài múa thi đấu trong Lân Sư Rồng |
+| Giá trị con người trong bộ môn | 0 | |
+| Câu chuyện VĐV, HLV, đoàn/CLB | 33 | 14 video các đoàn sẵn sàng tham gia giải; "Tâm sự chiến binh trước thềm giải đấu"; "Những người truyền lửa đến lớp trẻ"; 17 video phần thi của từng đoàn (9 Rồng truyền thống, 8 Lân Địa Bửu) |
+| Nội dung giải trí | 0 | |
+| Cập nhật thông tin và giải đấu | 28 | Coming soon, 2 bài kick-off, điều lệ, địa điểm, đếm ngược, Hội đồng trọng tài, đơn vị tổ chức, hướng dẫn di chuyển, agenda, CLB biểu diễn, lưu ý khán giả, thứ tự thi đấu, 7 bài live update và khai mạc, video cổ vũ, 2 bài kết quả, Ngày Văn hóa Việt Nam, lời cảm ơn, 2 bài recap, aftermovie |
+| Khác | 1 | Đổi ảnh bìa (không tính vào pillar) |
+| **Tổng** | **63** | |
+
+- 17 video phần thi của các đoàn được xếp vào pillar Câu chuyện vì mục đích là ghi nhận màn trình diễn của từng đoàn. Nếu nhóm muốn xếp vào Ý nghĩa bài biểu diễn thì chuyển 17 bài này sang.
+- Cột "Số lượng thực tế" của bảng 6.3.1 vẫn cần file Meta theo bài viết cho giai đoạn 25/09 – 05/11/2026 để cộng thêm phần GĐ1, GĐ2.

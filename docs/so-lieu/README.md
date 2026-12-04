@@ -8,3 +8,5 @@ File xuất từ công cụ thống kê của Facebook và TikTok, tải lên ng
 
 ## Facebook – `facebook/`
 - `Sep-25-2026_Dec-04-2026_1703204077817563.csv`: file xuất từ Meta Business Suite cho Trang "TAM LINH VŨ KHÚC", từ 25/09 đến 04/12/2026. Có số liệu theo ngày: lượt tương tác của người dùng và các loại phản hồi tiêu cực (ẩn bài, báo spam, bỏ thích Trang…). Trong cả giai đoạn không có phản hồi tiêu cực nào.
+- `Nov-06-2026_Dec-03-2026_bai-viet.csv`: file xuất từ Meta Business Suite theo **từng bài viết** (63 bài) của Trang "TAM LINH VŨ KHÚC", đăng từ 06/11 đến 03/12/2026. Có tiêu đề, loại bài, giờ đăng, link, lượt xem, tương tác, lượt chia sẻ. Còn thiếu file tương tự cho 25/09 – 05/11/2026.
+- `phan-loai-pillar-06-11_03-12.csv`: 63 bài trên, đã xếp theo content pillar (dùng cho mục 6.3.1 Production Book).
