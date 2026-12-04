@@ -8,7 +8,7 @@
 
 ### 6.3.2. TikTok "Tam Linh Vũ Khúc"
 
-Kênh TikTok "Tam Linh Vũ Khúc" bắt đầu hoạt động từ ngày [30/09/2026], đăng trung bình [3–4] video mỗi tuần.
+Kênh TikTok "Tam Linh Vũ Khúc" bắt đầu hoạt động từ ngày 30/09/2026, đăng trung bình [3–4] video mỗi tuần.
 
 | CONTENT PILLAR | THỜI GIAN TRIỂN KHAI | SỐ LƯỢNG KẾ HOẠCH | SỐ LƯỢNG THỰC TẾ |
 |---|---|---|---|
@@ -23,7 +23,7 @@ Kênh TikTok "Tam Linh Vũ Khúc" bắt đầu hoạt động từ ngày [30/09/
 
 ### 6.3.2. TikTok "Tam Linh Vũ Khúc":
 
-The "Tam Linh Vũ Khúc" TikTok channel was launched on [September 30, 2026], and posts [3–4] videos per week.
+The "Tam Linh Vũ Khúc" TikTok channel was launched on September 30, 2026, and posts [3–4] videos per week.
 
 | CONTENT PILLAR | IMPLEMENTATION TIME | PLANNED NUMBER | ACTUAL NUMBER |
 |---|---|---|---|
@@ -41,3 +41,9 @@ The "Tam Linh Vũ Khúc" TikTok channel was launched on [September 30, 2026], an
 - **Câu chuyện người làm nghề:** "Điều gì khiến bạn vẫn kiên trì với đam mê" (21/10); short film trích từ phim "Tam Linh Bách Luyện" (từ 5/11); tôn vinh VĐV nữ (20/10); chuỗi 14 video các đoàn xác nhận tham gia giải (GĐ3).
 - **Cập nhật thông tin:** coming soon dự án (28–29/9); teaser, poster, trailer (31/10), đếm ngược và công chiếu phim (3–4/11); thông tin cuộc thi Tam Linh Khắc Họa và Tam Linh Kỳ Nguyện; thông tin giải Thiên Linh Tranh Vũ.
 - Ngày lấy theo sheet "3. KẾ HOẠCH TRUYỀN THÔNG ONLINE"; sheet này không tách riêng bài TikTok, nên số video thực tế phải đếm trên TikTok Studio.
+
+## Số liệu kênh TikTok (file Overview, 03/12/2025 – 02/12/2026)
+
+- Ngày có lượt xem đầu tiên: 30/09/2026, nên lấy làm ngày ra mắt kênh.
+- Tổng đến 02/12/2026: 376.031 lượt xem video, 6.709 lượt xem trang cá nhân, 12.099 lượt thích, 253 bình luận, 2.010 lượt chia sẻ.
+- File Overview chỉ có số liệu theo ngày của cả kênh, không có danh sách video, nên cột số lượng thực tế và tần suất đăng mỗi tuần vẫn cần danh sách video.
