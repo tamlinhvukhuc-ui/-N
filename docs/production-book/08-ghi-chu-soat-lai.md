@@ -44,12 +44,10 @@ Mức ưu tiên:
 
 | STT | Vấn đề | Vị trí | Việc cần làm | Ưu tiên |
 |---|---|---|---|---|
-| 3.1 | Số thực chi | 6.5 | Nhóm gửi số thực chi | A |
 | 3.2 | Ba con số tổng kinh phí giải: 114.170.000 (dự trù thẻ 2), 122.371.000 (sheet ngân sách masterplan: 112.371.000 + 10.000.000 phát sinh) và 123.371.000 (trang Overview masterplan, Đề án) | 4.7.1.1, 4.9 | Chốt một con số | A |
 | 3.3 | Giá trị tài trợ thực nhận từ DL Media Group (Bạc) và BlueSky (Đồng hành); phần quỹ dự án, FCOC | 4.9, 6.5 | Bổ sung | A |
 | 3.4 | Khoản nhà trường, PDP hỗ trợ (49.500.000) và phần còn lại (64.670.000) | 4.7.1.1 | Xác nhận | B |
-| 3.5 | Đã có dự trù chi phí ngoài giải (34.078.662 đ). Còn thiếu: chi phí "Tam Linh Khí Fact", in ấn CLB; số lượng cờ "Kỳ Nguyện"; nghĩa của "TTO", "VC"; giải thưởng "Tam Linh Khắc Họa" 5.500.000 đ (thể lệ) so với 1.000.000 đ (budget); cột "Thực chi" | 4.7.2.7, 4.9 | Bổ sung | B |
-| 3.6 | Tổng giải thưởng "Tam Linh Khắc Họa": thể lệ tính ra 5.500.000, poster ghi "6 triệu đồng" | 4.7.2.5 | Thống nhất | C |
+| 3.5 | Đã có dự trù chi phí ngoài giải (34.078.662 đ). Còn thiếu: chi phí "Tam Linh Khí Fact", in ấn CLB (nếu có); số lượng cờ "Kỳ Nguyện" | 4.7.2.7, 4.9 | Bổ sung | C |
 
 ## 4. Hoạt động truyền thông
 

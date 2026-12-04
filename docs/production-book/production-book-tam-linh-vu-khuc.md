@@ -1375,7 +1375,7 @@ Nguyên tắc vận hành: Hải Ngân lập lịch và kiểm duyệt nội dun
 | Yêu cầu bắt buộc | Có đủ ba linh vật Lân, Sư, Rồng; ba linh vật liên kết trong một tổng thể; bảo đảm tính nhận diện của một lá cờ; tôn trọng giá trị văn hóa; tự thực hiện (không nhận tác phẩm tạo hoàn toàn bằng AI) |
 | Hình thức | Thiết kế 2D, 3D hoặc vẽ tay; kích thước 70 × 110 cm; khuyến nghị 300 DPI trở lên; gửi qua email của dự án |
 | Tiêu chí chấm (100 điểm) | Đáp ứng chủ đề và yêu cầu ba linh vật 20%; Ý tưởng và thông điệp 25%; Sáng tạo 20%; Thẩm mỹ và kỹ thuật 20%; Khai thác yếu tố văn hóa 15% |
-| Giải thưởng (gần 6.000.000 đồng) | 01 Nhất: bảng vẽ Wacom trị giá 3.000.000 đ; 02 Nhì: 500.000 đ/giải; 05 Ba: 200.000 đ/giải; 01 Bình chọn: 500.000 đ. Tác phẩm Nhất được in thành cờ trao cho các đoàn tại giải |
+| Giải thưởng (gần 6.000.000 đồng) | 01 Nhất: bảng vẽ Wacom trị giá 3.000.000 đ; 02 Nhì: 500.000 đ/giải; 05 Ba: 200.000 đ/giải; 01 Bình chọn: 500.000 đ. Tác phẩm Nhất được in thành cờ trao cho các đoàn tại giải. Theo thể lệ ban đầu; sau khi đổi hình thức, các bài thi gửi về được hỗ trợ tổng 1.000.000 đ |
 | Tiến trình | Nhận bài 09–16/10; sơ loại 17/10; bình chọn online 18–20/10; công bố 21/10 (sau đó gia hạn nhận bài) **[CẦN XÁC NHẬN DỮ LIỆU: mốc gia hạn chính xác]** |
 | Giám khảo | Lưu Hiểu Long; thầy Hoàng Thắng **[CẦN XÁC NHẬN DỮ LIỆU: chức danh giám khảo]** |
 
@@ -1421,8 +1421,8 @@ Dự án không chạy quảng cáo trả phí. Chi phí online chủ yếu là 
 
 | Hạng mục | Dự trù (đ) | Ghi chú |
 |---|---|---|
-| Giải thưởng cuộc thi "Tam Linh Khắc Họa" | 5.500.000 | Theo thể lệ: 3.000.000 + 2 × 500.000 + 5 × 200.000 + 500.000 |
-| Sản xuất phim "Tam Linh Bách Luyện" | 12.707.400 | Nhóm "Chi phí quay phim" trong bảng budget (Bảng 4.31) **[CẦN XÁC NHẬN DỮ LIỆU: toàn bộ khoản này dành cho phim]** |
+| Hỗ trợ bài thi "Tam Linh Khắc Họa" | 1.000.000 | Thể lệ ban đầu có giải thưởng gần 6.000.000 đ; do đổi hình thức ngày 20/10, các bài thi gửi về được hỗ trợ tổng 1.000.000 đ |
+| Sản xuất phim "Tam Linh Bách Luyện" | 12.707.400 | Gồm quay, dựng, xăng xe, đèn, ăn uống, cảm ơn bối cảnh (Bảng 4.31) |
 | Sản xuất "Tam Linh Khí Fact", nội dung TikTok | **[CẦN XÁC NHẬN DỮ LIỆU]** | |
 | Quảng cáo trả phí | 0 | Không sử dụng |
 
@@ -1474,19 +1474,19 @@ Ngân sách dự án gồm hai phần: chi phí tổ chức giải "Thiên Linh 
 |---|---|---|---|---|---|
 | **A** | **Giải "Thiên Linh Tranh Vũ"** | Theo Bảng 4.16; trong đó 49.500.000 đ do nhà trường, PDP hỗ trợ | | | **114.170.000** |
 | **B** | **Truyền thông ngoài giải** | | | | **34.078.662** |
-| 1 | Chi phí quay phim | Chi phí quay, dựng | 1 | 9.000.000 | 9.000.000 |
+| 1 | Quay phim "Tam Linh Bách Luyện" | Chi phí quay, dựng | 1 | 9.000.000 | 9.000.000 |
 | | | Xăng xe | 1 | 1.000.000 | 1.000.000 |
 | | | Đèn | 1 | 1.700.000 | 1.700.000 |
 | | | Ăn uống | 1 | 507.400 | 507.400 |
 | | | Cảm ơn bối cảnh (giỏ hoa quả) | 2 | 250.000 | 500.000 |
 | | | *Cộng* | | | *12.707.400* |
-| 2 | Cuộc thi "Tam Linh Khắc Họa" | Chi phí hỗ trợ | 1 | 1.000.000 | 1.000.000 |
+| 2 | Cuộc thi "Tam Linh Khắc Họa" | Hỗ trợ các bài thi gửi về | 1 | 1.000.000 | 1.000.000 |
 | 3 | Cờ "Kỳ Nguyện" | In cờ | **[CẦN XÁC NHẬN DỮ LIỆU]** | 3.135.000 | 3.135.000 |
 | 4 | Thiết kế Key Visual | Thiết kế KV demo | 1 | 4.500.000 | 4.500.000 |
 | | | Thiết kế KV chính thức | 1 | 8.000.000 | 8.000.000 |
 | | | *Cộng* | | | *12.500.000* |
-| 5 | TTO | Bình nước | 1 | 891.000 | 891.000 |
-| | | In ấn TTO và VC | 1 | 2.746.262 | 2.746.262 |
+| 5 | Booth truyền thông offline (TTO) "Tam Linh Kỳ Nguyện" | Bình nước | 1 | 891.000 | 891.000 |
+| | | In ấn booth và vận chuyển | 1 | 2.746.262 | 2.746.262 |
 | | | Ghim | 10 | 31.200 | 312.000 |
 | | | Giấy note | 1 | 252.000 | 252.000 |
 | | | Bút | 10 | 7.000 | 70.000 |
@@ -1496,10 +1496,7 @@ Ngân sách dự án gồm hai phần: chi phí tổ chức giải "Thiên Linh 
 
 *Bảng 4.31. Tổng ngân sách dự kiến*
 
-> Ghi chú:
-> - Phần B lấy nguyên từ bảng budget các chi phí ngoài giải của nhóm (tổng dự trù 34.078.662 đ). Cột "Thực chi" trong bảng budget chưa có số liệu.
-> - **[CẦN XÁC NHẬN DỮ LIỆU]** "TTO" và "VC" là viết tắt của hạng mục nào. Theo timeline truyền thông, TTO gắn với booth "Tam Linh Kỳ Nguyện" tại sảnh Alpha, Delta; cần nhóm xác nhận.
-> - **[CẦN XÁC NHẬN DỮ LIỆU]** Bảng budget ghi chi phí hỗ trợ "Tam Linh Khắc Họa" là 1.000.000 đ, trong khi thể lệ cuộc thi ghi tổng giải thưởng 5.500.000 đ (Bảng 4.28). Cần xác nhận giải thưởng được chi từ nguồn nào và có nằm trong ngân sách hay không.
+> Ghi chú: phần B lấy từ bảng budget các chi phí ngoài giải của nhóm (tổng dự trù 34.078.662 đ). Do cuộc thi "Tam Linh Khắc Họa" đổi hình thức ngày 20/10, nhóm không trao giải thưởng theo thể lệ; các bài thi gửi về được hỗ trợ tổng chi phí 1.000.000 đ.
 
 **Nguồn kinh phí dự kiến.**
 
@@ -1525,7 +1522,7 @@ Ngân sách dự án gồm hai phần: chi phí tổ chức giải "Thiên Linh 
 
 *Bảng 4.33. Các hạng tài trợ*
 
-Chi phí thực tế được trình bày tại mục 6.5.
+Tổng hợp chi phí chiến dịch được trình bày tại mục 6.5.
 
 ---
 
@@ -2430,21 +2427,24 @@ Mục tiêu UGC theo bộ KPI đã chốt là 150. Số nội dung có căn cứ
 
 ## 6.5. Tổng chi phí chiến dịch
 
-| Hạng mục | Dự trù (đồng) | Thực chi (đồng) | Nguồn |
-|---|---:|---:|---|
-| Sân khấu và kỹ thuật | 25.000.000 | **[chờ số liệu]** | Nhà trường, PDP hỗ trợ |
-| Chuyên môn (trọng tài, khách sạn trọng tài) | 16.800.000 | **[chờ số liệu]** | |
-| Giải thưởng và vinh danh | 37.220.000 | **[chờ số liệu]** | Tiền thưởng Nhất, Nhì, Ba: Nhà trường, PDP hỗ trợ |
-| Đại biểu và hậu cần | 6.975.000 | **[chờ số liệu]** | |
-| Nhân sự Ban Tổ chức | 14.675.000 | **[chờ số liệu]** | Chi phí cán bộ, giảng viên: Nhà trường, PDP hỗ trợ |
-| Chương trình và truyền thông | 13.500.000 | **[chờ số liệu]** | |
-| **Tổng giải "Thiên Linh Tranh Vũ"** | **114.170.000** | **[chờ số liệu]** | |
-| Hoạt động online, booth, phim tài liệu | Xem mục 4.7.2.7 | **[chờ số liệu]** | |
-| **Tổng chiến dịch** | **[chờ số liệu]** | **[chờ số liệu]** | |
+| Hạng mục | Dự trù (đồng) | Nguồn |
+|---|---:|---|
+| Sân khấu và kỹ thuật | 25.000.000 | Nhà trường, PDP hỗ trợ |
+| Chuyên môn (trọng tài, khách sạn trọng tài) | 16.800.000 | |
+| Giải thưởng và vinh danh | 37.220.000 | Tiền thưởng Nhất, Nhì, Ba: Nhà trường, PDP hỗ trợ |
+| Đại biểu và hậu cần | 6.975.000 | |
+| Nhân sự Ban Tổ chức | 14.675.000 | Chi phí cán bộ, giảng viên: Nhà trường, PDP hỗ trợ |
+| Chương trình và truyền thông | 13.500.000 | |
+| **Tổng giải "Thiên Linh Tranh Vũ"** | **114.170.000** | |
+| Quay phim "Tam Linh Bách Luyện" | 12.707.400 | |
+| Hỗ trợ bài thi "Tam Linh Khắc Họa" | 1.000.000 | |
+| Cờ "Kỳ Nguyện" | 3.135.000 | |
+| Thiết kế Key Visual | 12.500.000 | |
+| Booth truyền thông offline "Tam Linh Kỳ Nguyện" | 4.736.262 | |
+| **Tổng truyền thông ngoài giải** | **34.078.662** | |
+| **Tổng chiến dịch** | **148.248.662** | |
 
-*Bảng 6.24. Chi phí chiến dịch: dự trù và thực chi*
-
-Nhóm sẽ bổ sung số thực chi, số tiền tài trợ thực nhận của DL Media Group và BlueSky, cùng phần chênh lệch so với dự trù.
+*Bảng 6.24. Tổng chi phí chiến dịch*
 
 ---
 
@@ -2663,12 +2663,10 @@ Mức ưu tiên:
 
 | STT | Vấn đề | Vị trí | Việc cần làm | Ưu tiên |
 |---|---|---|---|---|
-| 3.1 | Số thực chi | 6.5 | Nhóm gửi số thực chi | A |
 | 3.2 | Ba con số tổng kinh phí giải: 114.170.000 (dự trù thẻ 2), 122.371.000 (sheet ngân sách masterplan: 112.371.000 + 10.000.000 phát sinh) và 123.371.000 (trang Overview masterplan, Đề án) | 4.7.1.1, 4.9 | Chốt một con số | A |
 | 3.3 | Giá trị tài trợ thực nhận từ DL Media Group (Bạc) và BlueSky (Đồng hành); phần quỹ dự án, FCOC | 4.9, 6.5 | Bổ sung | A |
 | 3.4 | Khoản nhà trường, PDP hỗ trợ (49.500.000) và phần còn lại (64.670.000) | 4.7.1.1 | Xác nhận | B |
-| 3.5 | Đã có dự trù chi phí ngoài giải (34.078.662 đ). Còn thiếu: chi phí "Tam Linh Khí Fact", in ấn CLB; số lượng cờ "Kỳ Nguyện"; nghĩa của "TTO", "VC"; giải thưởng "Tam Linh Khắc Họa" 5.500.000 đ (thể lệ) so với 1.000.000 đ (budget); cột "Thực chi" | 4.7.2.7, 4.9 | Bổ sung | B |
-| 3.6 | Tổng giải thưởng "Tam Linh Khắc Họa": thể lệ tính ra 5.500.000, poster ghi "6 triệu đồng" | 4.7.2.5 | Thống nhất | C |
+| 3.5 | Đã có dự trù chi phí ngoài giải (34.078.662 đ). Còn thiếu: chi phí "Tam Linh Khí Fact", in ấn CLB (nếu có); số lượng cờ "Kỳ Nguyện" | 4.7.2.7, 4.9 | Bổ sung | C |
 
 ## 4. Hoạt động truyền thông
 

@@ -348,18 +348,21 @@ Mục tiêu UGC theo bộ KPI đã chốt là 150. Số nội dung có căn cứ
 
 ## 6.5. Tổng chi phí chiến dịch
 
-| Hạng mục | Dự trù (đồng) | Thực chi (đồng) | Nguồn |
-|---|---:|---:|---|
-| Sân khấu và kỹ thuật | 25.000.000 | **[chờ số liệu]** | Nhà trường, PDP hỗ trợ |
-| Chuyên môn (trọng tài, khách sạn trọng tài) | 16.800.000 | **[chờ số liệu]** | |
-| Giải thưởng và vinh danh | 37.220.000 | **[chờ số liệu]** | Tiền thưởng Nhất, Nhì, Ba: Nhà trường, PDP hỗ trợ |
-| Đại biểu và hậu cần | 6.975.000 | **[chờ số liệu]** | |
-| Nhân sự Ban Tổ chức | 14.675.000 | **[chờ số liệu]** | Chi phí cán bộ, giảng viên: Nhà trường, PDP hỗ trợ |
-| Chương trình và truyền thông | 13.500.000 | **[chờ số liệu]** | |
-| **Tổng giải "Thiên Linh Tranh Vũ"** | **114.170.000** | **[chờ số liệu]** | |
-| Hoạt động online, booth, phim tài liệu | Xem mục 4.7.2.7 | **[chờ số liệu]** | |
-| **Tổng chiến dịch** | **[chờ số liệu]** | **[chờ số liệu]** | |
+| Hạng mục | Dự trù (đồng) | Nguồn |
+|---|---:|---|
+| Sân khấu và kỹ thuật | 25.000.000 | Nhà trường, PDP hỗ trợ |
+| Chuyên môn (trọng tài, khách sạn trọng tài) | 16.800.000 | |
+| Giải thưởng và vinh danh | 37.220.000 | Tiền thưởng Nhất, Nhì, Ba: Nhà trường, PDP hỗ trợ |
+| Đại biểu và hậu cần | 6.975.000 | |
+| Nhân sự Ban Tổ chức | 14.675.000 | Chi phí cán bộ, giảng viên: Nhà trường, PDP hỗ trợ |
+| Chương trình và truyền thông | 13.500.000 | |
+| **Tổng giải "Thiên Linh Tranh Vũ"** | **114.170.000** | |
+| Quay phim "Tam Linh Bách Luyện" | 12.707.400 | |
+| Hỗ trợ bài thi "Tam Linh Khắc Họa" | 1.000.000 | |
+| Cờ "Kỳ Nguyện" | 3.135.000 | |
+| Thiết kế Key Visual | 12.500.000 | |
+| Booth truyền thông offline "Tam Linh Kỳ Nguyện" | 4.736.262 | |
+| **Tổng truyền thông ngoài giải** | **34.078.662** | |
+| **Tổng chiến dịch** | **148.248.662** | |
 
-*Bảng 6.24. Chi phí chiến dịch: dự trù và thực chi*
-
-Nhóm sẽ bổ sung số thực chi, số tiền tài trợ thực nhận của DL Media Group và BlueSky, cùng phần chênh lệch so với dự trù.
+*Bảng 6.24. Tổng chi phí chiến dịch*
