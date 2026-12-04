@@ -1,0 +1,16 @@
+#### Tính chính danh văn hóa và quá trình chuyên nghiệp hóa: nghi lễ là "mỏ neo bản sắc"
+
+Lân Sư Rồng hiện đứng trên hai nền tảng cùng lúc. Về văn hóa, bộ môn gắn với lễ hội, tín ngưỡng và được Nhà nước khuyến khích trong Chiến lược phát triển văn hóa đến năm 2030 (Quyết định 1909/QĐ-TTg). Về thể thao, bộ môn đang được chuyên nghiệp hóa: Liên đoàn Lân Sư Rồng Việt Nam được thành lập năm 2023, Giải Vô địch các đội mạnh Lân Sư Rồng toàn quốc lần thứ II (2026) do Cục Thể dục Thể thao Việt Nam, Liên đoàn và Sở Văn hóa, Thể thao và Du lịch tỉnh Lâm Đồng phối hợp tổ chức, và năm 2026 bộ môn lần đầu được đưa vào chương trình thi đấu của Đại hội Thể thao toàn quốc lần thứ X, và Chiến lược phát triển thể dục, thể thao đến năm 2030 (Quyết định 1189/QĐ-TTg) tạo thêm căn cứ cho hướng đi này.
+
+Hai nền tảng này không có vị trí như nhau trong suy nghĩ của người trẻ. Tính chính danh văn hóa, tức việc bộ môn được thừa nhận là một phần của văn hóa dân tộc, đã có sẵn: trong khảo sát, 38,7% người trả lời xem Lân Sư Rồng là nghệ thuật dân gian, 42,2% xếp vào văn hóa lễ hội, và "truyền thống", "văn hóa" là những từ được nhắc nhiều khi mô tả bộ môn. Ngược lại, khung thể thao còn rất mới với họ (khoảng 1,3% chọn "môn thể thao đấu giải"). Mục 2.1.3 đã chỉ ra thế khó của người làm nghề: nếu chỉ dừng ở hình ảnh rực rỡ thì bộ môn tiếp tục bị xem là trò giải trí mùa vụ, còn nếu chỉ nói về kỹ thuật thì nội dung lại khó tiếp cận với công chúng phổ thông.
+
+Tam Linh Vũ Khúc dùng các yếu tố nghi lễ làm "mỏ neo bản sắc": bắt đầu từ những biểu tượng văn hóa mà người trẻ đã quen và đã thừa nhận, rồi từ đó dẫn họ sang khung thể thao.
+
+- **"Tam Linh"** là ba linh vật Lân, Sư, Rồng, biểu tượng của sức mạnh và may mắn, đồng thời là thành quả của nghệ nhân chế tác và công truyền dạy của huấn luyện viên (Big Idea, mục 3.3.1). Cái tên nối biểu tượng văn hóa với con người làm nghề.
+- **"Khai quang Điểm nhãn"** là nghi thức biến chiếc đầu Lân khung tre giấy bồi thành linh vật (Tam Linh Khí Fact, bài ngày 07/10). Dự án lấy tên nghi thức này đặt cho Giai đoạn 1 – Tam Linh Điểm Nhãn, giai đoạn khởi đầu trước khi bước sang khổ luyện (Tam Linh Bách Luyện) và thi đấu (Tam Linh Hiển Hách).
+- **Nghi lễ cũng là yêu cầu kỹ thuật.** Theo Ban chuyên môn FCOC, nhấc chiếc đầu Lân nặng khoảng 5 kg và giữ thăng bằng để thực hiện "hình pháp", "tam bái" là thử thách lớn với người mới (mục 2.1.4). Động tác mang ý nghĩa nghi lễ chính là nơi thể hiện thể lực và kỹ thuật của vận động viên.
+- **Tại giải đấu,** phần khai mạc có nghi thức trao cờ lưu niệm và cờ "Tam Linh Kỳ Nguyện", sau đó các đoàn thi đấu theo Luật thi đấu năm 2024 và được Hội đồng 15 trọng tài chấm điểm (mục 4.3.1). Nghi lễ và luật thi đấu cùng có mặt trong một sự kiện.
+
+Như vậy, chuyên nghiệp hóa không tách Lân Sư Rồng khỏi văn hóa. Nghi lễ giữ cho bộ môn tính chính danh văn hóa, còn luật thi đấu, trọng tài và chấm điểm cho thấy tính thể thao. Cách sắp xếp này là cơ sở cho thông điệp "Chạm Tam Linh, Vinh Tâm Sức": "Chạm Tam Linh" đi từ biểu tượng quen thuộc, "Vinh Tâm Sức" dẫn tới công sức khổ luyện và thi đấu.
+
+*Lưu ý: "tính chính danh" ở đây khác với thuộc tính "tính chính danh (legitimacy)" trong Mô hình Mức độ quan trọng của các bên liên quan ở phần trên.*

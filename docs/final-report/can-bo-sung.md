@@ -32,13 +32,13 @@ Gộp từ hai nguồn: góp ý của Hội đồng (**HĐ**) và lượt rà so
 
 | # | Nguồn | Việc cần làm | Hiện trạng / vị trí |
 |---|---|---|---|
-| B1 | HĐ | Thêm lý thuyết Đóng khung (Framing) và chỉ rõ từng khung áp vào tuyến bài nào (vd. khung "thể thao kỹ thuật cao" ↔ chuỗi video, chỉ số kỹ thuật cụ thể) | **Chưa có** lý thuyết này. Thêm vào 1.5.1, bảng ánh xạ khung → pillar → bài đăng ở 3.3.3 |
-| B2 | HĐ | Lập luận "tính chính danh văn hóa ↔ chuyên nghiệp hóa thể thao"; vì sao Tam Linh, Khai quang Điểm nhãn là "mỏ neo bản sắc" | Chưa có. Thêm vào 1.5.1 (lý thuyết) và 3.3.1 (Big Idea) |
-| B3 | HĐ + RS | Bảng thống kê mô tả có cỡ mẫu thực tế | **Đã điền 225 phiếu** (theo biểu đồ Google Form) ở mục 1.5.2; nhóm kiểm tra có phiếu nào bị loại không. Mẫu có 92,4% ở độ tuổi 15–18, 94,2% học sinh THPT: cần nêu như một giới hạn của mẫu |
-| B4 | HĐ | Mã hóa chủ đề phỏng vấn sâu | Hiện chỉ có gạch đầu dòng tóm tắt (2.1.4). Cần bảng chủ đề – mã – trích dẫn; bản gỡ băng vào Phụ lục B |
-| B5 | HĐ | Đối chiếu kết quả nghiên cứu ↔ thông điệp ↔ chọn kênh | Chưa có bảng nối. Đặt ở cuối 2.5 (cùng bảng PAS) hoặc đầu 3.3 |
-| B6 | RS | Mục 2.1.4 Direction theo khung "Tell WHO about WHAT…" | Bắt buộc theo hướng dẫn, chưa có |
-| B7 | RS | Bảng PAS ở 2.5 | Chưa có |
+| B1 | HĐ | Thêm lý thuyết Đóng khung (Framing) và chỉ rõ từng khung áp vào tuyến bài nào (vd. khung "thể thao kỹ thuật cao" ↔ chuỗi video, chỉ số kỹ thuật cụ thể) | **Đã viết** mục "Lý thuyết Đóng khung" ở 1.5.1 với bảng bốn khung ↔ tuyến bài ↔ nội dung cụ thể. Trích dẫn Entman (1993), đã thêm vào Tài liệu tham khảo; nhóm kiểm tra lại |
+| B2 | HĐ | Lập luận "tính chính danh văn hóa ↔ chuyên nghiệp hóa thể thao"; vì sao Tam Linh, Khai quang Điểm nhãn là "mỏ neo bản sắc" | **Đã viết** mục "Tính chính danh văn hóa và quá trình chuyên nghiệp hóa: nghi lễ là mỏ neo bản sắc" ở 1.5.1, chỉ dùng dữ kiện có trong báo cáo |
+| B3 | HĐ + RS | Bảng thống kê mô tả có cỡ mẫu thực tế | **Đã thêm** đoạn cỡ mẫu và giới hạn mẫu ở 1.5.2 (225; 92,4% 15–18 tuổi; 94,2% THPT; mẫu không ngẫu nhiên) và bảng thống kê mô tả có n từng câu ở 2.4.2. **Đã sửa số liệu theo biểu đồ**: Q9 "7,1%" là nghệ thuật đường phố, "môn thể thao đấu giải" chỉ khoảng 1,3%; các số lẻ 73,2→73,3, 42,9→42,7, 49,8→50… Nhóm kiểm tra có phiếu nào bị loại không |
+| B4 | HĐ | Mã hóa chủ đề phỏng vấn sâu | **Đã thêm** bảng mã hóa C1–C6 ở 2.1.4. Nhóm C5 (truyền thống và giao thoa hiện đại) chưa có kết quả trong báo cáo, cần lấy từ bản gỡ băng; bản gỡ băng vào Phụ lục B |
+| B5 | HĐ | Đối chiếu kết quả nghiên cứu ↔ thông điệp ↔ chọn kênh | **Đã thêm** bảng "Từ kết quả nghiên cứu đến thông điệp và kênh truyền thông" ở cuối 2.5 |
+| B6 | RS | Mục 2.1.4 Direction theo khung "Tell WHO about WHAT…" | **Đã viết** bảng WHO – WHAT – WHICH EFFORT – WHY – WHEN & WHERE ở 2.1.4, căn cứ phỏng vấn FCOC 26/5/2026 |
+| B7 | RS | Bảng PAS ở 2.5 | **Đã thêm** bảng PAS sáu phát hiện ở 2.5 (ghi rõ workshop làm đầu lân chưa được tổ chức) |
 | B8 | RS | Nguồn số liệu 82% (Q&Me) ở 2.4.2: nhóm đối tượng nào | Chưa rõ |
 
 ## C. Đánh giá hiệu quả (Chương V)

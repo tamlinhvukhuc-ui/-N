@@ -32,6 +32,33 @@ FIXES=[
 ('góp phần xóa bỏ định kiến cho rằng Lân Sư Rồng chỉ là tiết mục lễ hội theo mùa','cho thấy Lân Sư Rồng không chỉ là tiết mục lễ hội theo mùa',1),
 ('nhằm nâng cao nhận thức về bộ môn','nhằm giúp công chúng hiểu thêm về bộ môn',1),
 ('Thu hút sự chú ý và nâng cao nhận thức của giới trẻ về Lân Sư Rồng.','Thu hút sự chú ý và giúp giới trẻ hiểu thêm về Lân Sư Rồng.',1),
+# --- Số liệu khảo sát: đối chiếu với biểu đồ Google Form (225 câu trả lời)
+('chỉ 7,1% xem đây là môn thể thao có hệ thống thi đấu.','chỉ khoảng 1,3% chọn "môn thể thao đấu giải" (7,1% là tỷ lệ chọn "nghệ thuật đường phố").',2),
+('73,2% người trẻ liên tưởng Lân Sư Rồng với Trung Thu','73,3% người trả lời liên tưởng Lân Sư Rồng với Trung Thu',1),
+('49,8% hứng thú với video cinematic, 31,7% với phim tài liệu ngắn; 43,7%','50% hứng thú với video cinematic, 31,5% với phim tài liệu ngắn; 43,9%',1),
+('73,2% liên tưởng bộ môn với Trung Thu, 36,2% với lễ hội truyền thống, 27,2%','73,3% liên tưởng bộ môn với Trung Thu, 36,4% với lễ hội truyền thống, 27,6%',1),
+('45,2% "có thể tham gia", 21,5% "rất sẵn sàng"','45,5% "có thể tham gia", 21,4% "rất sẵn sàng"',1),
+('46,2% chọn hoạt động trải nghiệm là yếu tố kết nối','46,4% chọn hoạt động trải nghiệm là yếu tố kết nối',1),
+('văn hóa lễ hội (42%) hoặc nghệ thuật dân gian (38,8%)','văn hóa lễ hội (42,2%) hoặc nghệ thuật dân gian (38,7%)',1),
+('42,9% cho rằng "chưa có nhiều hoạt động trải nghiệm", 18,8%','42,7% cho rằng "chưa có nhiều hoạt động trải nghiệm", 19,1%',1),
+('42,9% cho rằng "chưa có nhiều hoạt động trải nghiệm", 46,2%','42,7% cho rằng "chưa có nhiều hoạt động trải nghiệm", 46,4%',1),
+('66,7% sẵn sàng hoặc có thể tham gia','66,9% rất sẵn sàng hoặc có thể tham gia',1),
+('73,7% người trả lời cho biết TikTok','73,8% người trả lời cho biết TikTok',1),
+('TikTok là nền tảng dùng nhiều nhất (73,7%), tiếp theo Facebook (18,3%); 95,1% tiếp cận nội dung văn hóa qua video ngắn; Podcast 10,7%, Comic 8,5%, Event 6,7%','TikTok là nền tảng dùng nhiều nhất (73,8%), tiếp theo Facebook (18,2%); 95,1% tiếp cận nội dung văn hóa qua video ngắn; Podcast 10,7%, Comic 8,9%, Event/Workshop 6,7%',1),
+('73,2% nghĩ đến Trung Thu, 36,2% lễ hội truyền thống, 27,2% Tết','73,3% nghĩ đến Trung Thu, 36,4% lễ hội truyền thống, 27,6% Tết',1),
+('52,2% đánh giá giới trẻ quan tâm ở mức “bình thường”, 23,7%','52,4% đánh giá giới trẻ quan tâm ở mức “bình thường”, 23,6%',1),
+('42,9% cho rằng “chưa có nhiều hoạt động trải nghiệm”; 18,8% thấy nội dung khó tiếp cận; 9,4% thấy','42,7% cho rằng “chưa có nhiều hoạt động trải nghiệm”; 24% cho rằng bộ môn ít xuất hiện trên mạng xã hội; 19,1% thấy nội dung khó tiếp cận; 9,3% thấy',1),
+('42% xếp vào văn hóa lễ hội, 38,8% nghệ thuật dân gian; chỉ 7,1% xem là môn thể thao có hệ thống thi đấu','42,2% xếp vào văn hóa lễ hội, 38,7% nghệ thuật dân gian, 10,7% biểu diễn sân khấu, 7,1% nghệ thuật đường phố; chỉ khoảng 1,3% chọn “môn thể thao đấu giải”',1),
+('49,8% hứng thú với video cinematic, 31,7% phim tài liệu ngắn; 43,7% muốn kết hợp truyền thống và hiện đại, 24,8% phong cách Gen Z','50% hứng thú với video cinematic, 31,5% phim tài liệu ngắn; 43,9% muốn kết hợp truyền thống và hiện đại, 24,7% phong cách Gen Z',1),
+('45,2% “có thể tham gia”, 21,5% “rất sẵn sàng”','45,5% “có thể tham gia”, 21,4% “rất sẵn sàng”',1),
+('46,2% chọn hoạt động trải nghiệm; 21,3% hình ảnh hiện đại','46,4% chọn hoạt động trải nghiệm; 21,2% hình ảnh hiện đại',1),
+('(170 câu trả lời)','(171 câu trả lời)',1),
+('(162 câu trả lời)','(163 câu trả lời)',1),
+# --- Chú thích bảng bị dính câu văn phía sau; dòng tổng bị tách đôi
+('"Thiên Linh Tranh Vũ" Các rủi ro có thể phát sinh trong quá trình tổ chức giải và phương án xử lý tương ứng được trình bày như sau:\n:::','"Thiên Linh Tranh Vũ"\n:::\n\nCác rủi ro có thể phát sinh trong quá trình tổ chức giải và phương án xử lý tương ứng được trình bày như sau:',1),
+('"Thiên Linh Tranh Vũ" Bằng chữ: Một trăm mười bốn triệu một trăm bảy mươi nghìn đồng.\n:::','"Thiên Linh Tranh Vũ"\n:::\n\nBằng chữ: Một trăm mười bốn triệu một trăm bảy mươi nghìn đồng.',1),
+('truyền thông online Ghi chú: các hạng mục thiết kế, content, quay phim và dựng video do thành viên nhóm dự án trực tiếp thực hiện nên không phát sinh chi phí thuê ngoài.\n:::','truyền thông online\n:::\n\nGhi chú: các hạng mục thiết kế, content, quay phim và dựng video do thành viên nhóm dự án trực tiếp thực hiện nên không phát sinh chi phí thuê ngoài.',1),
+('| TỔNG KINH PHÍ HOẠT ĐỘNG TRUYỀN |  |  |  |  |  | 25.437.400 |\n| THÔNG ONLINE |  |  |  |  |  |  |','| TỔNG KINH PHÍ HOẠT ĐỘNG TRUYỀN THÔNG ONLINE |  |  |  |  |  | 25.437.400 |',1),
 ]
 def apply(s):
     for old,new,n in FIXES:

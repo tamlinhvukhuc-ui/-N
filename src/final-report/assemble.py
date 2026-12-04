@@ -51,9 +51,18 @@ used['7.9']=[None]; used['C1']=[None]
 missing=[k for k in S if k not in used]
 assert not missing, missing
 # ---- đánh số lại hình/bảng
+def caption_md(e):
+    style='Chú thích hình' if e['typ']=='Hình' else 'Chú thích bảng'
+    return f'::: {{custom-style="{style}"}}\n{render.esc(e["text"])}\n:::'
 CAPRE=re.compile(r'^\s*\*?\s*(Hình|Bảng)\s*(\\?\[X\\?\]|\d+\.(?:\d+|x))\s*[.:]\s*',re.I)
 cnt={'Hình':0,'Bảng':0}; capmap={}; caps={'Hình':[],'Bảng':[]}
-for b in blocks:
+PH=re.compile(r'<<(Hình|Bảng)\|([^>]+)>>')
+for bi,b in enumerate(blocks):
+    if b[0]=='md':
+        def ph(m):
+            typ=m.group(1); cnt[typ]+=1
+            return '\x00CAP'+typ+'\x01'+f'{typ} {cnt[typ]}. {m.group(2)}'+'\x02'
+        blocks[bi]=('md',PH.sub(ph,b[1])); continue
     if b[0]!='els': continue
     els=b[1]; out=[]
     for e in els:
@@ -68,10 +77,16 @@ for b in blocks:
             out[-1]['text']+=' '+txt; continue
         out.append(e)
     b[1][:]=out
-for b in blocks:
+CAPPH=re.compile('\x00CAP(Hình|Bảng)\x01([^\x02]*)\x02')
+for bi,b in enumerate(blocks):
     if b[0]=='els':
         for e in b[1]:
             if e['t']=='capx': caps[e['typ']].append(e['text'])
+    elif b[0]=='md':
+        def cp(m):
+            caps[m.group(1)].append(m.group(2))
+            return caption_md({'typ':m.group(1),'text':m.group(2)})
+        blocks[bi]=('md',CAPPH.sub(cp,b[1]))
 # ---- tham chiếu trong chữ
 def fixref(s):
     def rb(m):
@@ -88,9 +103,6 @@ def fixref(s):
     s=re.sub(r'\b(mục|Mục) (\d+(?:\.\d+)+)\b',rm,s)
     return s
 # ---- xuất markdown
-def caption_md(e):
-    style='Chú thích hình' if e['typ']=='Hình' else 'Chú thích bảng'
-    return f'::: {{custom-style="{style}"}}\n{render.esc(e["text"])}\n:::'
 md=[]
 def emit_els(els):
     parts=[]; buf=[]

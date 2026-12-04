@@ -7,6 +7,7 @@
 - Bộ Văn hóa, Thể thao và Du lịch. Bài viết trên cổng thông tin bvhttdl.gov.vn. https://bvhttdl.gov.vn/mang-nghe-thuat-lan-su-rong-den-gan-hon-voi-gioi-tre-20250422154432144.htm [CẦN BỔ SUNG tên bài, ngày đăng]
 - DataReportal (2026). Digital 2026: Vietnam. [CẦN BỔ SUNG đường dẫn]
 - Decision Lab. Báo cáo về thói quen sử dụng mạng xã hội của Gen Z. [CẦN BỔ SUNG năm, tên báo cáo, đường dẫn]
+- Entman, R. M. (1993). Framing: Toward clarification of a fractured paradigm. *Journal of Communication, 43*(4), 51–58.
 - International Journal of Physical Activity and Health (2026). Nghiên cứu theo dõi 12 tháng về tập luyện Lân Sư Rồng thi đấu. [CẦN BỔ SUNG tác giả, tên bài]
 - Lavidge & Steiner (1961). Mô hình Hệ thống các cấp độ tác động (Hierarchy of Effects). [CẦN BỔ SUNG thông tin xuất bản]
 - Liên đoàn Lân Sư Rồng Việt Nam (2024). Luật thi đấu Lân Sư Rồng. [CẦN BỔ SUNG]
