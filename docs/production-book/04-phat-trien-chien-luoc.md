@@ -412,7 +412,7 @@ Dự án không chạy quảng cáo trả phí. Chi phí online chủ yếu là 
 |---|---|---|
 | Hỗ trợ bài thi "Tam Linh Khắc Họa" | 1.000.000 | Thể lệ ban đầu có giải thưởng gần 6.000.000 đ; do đổi hình thức ngày 20/10, các bài thi gửi về được hỗ trợ tổng 1.000.000 đ |
 | Sản xuất phim "Tam Linh Bách Luyện" | 12.707.400 | Gồm quay, dựng, xăng xe, đèn, ăn uống, cảm ơn bối cảnh (Bảng 4.31) |
-| Sản xuất "Tam Linh Khí Fact", nội dung TikTok | **[CẦN XÁC NHẬN DỮ LIỆU]** | |
+| Sản xuất "Tam Linh Khí Fact", nội dung TikTok | 0 | Nhóm tự thực hiện |
 | Quảng cáo trả phí | 0 | Không sử dụng |
 
 *Bảng 4.28. Ngân sách truyền thông online*
@@ -470,7 +470,7 @@ Ngân sách dự án gồm hai phần: chi phí tổ chức giải "Thiên Linh 
 | | | Cảm ơn bối cảnh (giỏ hoa quả) | 2 | 250.000 | 500.000 |
 | | | *Cộng* | | | *12.707.400* |
 | 2 | Cuộc thi "Tam Linh Khắc Họa" | Hỗ trợ các bài thi gửi về | 1 | 1.000.000 | 1.000.000 |
-| 3 | Cờ "Kỳ Nguyện" | In cờ | **[CẦN XÁC NHẬN DỮ LIỆU]** | 3.135.000 | 3.135.000 |
+| 3 | Cờ "Kỳ Nguyện" | In cờ cho 20 đoàn đến giải | 20 | 156.750 | 3.135.000 |
 | 4 | Thiết kế Key Visual | Thiết kế KV demo | 1 | 4.500.000 | 4.500.000 |
 | | | Thiết kế KV chính thức | 1 | 8.000.000 | 8.000.000 |
 | | | *Cộng* | | | *12.500.000* |

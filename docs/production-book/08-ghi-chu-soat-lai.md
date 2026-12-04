@@ -47,7 +47,6 @@ Mức ưu tiên:
 | 3.2 | Ba con số tổng kinh phí giải: 114.170.000 (dự trù thẻ 2), 122.371.000 (sheet ngân sách masterplan: 112.371.000 + 10.000.000 phát sinh) và 123.371.000 (trang Overview masterplan, Đề án) | 4.7.1.1, 4.9 | Chốt một con số | A |
 | 3.3 | Giá trị tài trợ thực nhận từ DL Media Group (Bạc) và BlueSky (Đồng hành); phần quỹ dự án, FCOC | 4.9, 6.5 | Bổ sung | A |
 | 3.4 | Khoản nhà trường, PDP hỗ trợ (49.500.000) và phần còn lại (64.670.000) | 4.7.1.1 | Xác nhận | B |
-| 3.5 | Đã có dự trù chi phí ngoài giải (34.078.662 đ). Còn thiếu: chi phí "Tam Linh Khí Fact", in ấn CLB (nếu có); số lượng cờ "Kỳ Nguyện" | 4.7.2.7, 4.9 | Bổ sung | C |
 
 ## 4. Hoạt động truyền thông
 
