@@ -3208,35 +3208,21 @@ Bên cạnh các khoản kinh phí phân bổ cho từng hoạt động cụ th�
 
 # CHƯƠNG V. ĐÁNH GIÁ
 
-> **[CẦN BỔ SUNG]** Trong bản báo cáo gốc, các mục của chương đánh giá mới có tiêu đề, chưa có nội dung. Các tiêu đề dưới đây được giữ nguyên và sắp xếp theo hai mục của hướng dẫn GRA497.
+> **[CẦN BỔ SUNG]** Bản báo cáo gốc chưa có nội dung đánh giá. Chương này được dựng theo hai mục của hướng dẫn GRA497; nhóm điền số liệu và ảnh chụp số liệu vào từng mục.
 
 ## 5.1 Kết quả đạt được
 
-### 5.1.1 Hiệu quả truyền thông tổng thể
+### 5.1.1 Kết quả từng hoạt động
 
-*[CẦN BỔ SUNG nội dung – bản gốc để trống]*
+Theo hướng dẫn GRA497, mục này trình bày ảnh chụp số liệu và đánh giá của từng hoạt động: fanpage và TikTok Tam Linh Vũ Khúc, chuỗi "Tam Linh Khí Fact", "Tam Linh Khắc Họa" và "Tam Linh Kỳ Nguyện", phim tài liệu "Tam Linh Bách Luyện", giải "Thiên Linh Tranh Vũ", UGC, WOM và người có ảnh hưởng.
 
-### 5.1.2 Đánh giá và phản hồi
+> **[CẦN BỔ SUNG]** Ảnh chụp số liệu (Meta Business Suite, TikTok Analytics) và nhận xét cho từng hoạt động.
 
-#### Đánh giá từ Cố vấn chuyên môn
+### 5.1.2 Phản hồi của công chúng và các bên liên quan
 
-*[CẦN BỔ SUNG nội dung – bản gốc để trống]*
+Mục này trích nhận xét của cố vấn chuyên môn, giảng viên hướng dẫn, các đoàn tham gia giải và khán giả.
 
-#### Ý kiến từ người hướng dẫn
-
-*[CẦN BỔ SUNG nội dung – bản gốc để trống]*
-
-#### Kết luận
-
-*[CẦN BỔ SUNG nội dung – bản gốc để trống]*
-
-### 5.1.3 Giấy chứng nhận công bố nghiên cứu khoa học
-
-*[CẦN BỔ SUNG nội dung – bản gốc để trống]*
-
-### 5.1.4 Phản hồi từ khán giả
-
-*[CẦN BỔ SUNG nội dung – bản gốc để trống]*
+> **[CẦN BỔ SUNG]** Trích dẫn phản hồi kèm ảnh chụp. Giấy chứng nhận và tài liệu xác nhận (nếu có) đưa vào phụ lục.
 
 ## 5.2 Phân tích kết quả
 
@@ -3259,33 +3245,11 @@ Bảng dưới đây đặt các mục tiêu tổng thể tại mục 3.2.2 cạ
 
 > **[CẦN BỔ SUNG]** Hướng dẫn GRA497 yêu cầu phân tích tác động theo ba tầng Thông tin – Thái độ – Hành vi, kèm ảnh chụp số liệu.
 
-### 5.2.2 Khảo sát sau chiến dịch
+### 5.2.2 Tác động theo ba tầng Thông tin – Thái độ – Hành vi
 
-*[CẦN BỔ SUNG nội dung – bản gốc để trống]*
+Theo hướng dẫn GRA497, mục này phân tích tác động của chiến dịch tới công chúng theo ba tầng: Thông tin (công chúng biết gì), Thái độ (công chúng cảm nhận thế nào) và Hành vi (công chúng làm gì), dựa trên khảo sát sau chiến dịch và phỏng vấn sâu vận động viên như kế hoạch đánh giá tại mục 3.2.2.
 
-#### Hiệu quả tiếp cận đối tượng mục tiêu
-
-*[CẦN BỔ SUNG nội dung – bản gốc để trống]*
-
-#### Hiệu quả của truyền thông đa kênh trong việc nâng cao nhận thức
-
-*[CẦN BỔ SUNG nội dung – bản gốc để trống]*
-
-#### Tác động về nhận thức
-
-*[CẦN BỔ SUNG nội dung – bản gốc để trống]*
-
-#### Tác động về mức độ tương tác
-
-*[CẦN BỔ SUNG nội dung – bản gốc để trống]*
-
-#### Tác động về mặt cảm xúc
-
-*[CẦN BỔ SUNG nội dung – bản gốc để trống]*
-
-#### Tác động về hành vi và ý định trong tương lai
-
-*[CẦN BỔ SUNG nội dung – bản gốc để trống]*
+> **[CẦN BỔ SUNG]** Kết quả khảo sát sau chiến dịch và phỏng vấn sâu vận động viên sau giải.
 
 # CHƯƠNG VI. KẾT LUẬN
 

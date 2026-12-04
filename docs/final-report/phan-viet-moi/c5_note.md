@@ -1,1 +1,1 @@
-> **[CẦN BỔ SUNG]** Trong bản báo cáo gốc, các mục của chương đánh giá mới có tiêu đề, chưa có nội dung. Các tiêu đề dưới đây được giữ nguyên và sắp xếp theo hai mục của hướng dẫn GRA497.
+> **[CẦN BỔ SUNG]** Bản báo cáo gốc chưa có nội dung đánh giá. Chương này được dựng theo hai mục của hướng dẫn GRA497; nhóm điền số liệu và ảnh chụp số liệu vào từng mục.

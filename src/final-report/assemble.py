@@ -31,6 +31,8 @@ for i,it in enumerate(SPEC):
     elif kind=='h2': blocks.append(('h',2,f'{it[1]} {it[2]}')); cur2=it[1]; cur3=None
     elif kind=='h3': blocks.append(('h',3,f'{it[1]} {it[2]}')); cur3=it[1]
     elif kind=='md': blocks.append(('md',fm(it[1])))
+    elif kind=='skip':
+        for k in it[1:]: assert k in S,k; used.setdefault(k,[]).append(None)
     elif kind in('sec','sub'):
         k=it[1]; assert k in S,k
         sl=None; title=None
