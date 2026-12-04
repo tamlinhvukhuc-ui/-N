@@ -5,7 +5,14 @@ FIXES=[
 # Cỡ mẫu khảo sát (biểu đồ Google Form: 225 câu trả lời)
 ('\\[tổng số phiếu hợp lệ\\] phiếu','225 phiếu',1),
 # Kinh phí giải: 114.170.000 (04/12/2026)
-('| Chuyên môn | Trọng tài | 12 | người | 1.200.000 | 18.000.000 |','| Chuyên môn | Trọng tài | 12 | người | 1.200.000 | 14.400.000 |',1),
+('| Chuyên môn | Trọng tài | 12 | người | 1.200.000 | 18.000.000 |','| Chuyên môn | Trọng tài | 15 | người | 960.000 | 14.400.000 |',1),
+# 15 trọng tài, giữ nguyên tổng 14.400.000 (960.000/người)
+('| Trọng tài chuyên môn | 12 | Người | 1.200.000 VNĐ | Đã gồm thuế | 14.400.000 VNĐ |','| Trọng tài chuyên môn | 15 | Người | 960.000 VNĐ | Đã gồm thuế | 14.400.000 VNĐ |',1),
+# Nguồn kinh phí giải
+('Tổng nguồn kinh phí huy động được là 100.000.000 đồng; phần còn lại được nhóm cân đối từ các nguồn đóng góp khác.','Đối với giải "Thiên Linh Tranh Vũ" (114.170.000 đồng), Nhà trường và Chương trình Phát triển Cá nhân (PDP) Trường Đại học FPT hỗ trợ 49.500.000 đồng; phần còn lại (64.670.000 đồng) được cân đối từ nguồn tài trợ và ngân sách của Ban Tổ chức.',1),
+# Chuỗi hint: 20/09 – 28/09
+('Chuỗi hint và coming soon dự án | 25/09 – 29/09/2026 |','Chuỗi hint và coming soon dự án | 20/09 – 28/09/2026 |',1),
+('bài hint đầu tiên ngày 19/09 đến ngày 04/12/2026','bài hint đầu tiên ngày 20/09 đến ngày 04/12/2026',1),
 ('117.770.000','114.170.000',2),
 ('Bằng chữ: Một trăm mười bảy triệu bảy trăm bảy mươi nghìn đồng.','Bằng chữ: Một trăm mười bốn triệu một trăm bảy mươi nghìn đồng.',1),
 # Kết thúc Giai đoạn 1: 27/10

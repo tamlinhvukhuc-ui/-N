@@ -17,7 +17,7 @@
 - Khoảng 2000 người tham gia các hoạt động offline.
 - 621.763 lượt xem (tính đến ngày 24/11/2026) và 30.000 lượt tương tác.
 - Hơn 150 nội dung do người dùng tạo; hashtag #TamLinhVuKhuc và #ThienLinhTranhVu2026 được dùng trong hơn 150 bài đăng.
-- Fanpage đăng 112 bài (19/09–04/12/2026); phim tài liệu "Tam Linh Bách Luyện" dài 11 phút 19 giây.
+- Fanpage đăng 112 bài (20/09–04/12/2026); phim tài liệu "Tam Linh Bách Luyện" dài 11 phút 19 giây.
 - Lượt tiếp cận: **[CẦN XÁC NHẬN DỮ LIỆU]** (bản gốc để trống).
 
 ## Về chúng tôi (About Us)

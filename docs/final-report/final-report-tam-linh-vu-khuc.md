@@ -71,7 +71,7 @@ Hà Nội, tháng 12/2026
 - Khoảng 2000 người tham gia các hoạt động offline.
 - 621.763 lượt xem (tính đến ngày 24/11/2026) và 30.000 lượt tương tác.
 - Hơn 150 nội dung do người dùng tạo; hashtag #TamLinhVuKhuc và #ThienLinhTranhVu2026 được dùng trong hơn 150 bài đăng.
-- Fanpage đăng 112 bài (19/09–04/12/2026); phim tài liệu "Tam Linh Bách Luyện" dài 11 phút 19 giây.
+- Fanpage đăng 112 bài (20/09–04/12/2026); phim tài liệu "Tam Linh Bách Luyện" dài 11 phút 19 giây.
 - Lượt tiếp cận: **[CẦN XÁC NHẬN DỮ LIỆU]** (bản gốc để trống).
 
 ## Về chúng tôi (About Us)
@@ -1609,7 +1609,7 @@ Dự trù kinh phí tổ chức giải "Thiên Linh Tranh Vũ" (giá đã bao g�
 |---|---|---|---|---|---|---|
 | Hạng mục | Nội dung | SL | ĐVT | Đơn giá (đồng) | Thành tiền (đồng) | Ghi chú |
 | Sân khấu và kỹ thuật | Sân khấu, âm thanh ánh sáng, backdrop | 1 | gói | 25.000.000 | 25.000.000 | Nhà trường, Chương trình Phát triển Cá nhân Trường Đại học FPT hỗ trợ |
-| Chuyên môn | Trọng tài | 12 | người | 1.200.000 | 14.400.000 |  |
+| Chuyên môn | Trọng tài | 15 | người | 960.000 | 14.400.000 |  |
 |  | Khách sạn trọng tài | 6 | phòng | 400.000 | 2.400.000 |  |
 | Giải thưởng và vinh danh | Giải Nhất | 2 | giải | 5.000.000 | 10.000.000 | Nhà trường, Chương trình Phát triển Cá nhân Trường Đại học FPT hỗ trợ |
 |  | Giải Nhì | 2 | giải | 3.000.000 | 6.000.000 | Nhà trường, Chương trình Phát triển Cá nhân |
@@ -2023,7 +2023,7 @@ Bảng 43. Dự trù kinh phí hoạt động truyền thông khác
 Bảng 44. Tổng dự trù kinh phí dự án
 :::
 
-Tổng dự trù kinh phí của dự án "Tam Linh Vũ Khúc" là 149.113.662 đồng. Khoản này bao gồm chi phí sản xuất nội dung truyền thông online, tổ chức giải "Thiên Linh Tranh Vũ", các hoạt động offline và chi phí chung, trong đó giải đấu là hạng mục chiếm tỷ trọng lớn nhất. Để bảo đảm nguồn lực, nhóm xây dựng hồ sơ tài trợ (đính kèm phụ lục) và nhận được sự đồng hành của Công ty Cổ phần DL Media Group (Nhà tài trợ Bạc), Trung tâm Ngoại ngữ Blue Sky (Nhà tài trợ Đồng hành), cùng sự hỗ trợ của nhà trường và Chương trình Phát triển Cá nhân Trường Đại học FPT. Tổng nguồn kinh phí huy động được là 100.000.000 đồng; phần còn lại được nhóm cân đối từ các nguồn đóng góp khác. Nhóm cam kết kiểm soát chặt chẽ chi phí và tối ưu nguồn lực trong quá trình triển khai.
+Tổng dự trù kinh phí của dự án "Tam Linh Vũ Khúc" là 149.113.662 đồng. Khoản này bao gồm chi phí sản xuất nội dung truyền thông online, tổ chức giải "Thiên Linh Tranh Vũ", các hoạt động offline và chi phí chung, trong đó giải đấu là hạng mục chiếm tỷ trọng lớn nhất. Để bảo đảm nguồn lực, nhóm xây dựng hồ sơ tài trợ (đính kèm phụ lục) và nhận được sự đồng hành của Công ty Cổ phần DL Media Group (Nhà tài trợ Bạc), Trung tâm Ngoại ngữ Blue Sky (Nhà tài trợ Đồng hành), cùng sự hỗ trợ của nhà trường và Chương trình Phát triển Cá nhân Trường Đại học FPT. Đối với giải "Thiên Linh Tranh Vũ" (114.170.000 đồng), Nhà trường và Chương trình Phát triển Cá nhân (PDP) Trường Đại học FPT hỗ trợ 49.500.000 đồng; phần còn lại (64.670.000 đồng) được cân đối từ nguồn tài trợ và ngân sách của Ban Tổ chức. Nhóm cam kết kiểm soát chặt chẽ chi phí và tối ưu nguồn lực trong quá trình triển khai.
 
 ### 3.5.2 Nhân sự
 
@@ -2100,7 +2100,7 @@ Chiến dịch truyền thông "Tam Linh Vũ Khúc" được triển khai từ t
 
 | Hoạt động | Thời gian |
 |---|---|
-| Chuỗi hint và coming soon dự án | 25/09 – 29/09/2026 |
+| Chuỗi hint và coming soon dự án | 20/09 – 28/09/2026 |
 | Kick-off dự án "Chạm Tam Linh, Vinh Tâm Sức" | 01/10/2026 |
 | Cuộc thi thiết kế cờ "Tam Linh Khắc Họa" | 09/10 – 20/10/2026 |
 | Booth "Tam Linh Kỳ Nguyện" (sảnh Alpha, sảnh Delta) | 26/10 – 27/10/2026 |
@@ -2902,7 +2902,7 @@ Hình 41. Một số hình ảnh nổi bật trong khuôn khổ giải đấu "T
 |  | Decal bảng tên đội | 20 | Cái | 50.000 VNĐ | Đã gồm thuế | 1.000.000 VNĐ |
 |  | Thẻ, dây thẻ BTC + Trọng tài | 55 | Cái | 35.000 VNĐ | Đã gồm thuế | 1.925.000 VNĐ |
 |  | In ấn, văn phòng phẩm | 1 | Gói | 1.000.000 VNĐ | Đã gồm thuế | 1.000.000 VNĐ |
-| Chi phí nhân sự & Biểu diễn | Trọng tài chuyên môn | 12 | Người | 1.200.000 VNĐ | Đã gồm thuế | 14.400.000 VNĐ |
+| Chi phí nhân sự & Biểu diễn | Trọng tài chuyên môn | 15 | Người | 960.000 VNĐ | Đã gồm thuế | 14.400.000 VNĐ |
 |  | Chi phí văn nghệ | 1 | Gói | 7.500.000 VNĐ | Đã gồm thuế | 7.500.000 VNĐ |
 |  | Chi phí MC | 1 | Gói | 500.000 VNĐ | Đã gồm thuế | 500.000 VNĐ |
 |  | Chi phí Media | 1 | Gói | 4.500.000 VNĐ | Đã gồm thuế | 4.500.000 VNĐ |
@@ -2961,7 +2961,7 @@ Hình 42. Hoạt động truyền thông trực tiếp tại booth và hệ th�
 
 #### Fanpage Facebook “Tam Linh Vũ Khúc”
 
-Trong suốt chiến dịch, fanpage Tam Linh Vũ Khúc triển khai nội dung dưới nhiều định dạng: bài graphic, album ảnh, reels và video. Từ bài hint đầu tiên ngày 19/09 đến ngày 04/12/2026, fanpage đã đăng 112 bài, gồm 53 bài ảnh, 58 video và reels, 1 bài chữ.
+Trong suốt chiến dịch, fanpage Tam Linh Vũ Khúc triển khai nội dung dưới nhiều định dạng: bài graphic, album ảnh, reels và video. Từ bài hint đầu tiên ngày 20/09 đến ngày 04/12/2026, fanpage đã đăng 112 bài, gồm 53 bài ảnh, 58 video và reels, 1 bài chữ.
 
 | CONTENT PILLAR | CONTENT ANGLE | THỜI GIAN TRIỂN KHAI | SỐ LƯỢNG KẾ HOẠCH | SỐ LƯỢNG THỰC TẾ |
 |---|---|---|---|---|
@@ -3247,7 +3247,7 @@ Tam Linh Vũ Khúc được triển khai từ ngày 01/10 đến ngày 12/12/202
 **Những điểm dự án đã làm được** (theo số liệu đã trình bày ở các chương trước):
 
 - Tổ chức giải "Thiên Linh Tranh Vũ" ngày 21–22/11/2026 tại tòa Omega Hub, Trường Đại học FPT Hà Nội, áp dụng Luật thi đấu của Liên đoàn Lân Sư Rồng Việt Nam năm 2024. Giải có 19 đoàn tranh tài ở 02 nội dung với 22 lượt thi đấu, do Hội đồng 15 trọng tài có chứng nhận trọng tài quốc gia điều hành. Đây là sân chơi thi đấu cho các đoàn Hà Nội và các tỉnh phía Bắc ngay trong môi trường đại học.
-- Xây dựng hai kênh sở hữu: fanpage Tam Linh Vũ Khúc đăng 112 bài từ ngày 19/09 đến ngày 04/12/2026; kênh TikTok ra mắt ngày 30/09/2026, đăng trung bình 6–7 video mỗi tuần. Dự án không sử dụng quảng cáo trả phí.
+- Xây dựng hai kênh sở hữu: fanpage Tam Linh Vũ Khúc đăng 112 bài từ ngày 20/09 đến ngày 04/12/2026; kênh TikTok ra mắt ngày 30/09/2026, đăng trung bình 6–7 video mỗi tuần. Dự án không sử dụng quảng cáo trả phí.
 - Sản xuất phim tài liệu "Tam Linh Bách Luyện" (11 phút 19 giây, công chiếu ngày 04/11/2026) với nghệ nhân chế tác đầu Lân của MPM Store cùng huấn luyện viên, vận động viên Đoàn Lân Sư Rồng Tứ Kỳ – Hà Nội.
 - Tạo cơ hội để cộng đồng cùng kể chuyện: các đoàn gửi về 14 video tự giới thiệu trước giải; thành viên các đoàn dùng ấn phẩm "Khi hùng âm Tam Linh vang dội" để tạo nội dung riêng trên TikTok (nhiều bài từ hơn 1.000 đến hơn 7.300 lượt xem). Báo cáo ghi nhận hơn 150 nội dung do người dùng tạo.
 - Theo số liệu ghi trong báo cáo: khoảng 2000 người tham gia các hoạt động offline; 621.763 lượt xem (tính đến ngày 24/11/2026) và 30.000 lượt tương tác.

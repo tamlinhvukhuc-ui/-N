@@ -78,10 +78,10 @@ Mỗi phụ lục phải được nhắc tới trong thân bài (theo hướng d
 
 | # | Nội dung | Tình trạng |
 |---|---|---|
-| F1 | Kinh phí giải | **Đã thống nhất 114.170.000.** Bảng dự trù giải (mục 3.4.3) trước ghi "Trọng tài 12 người × 1.200.000 = 18.000.000" (sai phép nhân; 18.000.000 là giá của 15 người) nên tổng ra 117.770.000; đã sửa thành 14.400.000 và tổng 114.170.000, khớp bảng chi phí ở mục 4.3.1 |
-| F2 | Số trọng tài | Thân bài ghi 15 trọng tài (giữ nguyên). Cả hai bảng chi phí chỉ tính thù lao cho 12 người. **Cần giải thích** vì sao 15 trọng tài nhưng chi 12 suất, hoặc sửa bảng thành 15 người (khi đó kinh phí giải là 117.770.000) |
+| F1 | Kinh phí giải | **Đã thống nhất 114.170.000** ở mục 3.4.3, 3.5.1, 4.3.1, 4.4 |
+| F2 | Số trọng tài | **Đã sửa:** 15 trọng tài × 960.000 = 14.400.000 ở cả hai bảng chi phí (mục 3.4.3 và 4.3.1); tổng không đổi |
 | F3 | Kết thúc Giai đoạn 1 | **Đã sửa thành 27/10** ở mục 3.1 và 4.2.3. Bảng kế hoạch "Tam Linh Khí Fact" (mục 3.4.3) ghi "Đăng tải 01/10–23/10" là lịch riêng của chuỗi này nên giữ nguyên |
 | F4 | Hé lộ giải | **Đã sửa thành 08/11** ở mục 3.6 và 4.2.3. Bảng bài đăng ở mục 4.3.2 còn dòng "Bài viết chuyển nhịp sang Giai đoạn 3 – Hé lộ giải đấu" ngày 07/11/2026: nhóm kiểm tra ngày đăng thực tế |
-| F5 | Chuỗi hint (3 bài đố trước khi ra mắt dự án) | Bảng bài đăng (mục 4.3.2) ghi Hint 1: 20/09, Hint 2: 21/09, Hint 3: 25/09, Coming soon: 28/09. Lệch với: "bài hint đầu tiên ngày 19/09" (đầu mục 4.3.2, fanpage), "chuỗi hint và coming soon 25/09–29/09" (bảng tiến độ mục 4.1), "89 bài từ 25/9" (mục 3.3.4) |
-| F6 | Nguồn kinh phí | Câu ở mục 3.5.1, ngay dưới bảng tổng dự trù: "Tổng nguồn kinh phí huy động được là 100.000.000 đồng; phần còn lại được nhóm cân đối từ các nguồn đóng góp khác." Chưa có bảng chia 100 triệu này theo nguồn; mục 4.3.1 ghi Nhà trường, PDP hỗ trợ 49.500.000, còn 64.670.000 từ tài trợ và ngân sách Ban Tổ chức |
+| F5 | Chuỗi hint (3 bài đố trước khi ra mắt dự án) | **Đã sửa thành 20/09 – 28/09** (bảng tiến độ mục 4.1) và "bài hint đầu tiên ngày 20/09" (mục 4.3.2, Tóm tắt, 6.1). Giữ nguyên: việc "thiết kế chuỗi bài hint 19/09 – 25/09" (lịch làm việc, mục 4.2.2) và "89 bài từ 25/9" (kế hoạch tần suất đăng, mục 3.3.4) |
+| F6 | Nguồn kinh phí | **Đã sửa** câu ở mục 3.5.1 theo mục 4.3.1: Nhà trường và PDP hỗ trợ 49.500.000; 64.670.000 từ tài trợ và ngân sách Ban Tổ chức. Chưa ghi nguồn cho 34.943.662 chi phí truyền thông ngoài giải |
 | F7 | Tổng ngân sách | 149.113.662 (dự kiến) và 148.248.662 (thực tế): ghi rõ lý do chênh lệch ở 4.4 |
