@@ -16,3 +16,6 @@ File xuất từ công cụ thống kê của Facebook và TikTok, tải lên ng
 - `Nov-06-2026_Dec-03-2026_bai-viet.csv`: file xuất từ Meta Business Suite theo **từng bài viết** (63 bài) của Trang "TAM LINH VŨ KHÚC", đăng từ 06/11 đến 03/12/2026. Có tiêu đề, loại bài, giờ đăng, link, lượt xem, tương tác, lượt chia sẻ.
 - `Jul-01-2026_Dec-04-2026_bai-viet-day-du.csv`: file Meta theo **từng bài viết**, đầy đủ từ bài đầu tiên (19/09) đến 04/12/2026, 114 dòng (112 bài và 2 lần đổi ảnh bìa). Giờ đăng theo giờ Thái Bình Dương (chậm hơn giờ Việt Nam 15 tiếng).
 - `phan-loai-pillar-day-du.csv`: 114 dòng trên, đã xếp theo content pillar (dùng cho mục 6.3.1 Production Book).
+
+## Kế hoạch
+- `ke-hoach-theo-pillar-va-nen-tang.csv`: toàn bộ bài theo kế hoạch GĐ1–GĐ3, kèm nền tảng (Facebook / TikTok) và pillar. GĐ1–GĐ2 lấy từ cột "Nền tảng" của sheet "3. KẾ HOẠCH TRUYỀN THÔNG ONLINE" trên Drive (bản CSV trong `docs/drive/` thiếu cột này). Dùng để đếm số lượng kế hoạch cho mục 6.3.1 và 6.3.2.
