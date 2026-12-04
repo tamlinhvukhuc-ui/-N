@@ -45,7 +45,7 @@ Chuỗi "Tam Linh Khí Fact" (TLKF) được chuyển xuống ngay sau Kênh Tik
 ## Nguồn dữ liệu
 - Sheet 3. KẾ HOẠCH TRUYỀN THÔNG ONLINE: ngày đăng, người viết, người dựng.
 - Sheet 10. KỊCH BẢN QUAY: khung VJ, đạo cụ.
-- Ảnh chụp kênh TikTok do Trang cung cấp.
+- Hai ảnh chụp kênh TikTok (link Drive gửi kèm yêu cầu).
 
 ## Điểm suy luận, cần nhóm xác nhận
 - PIC đăng tải và theo dõi số liệu ghi là Lê Hải Ngân, vì Ngân là trưởng ban truyền thông.
