@@ -7,6 +7,8 @@ File xuất từ công cụ thống kê của Facebook và TikTok, tải lên ng
 - `Overview.csv`: file giải nén từ zip. Có số liệu theo ngày từ 29/09/2026: Video Views, Profile Views, Likes, Comments, Shares. Ngày ghi bằng tiếng Việt, ví dụ "9 tháng Mười".
 
 - `Overview_2025-12-03_1796226475_tamlinhvukhuc.zip`: bản xuất mới hơn, 365 ngày từ 03/12/2025 đến 02/12/2026 (ngày ghi bằng tiếng Anh). Vẫn là số liệu theo ngày của cả kênh, không có từng video.
+- `Content_tamlinhvukhuc.zip` và `Content.csv`: file TikTok Studio theo **từng video**, 15 video đăng từ 07/10 đến 21/11/2026 (tên video, link, ngày đăng, lượt xem, thích, bình luận, chia sẻ). Có thể thiếu các video trước 07/10 và trailer phim 31/10.
+- `phan-loai-pillar.csv`: 15 video trên, đã xếp theo content pillar (dùng cho mục 6.3.2 Production Book).
 
 ## Facebook – `facebook/`
 - `Sep-25-2026_Dec-04-2026_1703204077817563.csv`: file xuất từ Meta Business Suite cho Trang "TAM LINH VŨ KHÚC", từ 25/09 đến 04/12/2026. Có số liệu theo ngày: lượt tương tác của người dùng và các loại phản hồi tiêu cực (ẩn bài, báo spam, bỏ thích Trang…). Trong cả giai đoạn không có phản hồi tiêu cực nào.
