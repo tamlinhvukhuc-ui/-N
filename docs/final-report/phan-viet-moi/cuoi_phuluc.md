@@ -4,7 +4,7 @@
 
 ## Phụ lục A. Bảng hỏi khảo sát "Khảo sát giới trẻ về bộ môn nghệ thuật Lân Sư Rồng"
 
-Bảng hỏi 4 phần, tạo ngày 27/5/2026 (xem mục 1.5.2). *[CẦN BỔ SUNG bảng hỏi đầy đủ và số phiếu hợp lệ]*
+Bảng hỏi 4 phần, tạo ngày 27/5/2026 (xem mục 1.5.2). Số câu trả lời: 225. *[CẦN BỔ SUNG bảng hỏi đầy đủ]*
 
 ## Phụ lục B. Bộ hướng dẫn phỏng vấn sâu và bản gỡ băng phỏng vấn Ban chuyên môn FCOC
 

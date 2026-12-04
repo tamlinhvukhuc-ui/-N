@@ -16,8 +16,8 @@ Gộp từ hai nguồn: góp ý của Hội đồng (**HĐ**) và lượt rà so
 |---|---|---|---|
 | A1 | HĐ | Đủ 6 chương, IV–V–VI tách riêng | **Đã xong** trong bản 6 chương |
 | A2 | HĐ | Sửa tên, MSSV "Nguyễn Minh Trung - 13194011" → "Nguyễn Minh Trang - HS194079" | Bản hiện tại đã đúng (bìa, Tóm tắt, 1.3.2); kiểm tra bản đã nộp (xem 0.1) |
-| A3 | HĐ | Xóa 5W1H bị lặp | Bản mới có 5W1H ở Tóm tắt (bảng Canvas, hướng dẫn yêu cầu) và ở mục 1.5.1 (đoạn dài). Giữ bảng ở Tóm tắt, rút mục 1.5.1 còn phần định nghĩa |
-| A4 | HĐ | Sửa chính tả "SWIN", "MÔI HÌNH SMART", "ĐÔI ÁN", "ĐIỂM NHÂN" | Không có trong bản hiện tại. Có lỗi khác: "SMART,AI SWOT" (tiểu kết mục 1.5.1) |
+| A3 | HĐ | Xóa 5W1H bị lặp | **Đã sửa:** mục 1.5.1 chỉ còn định nghĩa, dẫn sang bảng ở Tóm tắt |
+| A4 | HĐ | Sửa chính tả "SWIN", "MÔI HÌNH SMART", "ĐÔI ÁN", "ĐIỂM NHÂN" | Không có trong bản hiện tại. Lỗi "SMART,AI SWOT" ở mục 1.5.1 **đã sửa** |
 | A5 | HĐ + RS | Tài liệu tham khảo theo APA | Đang có 16 nguồn, thiếu thông tin xuất bản; thiếu Q&Me, Tuoi Tre News (trích ở 2.4.2) |
 | A6 | HĐ | Tuyên bố và nhật ký sử dụng AI | Phụ lục F, chưa có nội dung |
 | A7 | HĐ | Phụ lục hồ sơ pháp lý, dự toán chi tiết, minh chứng truyền thông | Chưa có. Hồ sơ pháp lý: điều lệ giải (QĐ số 01/DL-TLTV/FPT ngày 30/10/2026), đề án giải được duyệt |
@@ -26,7 +26,7 @@ Gộp từ hai nguồn: góp ý của Hội đồng (**HĐ**) và lượt rà so
 | A10 | RS | Chú thích hình, bảng | 101 bảng mới 70 chú thích; 91 ảnh mới 42 chú thích. "Hình X" ở 1.5.1 chưa có hình |
 | A11 | RS | Độ dài | 255 trang, giới hạn 150 trang. Chuyển lý thuyết chi tiết, biểu đồ khảo sát, bảng kế hoạch chi tiết sang phụ lục |
 | A12 | RS | Ghi chú dàn ảnh "[Hàng ảnh trên — 4 ảnh ngang nhỏ…]" ở 4.3.1 | Xóa sau khi xếp ảnh |
-| A13 | RS | Cụm từ nhóm đã tránh ("xóa bỏ định kiến", "tái định vị", "nâng cao nhận thức", "thay đổi nhận thức") | Còn 10 chỗ: 1.5.1 (5), 2.4.2 (1), 3.1 (1), 3.2.2 (1), 3.6 (2) |
+| A13 | RS | Cụm từ nhóm đã tránh | **Đã sửa** 10 chỗ |
 
 ## B. Cơ sở lý luận và nghiên cứu (Chương I, II)
 
@@ -34,7 +34,7 @@ Gộp từ hai nguồn: góp ý của Hội đồng (**HĐ**) và lượt rà so
 |---|---|---|---|
 | B1 | HĐ | Thêm lý thuyết Đóng khung (Framing) và chỉ rõ từng khung áp vào tuyến bài nào (vd. khung "thể thao kỹ thuật cao" ↔ chuỗi video, chỉ số kỹ thuật cụ thể) | **Chưa có** lý thuyết này. Thêm vào 1.5.1, bảng ánh xạ khung → pillar → bài đăng ở 3.3.3 |
 | B2 | HĐ | Lập luận "tính chính danh văn hóa ↔ chuyên nghiệp hóa thể thao"; vì sao Tam Linh, Khai quang Điểm nhãn là "mỏ neo bản sắc" | Chưa có. Thêm vào 1.5.1 (lý thuyết) và 3.3.1 (Big Idea) |
-| B3 | HĐ + RS | Bảng thống kê mô tả có cỡ mẫu thực tế | Biểu đồ Google Form ghi **225 câu trả lời**; bảng ở 1.5.2 vẫn ghi "[tổng số phiếu hợp lệ]". Mẫu có 92,4% ở độ tuổi 15–18, 94,2% học sinh THPT: cần nêu như một giới hạn của mẫu |
+| B3 | HĐ + RS | Bảng thống kê mô tả có cỡ mẫu thực tế | **Đã điền 225 phiếu** (theo biểu đồ Google Form) ở mục 1.5.2; nhóm kiểm tra có phiếu nào bị loại không. Mẫu có 92,4% ở độ tuổi 15–18, 94,2% học sinh THPT: cần nêu như một giới hạn của mẫu |
 | B4 | HĐ | Mã hóa chủ đề phỏng vấn sâu | Hiện chỉ có gạch đầu dòng tóm tắt (2.1.4). Cần bảng chủ đề – mã – trích dẫn; bản gỡ băng vào Phụ lục B |
 | B5 | HĐ | Đối chiếu kết quả nghiên cứu ↔ thông điệp ↔ chọn kênh | Chưa có bảng nối. Đặt ở cuối 2.5 (cùng bảng PAS) hoặc đầu 3.3 |
 | B6 | RS | Mục 2.1.4 Direction theo khung "Tell WHO about WHAT…" | Bắt buộc theo hướng dẫn, chưa có |
@@ -59,7 +59,7 @@ Gộp từ hai nguồn: góp ý của Hội đồng (**HĐ**) và lượt rà so
 |---|---|---|---|
 | D1 | HĐ | Kế hoạch buổi cuối cùng của chiến dịch | Chưa có (timeline chỉ ghi kết thúc 12/12/2026). Thêm vào 3.6 và 4.1 |
 | D2 | HĐ | Trách nhiệm, phối hợp giữa nhóm – BTC – trọng tài – đơn vị bảo trợ khi tổ chức giải | Có rải rác (bảng phân công, agenda). Cần bảng phân vai (RACI) ở 4.2.1 |
-| D3 | HĐ | Bộ tài liệu bàn giao cho FCOC và HLV Trần Quân: kế hoạch nội dung bốn mùa; quy chuẩn vận hành giải thường niên kèm rủi ro pháp lý (quyền hình ảnh VĐV, bản quyền nhạc, an toàn và bảo hiểm chấn thương); lộ trình hợp tác tài trợ dài hạn | Chưa có. Báo cáo mới nói về bản quyền nhạc; chưa có quyền hình ảnh, bảo hiểm. Đưa thành phụ lục, tóm tắt ở 6.4. Người nhận bàn giao (FCOC, HLV Trần Quân) điền được vào 6.4 |
+| D3 | HĐ | Bộ tài liệu bàn giao cho FCOC và HLV Trần Quân: kế hoạch nội dung bốn mùa; quy chuẩn vận hành giải thường niên kèm rủi ro pháp lý (quyền hình ảnh VĐV, bản quyền nhạc, an toàn và bảo hiểm chấn thương); lộ trình hợp tác tài trợ dài hạn | Chưa có. Báo cáo mới nói về bản quyền nhạc; chưa có quyền hình ảnh, bảo hiểm. Đưa thành phụ lục, tóm tắt ở 6.4. Đã ghi FCOC và HLV Trần Quân là bên nhận bàn giao ở 6.4 |
 | D4 | RS | Mục 3.7 Quản lý rủi ro riêng | Chưa có; gom từ các bảng rủi ro ở 3.4.3 |
 | D5 | RS | Bài học nghề nghiệp từng thành viên (6.3) | Chưa có |
 
@@ -74,14 +74,14 @@ Gộp từ hai nguồn: góp ý của Hội đồng (**HĐ**) và lượt rà so
 
 Mỗi phụ lục phải được nhắc tới trong thân bài (theo hướng dẫn GRA497).
 
-## F. Số liệu lệch nhau, cần thống nhất (RS)
+## F. Số liệu lệch nhau
 
-| # | Nội dung | Các con số đang có |
+| # | Nội dung | Tình trạng |
 |---|---|---|
-| F1 | Kinh phí giải | 117.770.000 (3.4.3, dòng A bảng 3.5.1) và 114.170.000 (4.3.1, 4.4). Tổng bảng 3.5.1 (149.113.662) đang tính theo 114.170.000 |
-| F2 | Số trọng tài | 15 (nhiều chỗ) và 12 (bảng chi phí giải, 4.3.1) |
-| F3 | Kết thúc Giai đoạn 1 | 27/10/2026 (2.1.1, Tóm tắt) và 23/10/2026 (3.1, 4.2) |
-| F4 | Hé lộ giải | 07/11 (3.6) và 08/11 (timeline 4.3.1) |
-| F5 | Chuỗi hint | Bài đầu 19/09 (4.3.2), "25–29/09" (4.1), "từ 25/9" (3.3.4) |
-| F6 | Nguồn kinh phí | "Huy động 100.000.000 đồng" (3.5.1) chưa khớp với 49.500.000 Nhà trường, PDP hỗ trợ và phần tài trợ (4.3.1) |
+| F1 | Kinh phí giải | **Đã thống nhất 114.170.000.** Bảng dự trù giải (mục 3.4.3) trước ghi "Trọng tài 12 người × 1.200.000 = 18.000.000" (sai phép nhân; 18.000.000 là giá của 15 người) nên tổng ra 117.770.000; đã sửa thành 14.400.000 và tổng 114.170.000, khớp bảng chi phí ở mục 4.3.1 |
+| F2 | Số trọng tài | Thân bài ghi 15 trọng tài (giữ nguyên). Cả hai bảng chi phí chỉ tính thù lao cho 12 người. **Cần giải thích** vì sao 15 trọng tài nhưng chi 12 suất, hoặc sửa bảng thành 15 người (khi đó kinh phí giải là 117.770.000) |
+| F3 | Kết thúc Giai đoạn 1 | **Đã sửa thành 27/10** ở mục 3.1 và 4.2.3. Bảng kế hoạch "Tam Linh Khí Fact" (mục 3.4.3) ghi "Đăng tải 01/10–23/10" là lịch riêng của chuỗi này nên giữ nguyên |
+| F4 | Hé lộ giải | **Đã sửa thành 08/11** ở mục 3.6 và 4.2.3. Bảng bài đăng ở mục 4.3.2 còn dòng "Bài viết chuyển nhịp sang Giai đoạn 3 – Hé lộ giải đấu" ngày 07/11/2026: nhóm kiểm tra ngày đăng thực tế |
+| F5 | Chuỗi hint (3 bài đố trước khi ra mắt dự án) | Bảng bài đăng (mục 4.3.2) ghi Hint 1: 20/09, Hint 2: 21/09, Hint 3: 25/09, Coming soon: 28/09. Lệch với: "bài hint đầu tiên ngày 19/09" (đầu mục 4.3.2, fanpage), "chuỗi hint và coming soon 25/09–29/09" (bảng tiến độ mục 4.1), "89 bài từ 25/9" (mục 3.3.4) |
+| F6 | Nguồn kinh phí | Câu ở mục 3.5.1, ngay dưới bảng tổng dự trù: "Tổng nguồn kinh phí huy động được là 100.000.000 đồng; phần còn lại được nhóm cân đối từ các nguồn đóng góp khác." Chưa có bảng chia 100 triệu này theo nguồn; mục 4.3.1 ghi Nhà trường, PDP hỗ trợ 49.500.000, còn 64.670.000 từ tài trợ và ngân sách Ban Tổ chức |
 | F7 | Tổng ngân sách | 149.113.662 (dự kiến) và 148.248.662 (thực tế): ghi rõ lý do chênh lệch ở 4.4 |

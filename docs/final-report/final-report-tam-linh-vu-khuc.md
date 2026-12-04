@@ -126,7 +126,6 @@ Nhóm thực hiện dự án Tam Linh Vũ Khúc
 | Từ viết tắt | Nghĩa |
 |---|---|
 | AIDA | Attention – Interest – Desire – Action (Chú ý – Quan tâm – Mong muốn – Hành động) |
-| AISAS | Attention – Interest – Search – Action – Share |
 | BTC | Ban Tổ chức |
 | CLB | Câu lạc bộ |
 | ELM | Elaboration Likelihood Model (Mô hình Xác suất Suy ngẫm) |
@@ -137,7 +136,6 @@ Nhóm thực hiện dự án Tam Linh Vũ Khúc
 | KV | Key Visual (Hình ảnh chủ đạo) |
 | LSR | Lân Sư Rồng |
 | MC | Người dẫn chương trình |
-| O2O | Online to Offline (Kết hợp trực tuyến và trực tiếp) |
 | PDP | Phòng Phát triển Cá nhân, Trường Đại học FPT |
 | PESTEL | Political – Economic – Social – Technological – Environmental – Legal |
 | POV | Point of View (Góc nhìn thứ nhất) |
@@ -394,18 +392,7 @@ T – Có thời hạn (Time-bound): Thời gian chiến dịch được xác đ
 
 Phương pháp 5W1H là một công cụ đặt câu hỏi dựa trên sáu câu hỏi trọng tâm: What (Cái gì), Why (Tại sao), Who (Ai), Where (Ở đâu), When (Khi nào) và How (Như thế nào). Phương pháp này hỗ trợ quá trình phân tích vấn đề và lập kế hoạch một cách hệ thống thông qua việc xác định nội dung hoặc vấn đề cần giải quyết (What), mục tiêu hoặc động cơ (Why), những người thực hiện và đối tượng hướng tới (Who), địa điểm hoặc bối cảnh (Where), mốc thời gian và lịch trình (When), cùng phương pháp hoặc cách tiếp cận (How). Bằng cách trả lời các câu hỏi này, người lập kế hoạch có được cái nhìn toàn diện về vấn đề, đảm bảo không bỏ sót bất kỳ khía cạnh quan trọng nào.
 
-What – Truyền thông điều gì? "Tam Linh Vũ Khúc" là chiến dịch truyền thông ba giai đoạn tôn vinh những con người đứng sau bộ môn Lân Sư Rồng: vận động viên, huấn luyện viên và nghệ nhân chế tác. Hệ sinh thái nội dung gồm chuỗi video kiến thức "Tam Linh Khí Fact", hoạt động tương tác Tam Linh Kỳ Nguyện và phim tài liệu "Tam Linh Bách Luyện". Chiến dịch khép lại bằng \|THIÊN LINH TRANH VŨ\| Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng lần thứ I năm 2026, tổ chức tại Omega Hub. Mục tiêu là mang đến cho công chúng góc nhìn mới về Lân Sư Rồng như một bộ môn nghệ thuật thể thao được xây dựng từ quá trình khổ luyện quanh năm, thay vì một tiết mục lễ hội theo mùa.
-
-Why – Vì sao cần truyền thông? Dù xuất hiện vào mỗi dịp Trung Thu và Tết, Lân Sư Rồng chủ yếu được công chúng nhìn nhận như một hình thức giải trí lễ hội. Trong khi đó, những vận động viên, huấn luyện viên và nghệ nhân tập luyện, chế tác quanh năm vẫn ít được biết đến. Sân chơi thi đấu chuyên nghiệp tại miền Bắc còn hạn chế, và sự ghi nhận hiếm khi vượt ra ngoài màn trình diễn. "Tam Linh Vũ Khúc" lấp khoảng trống này bằng những câu chuyện hậu trường và một sân chơi chuyên nghiệp, giúp công chúng nhìn xa hơn tiếng trống để thấy tâm huyết phía sau mỗi màn trình diễn.
-
-Who – Truyền thông cho ai? Đối tượng chính là cộng đồng Lân Sư Rồng tại Hà Nội và các tỉnh phía Bắc, gồm vận động viên, huấn luyện viên, nghệ nhân và các đoàn, CLB mong muốn được ghi nhận như những vận động viên, nghệ sĩ thực thụ. Đối tượng thứ cấp là người hâm mộ và giới trẻ Gen Z, Gen Alpha tiếp cận bộ môn chủ yếu qua video ngắn, cùng sinh viên, giảng viên Trường Đại học FPT Hà Nội, những người trực tiếp đến xem giải đấu.
-
-Where – Truyền thông ở đâu? Chiến dịch áp dụng chiến lược kết hợp trực tuyến và trực tiếp (O2O):
-
-- Online: Fanpage Tam Linh Vũ Khúc là kênh chính và TikTok là kênh vệ tinh, cùng sự hỗ trợ từ FPTU Cóc Gia Đường Club, Đoàn Thanh niên Trường Đại học FPT, Chương trình Phát triển Cá nhân Trường Đại học FPT và các đơn vị bảo trợ truyền thông.
-- Offline: Booth Tam Linh Kỳ Nguyện tại sảnh Alpha, Delta và giải THIÊN LINH TRANH VŨ tại Omega Hub tạo điểm chạm trực tiếp với cộng đồng.
-
-How – Truyền thông như thế nào? Xoay quanh thông điệp cốt lõi "Chạm Tam Linh, Vinh Tâm Sức", chiến lược triển khai theo mô hình AISAS qua ba giai đoạn: Tam Linh Điểm Nhãn (nhận biết và cung cấp kiến thức), Tam Linh Bách Luyện (kết nối cảm xúc qua kể chuyện) và Tam Linh Hiển Hách (tôn vinh qua thi đấu). Chiến dịch kết hợp kể chuyện hậu trường với cách tiếp cận lấy cộng đồng làm trung tâm, khuyến khích các đoàn cùng tạo và chia sẻ nội dung (UGC). Cách làm này giúp nhận diện của chiến dịch nhất quán và sức lan tỏa cảm xúc mạnh mẽ.
+Bảng 5W1H của dự án Tam Linh Vũ Khúc (What, Why, Who, Where, When, How) được trình bày tại phần Tóm tắt dự án.
 
 #### AIDA
 
@@ -512,9 +499,9 @@ Con đường ngoại vi (dành cho người hâm mộ và giới trẻ, ít ki�
 - Nội dung: Chuỗi short video "Tam Linh Khí Fact", chuỗi POV "Khi tôi trở thành...", hệ thống nhận diện ba linh vật Lân – Sư – Rồng, âm thanh trống – xã
 - lố và kỹ thuật dựng nhanh.
 - Người có sức ảnh hưởng (KOL/Đại sứ): Đội ngũ đại sứ giải đấu (TikToker, gương mặt "Cóc vàng", "Cóc phong trào", chủ nhiệm các CLB) và các đơn vị bảo trợ truyền thông tạo bằng chứng xã hội, góp phần tăng tương tác.
-- Kết quả: Xóa bỏ định kiến rằng Lân Sư Rồng chỉ là tiết mục lễ hội theo mùa, đồng thời tạo điểm tiếp cận dễ dàng và hấp dẫn với giới trẻ.
+- Kết quả: Mang đến góc nhìn khác với suy nghĩ quen thuộc rằng Lân Sư Rồng chỉ là tiết mục lễ hội theo mùa, đồng thời tạo điểm tiếp cận dễ dàng và hấp dẫn với giới trẻ.
 
-Kết luận: Bằng cách kết hợp cả hai con đường, "Tam Linh Vũ Khúc" vừa lan tỏa nhanh tới công chúng trẻ, vừa tạo được chiều sâu trong cách tôn vinh người làm nghề. Từ đó, chiến dịch nâng cao nhận thức, sự trân trọng và gắn kết lâu dài giữa cộng đồng Lân Sư Rồng và công chúng.
+Kết luận: Bằng cách kết hợp cả hai con đường, "Tam Linh Vũ Khúc" vừa lan tỏa nhanh tới công chúng trẻ, vừa tạo được chiều sâu trong cách tôn vinh người làm nghề. Từ đó, chiến dịch hướng tới sự hiểu biết, trân trọng và gắn kết lâu dài giữa cộng đồng Lân Sư Rồng và công chúng.
 
 #### Thuyết Hành vi Dự định (Theory of Planned Behavior – TPB)
 
@@ -522,7 +509,7 @@ Thuyết Hành vi Dự định (TPB) của Ajzen (1991) cho rằng ý định h�
 
 Ứng dụng trong chiến dịch "Tam Linh Vũ Khúc":
 
-Thái độ đối với hành vi – Thay đổi nhận thức của công chúng về Lân Sư Rồng, từ "tiết mục lễ hội theo mùa" sang "bộ môn nghệ thuật – thể thao đáng được trân trọng":
+Thái độ đối với hành vi – Giúp công chúng có thêm góc nhìn về Lân Sư Rồng, từ "tiết mục lễ hội theo mùa" sang "bộ môn nghệ thuật – thể thao đáng được trân trọng":
 
 - Kể chuyện từ người làm nghề: Phim tài liệu "Tam Linh Bách Luyện" và các bài phỏng vấn vận động viên khắc họa mồ hôi, chấn thương và sự kiên trì phía sau mỗi màn trình diễn.
 - Làm mới cách truyền tải: Chuỗi "Tam Linh Khí Fact" và các video POV truyền tải kiến thức về nhạc cụ, kỹ thuật và bài múa theo phong cách hiện đại.
@@ -575,7 +562,7 @@ Mô hình Sử dụng và Thỏa mãn (Uses and Gratifications – U&G) của Bl
 
   - Mục tiêu: Biến việc tìm hiểu Lân Sư Rồng thành một trải nghiệm hấp dẫn, phù hợp với nhịp sống và thói quen tiêu thụ nội dung nhanh của giới trẻ.
   - Cách thực hiện: Sử dụng chuỗi POV "Khi tôi trở thành..." (múa đầu lân, múa rồng, đánh trống), video ngắn có nhịp dựng nhanh với âm thanh trống hội làm dấu ấn, hệ thống nhận diện ba linh vật nổi bật. Giải "Thiên Linh Tranh Vũ" kết hợp thi đấu với các tiết mục biểu diễn của FPTU Cóc Gia Đường Club, CLB nhạc cụ dân tộc FTIC và Blazie Dance Team. Nhờ đó, Lân Sư Rồng được giới thiệu như một trải nghiệm nghệ thuật – thể thao sôi động, không phải một "bài học văn hóa" khô khan.
-  - Kết quả: Mang đến góc nhìn mới về Lân Sư Rồng như một bộ môn hấp dẫn quanh năm, góp phần xóa bỏ định kiến rằng bộ môn chỉ xuất hiện vào dịp lễ hội theo mùa.
+  - Kết quả: Mang đến góc nhìn mới về Lân Sư Rồng như một bộ môn hấp dẫn quanh năm, cho thấy bộ môn không chỉ xuất hiện vào dịp lễ hội theo mùa.
 
 Đáp ứng nhu cầu tương tác xã hội và kết nối cộng đồng
 
@@ -590,7 +577,7 @@ Kết luận: Chiến dịch "Tam Linh Vũ Khúc" vận dụng mô hình Sử d�
 
 #### Tiểu kết phần cơ sở lý thuyết
 
-Các lý thuyết về bộ môn Lân Sư Rồng và truyền thông đã tạo nên nền tảng lý luận vững chắc cho việc xây dựng chiến dịch "Tam Linh Vũ Khúc". Nhóm thực hiện đã áp dụng đồng bộ các khung lý thuyết: SMART,AI SWOT, STP, 5W1H, AIDA, mô hình truyền thông Osgood – Schramm, Hệ thống thứ bậc hiệu ứng (Hierarchy of Effects), ELM, TPB, "Sử dụng và Thỏa mãn nhu cầu" (Uses & Gratifications) và mô hình "Mức độ quan trọng của các bên liên quan" (Stakeholder Salience). Thông qua đó, nhóm thực hiện có thể:
+Các lý thuyết về bộ môn Lân Sư Rồng và truyền thông đã tạo nên nền tảng lý luận vững chắc cho việc xây dựng chiến dịch "Tam Linh Vũ Khúc". Nhóm thực hiện đã áp dụng đồng bộ các khung lý thuyết: SMART, SWOT, STP, 5W1H, AIDA, mô hình truyền thông Osgood – Schramm, Hệ thống thứ bậc hiệu ứng (Hierarchy of Effects), ELM, TPB, "Sử dụng và Thỏa mãn nhu cầu" (Uses & Gratifications) và mô hình "Mức độ quan trọng của các bên liên quan" (Stakeholder Salience). Thông qua đó, nhóm thực hiện có thể:
 
 - Thiết lập các mục tiêu rõ ràng và có thể đo lường được.
 - Phân khúc và xác định chính xác đối tượng mục tiêu: cộng đồng Lân Sư Rồng là đối tượng chính, người hâm mộ và giới trẻ là đối tượng thứ cấp.
@@ -598,7 +585,7 @@ Các lý thuyết về bộ môn Lân Sư Rồng và truyền thông đã tạo 
 - Xây dựng các luồng truyền thông dẫn dắt công chúng từ nhận thức đến hành động.
 - Tối ưu hóa các kênh tiếp cận thông qua cả lộ trình trung tâm (central route) và lộ trình ngoại vi (peripheral route).
 
-Hơn nữa, các lý thuyết này còn hỗ trợ dự án trong việc đánh giá bối cảnh, phân bổ nguồn lực và ưu tiên truyền thông với các bên liên quan chủ chốt. Các bên liên quan chủ chốt gồm các đoàn, CLB Lân Sư Rồng, Đoàn Thanh niên Trường Đại học FPT, Chương trình Phát triển Cá nhân Trường Đại học FPT và FPTU Cóc Gia Đường Club. Các lý thuyết cho phép thiết kế nội dung vừa kích thích tương tác tức thời (tạo hiệu ứng lan tỏa, nội dung do người dùng tạo – UGC), vừa tạo chiều sâu cảm xúc thông qua những câu chuyện chân thực của vận động viên, huấn luyện viên và nghệ nhân. Cách tiếp cận này không chỉ nâng cao nhận thức mà còn tác động đến thái độ, ý định và hành vi của công chúng. Từ đó, chiến dịch tạo tiền đề để người làm nghề Lân Sư Rồng được ghi nhận, tôn vinh và tiếp thêm động lực gắn bó lâu dài với bộ môn, đồng thời giúp Lân Sư Rồng được nhìn nhận đúng đắn và trân trọng hơn trong đời sống đương đại.
+Hơn nữa, các lý thuyết này còn hỗ trợ dự án trong việc đánh giá bối cảnh, phân bổ nguồn lực và ưu tiên truyền thông với các bên liên quan chủ chốt. Các bên liên quan chủ chốt gồm các đoàn, CLB Lân Sư Rồng, Đoàn Thanh niên Trường Đại học FPT, Chương trình Phát triển Cá nhân Trường Đại học FPT và FPTU Cóc Gia Đường Club. Các lý thuyết cho phép thiết kế nội dung vừa kích thích tương tác tức thời (tạo hiệu ứng lan tỏa, nội dung do người dùng tạo – UGC), vừa tạo chiều sâu cảm xúc thông qua những câu chuyện chân thực của vận động viên, huấn luyện viên và nghệ nhân. Cách tiếp cận này không chỉ cung cấp thông tin mà còn hướng tới thái độ, ý định và hành vi của công chúng. Từ đó, chiến dịch tạo tiền đề để người làm nghề Lân Sư Rồng được ghi nhận, tôn vinh và tiếp thêm động lực gắn bó lâu dài với bộ môn, đồng thời giúp Lân Sư Rồng được nhìn nhận đúng đắn và trân trọng hơn trong đời sống đương đại.
 
 ### 1.5.2 Phương pháp nghiên cứu
 
@@ -611,7 +598,7 @@ Bảng 1. Phương pháp nghiên cứu sơ cấp
 | Tiêu chí | Nghiên cứu định tính | Nghiên cứu định lượng |
 |---|---|---|
 | Kỹ thuật | Phỏng vấn sâu bán cấu trúc (10–15 phút/cuộc), kết hợp quan sát thực địa | Khảo sát bảng hỏi “Khảo sát giới trẻ về bộ môn nghệ thuật Lân Sư Rồng” qua Google Form và phát trực tiếp |
-| Mẫu | Ban chuyên môn FPTU Cóc Gia Đường Club (FCOC): Trưởng ban chuyên môn Nguyễn Sỹ Long, Phó chủ nhiệm Nguyễn Thế Đức, thành viên Tuấn Phong | Giới trẻ Gen Z – Gen Alpha; \[tổng số phiếu hợp lệ\] phiếu; 92,4% ở độ tuổi 15–18, 94,2% là học sinh THPT |
+| Mẫu | Ban chuyên môn FPTU Cóc Gia Đường Club (FCOC): Trưởng ban chuyên môn Nguyễn Sỹ Long, Phó chủ nhiệm Nguyễn Thế Đức, thành viên Tuấn Phong | Giới trẻ Gen Z – Gen Alpha; 225 phiếu; 92,4% ở độ tuổi 15–18, 94,2% là học sinh THPT |
 | Công cụ | Bộ hướng dẫn phỏng vấn 6 nhóm chủ đề | Bảng hỏi 4 phần: thông tin cơ bản (Q1–Q4); nhận thức (Q5–Q9); hành vi và sở thích nội dung (Q10–Q14); insight và thông điệp (Q18–Q22) |
 | Thời gian | Phỏng vấn FCOC 26/5/2026; quan sát thực địa tại giải Lân Sư Rồng tháng 6/2026 | Bảng hỏi tạo ngày 27/5/2026 |
 | Mục tiêu | Rào cản thể chất, tài chính, tâm lý; tinh thần võ đạo; góc nhìn về chuyên nghiệp hóa | Tỷ lệ nhận thức “lễ hội” so với “thể thao”; rào cản tiếp cận; định dạng nội dung ưa thích |
@@ -982,7 +969,7 @@ Bảng 7. Kết quả khảo sát định lượng theo nhóm câu hỏi
 | Liên tưởng (Q5) | 73,2% nghĩ đến Trung Thu, 36,2% lễ hội truyền thống, 27,2% Tết; chỉ 15,6% liên tưởng đến võ thuật hoặc thể thao biểu diễn | Bộ môn bị gắn chặt với mùa lễ hội |
 | Mức độ quan tâm (Q7) | 52,2% đánh giá giới trẻ quan tâm ở mức “bình thường”, 23,7% cho rằng “ít được quan tâm” | Có thiện cảm nhưng chưa gắn bó |
 | Rào cản (Q8) | 42,9% cho rằng “chưa có nhiều hoạt động trải nghiệm”; 18,8% thấy nội dung khó tiếp cận; 9,4% thấy thiếu hình ảnh hiện đại | Rào cản nằm ở cơ hội tiếp xúc, không nằm ở thái độ |
-| Định vị (Q9) | 42% xếp vào văn hóa lễ hội, 38,8% nghệ thuật dân gian; chỉ 7,1% xem là môn thể thao có hệ thống thi đấu | Cần tái định vị bộ môn là nghệ thuật – thể thao |
+| Định vị (Q9) | 42% xếp vào văn hóa lễ hội, 38,8% nghệ thuật dân gian; chỉ 7,1% xem là môn thể thao có hệ thống thi đấu | Cần giới thiệu rõ hơn Lân Sư Rồng như một bộ môn nghệ thuật – thể thao |
 | Định dạng, phong cách (Q10, Q11) | 49,8% hứng thú với video cinematic, 31,7% phim tài liệu ngắn; 43,7% muốn kết hợp truyền thống và hiện đại, 24,8% phong cách Gen Z | Căn cứ chọn phim tài liệu và video cinematic |
 | Sẵn sàng tham gia (Q13) | 45,2% “có thể tham gia”, 21,5% “rất sẵn sàng” tham gia giải đấu hoặc sự kiện Lân Sư Rồng | Khoảng 2/3 có thiện chí nếu có hoạt động phù hợp |
 | Yếu tố kết nối (Q19) | 46,2% chọn hoạt động trải nghiệm; 21,3% hình ảnh hiện đại; 13,1% âm nhạc | Cần điểm chạm trực tiếp bên cạnh truyền thông online |
@@ -1065,7 +1052,7 @@ Mục tiêu: Tôn vinh người làm nghề bằng một sân chơi chuyên nghi
 
 #### Các giai đoạn của chiến dịch
 
-- **Giai đoạn 1: Tam Linh Điểm Nhãn – 1/10 đến 23/10/2026**
+- **Giai đoạn 1: Tam Linh Điểm Nhãn – 1/10 đến 27/10/2026**
 
 Mục tiêu:
 
@@ -1084,7 +1071,7 @@ Mục tiêu:
 
   - Chuyển từ sự quan tâm sang thấu hiểu, tạo kết nối cảm xúc giữa công chúng và người làm nghề.
   - Khắc họa hành trình khổ luyện của vận động viên, huấn luyện viên và công việc tỉ mỉ của nghệ nhân chế tác.
-  - Tôn vinh những người truyền lửa, góp phần xóa bỏ định kiến về bộ môn.
+  - Tôn vinh những người truyền lửa, mang đến góc nhìn đầy đủ hơn về bộ môn.
 
 Các hoạt động chính:
 
@@ -1134,7 +1121,7 @@ Hình 2. Mục đích dài hạn
 
 - Xây dựng một hệ sinh thái truyền thông lấy người làm nghề làm trung tâm, kết hợp kiến thức chuyên môn của bộ môn với cách kể chuyện gần gũi.
 - Mang đến cho công chúng góc nhìn mới về Lân Sư Rồng như một bộ môn nghệ thuật thể thao, được xây dựng từ quá trình khổ luyện quanh năm.
-- Tạo không khí thảo luận tích cực về bộ môn trên các nền tảng số, góp phần xóa bỏ định kiến cho rằng Lân Sư Rồng chỉ là tiết mục lễ hội theo mùa.
+- Tạo không khí thảo luận tích cực về bộ môn trên các nền tảng số, cho thấy Lân Sư Rồng không chỉ là tiết mục lễ hội theo mùa.
 
 ::: {custom-style="Chú thích hình"}
 Hình 3. Mục tiêu định tính
@@ -1622,7 +1609,7 @@ Dự trù kinh phí tổ chức giải "Thiên Linh Tranh Vũ" (giá đã bao g�
 |---|---|---|---|---|---|---|
 | Hạng mục | Nội dung | SL | ĐVT | Đơn giá (đồng) | Thành tiền (đồng) | Ghi chú |
 | Sân khấu và kỹ thuật | Sân khấu, âm thanh ánh sáng, backdrop | 1 | gói | 25.000.000 | 25.000.000 | Nhà trường, Chương trình Phát triển Cá nhân Trường Đại học FPT hỗ trợ |
-| Chuyên môn | Trọng tài | 12 | người | 1.200.000 | 18.000.000 |  |
+| Chuyên môn | Trọng tài | 12 | người | 1.200.000 | 14.400.000 |  |
 |  | Khách sạn trọng tài | 6 | phòng | 400.000 | 2.400.000 |  |
 | Giải thưởng và vinh danh | Giải Nhất | 2 | giải | 5.000.000 | 10.000.000 | Nhà trường, Chương trình Phát triển Cá nhân Trường Đại học FPT hỗ trợ |
 |  | Giải Nhì | 2 | giải | 3.000.000 | 6.000.000 | Nhà trường, Chương trình Phát triển Cá nhân |
@@ -1646,10 +1633,10 @@ Dự trù kinh phí tổ chức giải "Thiên Linh Tranh Vũ" (giá đã bao g�
 |  | Chi phí MC | 1 | gói | 500.000 | 500.000 |  |
 |  | Chi phí media | 1 | gói | 4.500.000 | 4.500.000 |  |
 |  | In ấn, văn phòng phẩm | 1 | gói | 1.000.000 | 1.000.000 |  |
-| TỔNG KINH PHÍ GIẢI "THIÊN LINH TRANH VŨ" |  |  |  |  | 117.770.000 |  |
+| TỔNG KINH PHÍ GIẢI "THIÊN LINH TRANH VŨ" |  |  |  |  | 114.170.000 |  |
 
 ::: {custom-style="Chú thích bảng"}
-Bảng 22. Dự trù kinh phí giải "Thiên Linh Tranh Vũ" Bằng chữ: Một trăm mười bảy triệu bảy trăm bảy mươi nghìn đồng.
+Bảng 22. Dự trù kinh phí giải "Thiên Linh Tranh Vũ" Bằng chữ: Một trăm mười bốn triệu một trăm bảy mươi nghìn đồng.
 :::
 
 - Hoạt động hỗ trợ (Supporting Activities) Bên cạnh giải đấu, chiến dịch triển khai các hoạt động hỗ trợ trực tiếp trong khuôn viên Trường Đại học FPT Hà Nội nhằm đưa dự án đến gần hơn với sinh viên, giảng viên và tạo sợi dây kết nối giữa công chúng với các đoàn trước ngày thi đấu.
@@ -2011,7 +1998,7 @@ Bảng 43. Dự trù kinh phí hoạt động truyền thông khác
 
 | STT | Hạng mục | Nội dung | Số lượng | Đơn giá (đ) | Thành tiền (đ) |
 |---|---|---|---|---|---|
-| A | Giải "Thiên Linh Tranh Vũ" |  |  |  | 117.770.000 |
+| A | Giải "Thiên Linh Tranh Vũ" |  |  |  | 114.170.000 |
 | B | Truyền thông ngoài giải |  |  |  | 34.943.662 |
 | 1 | Quay phim "Tam Linh Bách Luyện" | Chi phí quay, dựng | 1 | 9.000.000 | 9.000.000 |
 |  |  | Xăng xe | 1 | 1.000.000 | 1.000.000 |
@@ -2071,14 +2058,14 @@ Bảng 45. Nhân sự dự án
 
 ## 3.6 Tiến độ và các mốc chính
 
-Kế hoạch truyền thông của chiến dịch "Tam Linh Vũ Khúc" được triển khai trong khoảng ba tháng (tháng 10 – tháng 12/2026), chia thành bốn giai đoạn, sau giai đoạn chuẩn bị từ ngày 08/09 đến 30/09/2026. Kế hoạch kết hợp truyền thông số với các hoạt động trải nghiệm trực tiếp nhằm nâng cao nhận thức về bộ môn, khơi gợi sự quan tâm và khuyến khích công chúng trẻ đồng hành; đồng thời tôn vinh những vận động viên, huấn luyện viên và nghệ nhân phía sau mỗi màn trình diễn Lân Sư Rồng, xây dựng mạng lưới kết nối với cộng đồng Lân Sư Rồng làm nền tảng cho các mùa giải tiếp theo.
+Kế hoạch truyền thông của chiến dịch "Tam Linh Vũ Khúc" được triển khai trong khoảng ba tháng (tháng 10 – tháng 12/2026), chia thành bốn giai đoạn, sau giai đoạn chuẩn bị từ ngày 08/09 đến 30/09/2026. Kế hoạch kết hợp truyền thông số với các hoạt động trải nghiệm trực tiếp nhằm giúp công chúng hiểu thêm về bộ môn, khơi gợi sự quan tâm và khuyến khích công chúng trẻ đồng hành; đồng thời tôn vinh những vận động viên, huấn luyện viên và nghệ nhân phía sau mỗi màn trình diễn Lân Sư Rồng, xây dựng mạng lưới kết nối với cộng đồng Lân Sư Rồng làm nền tảng cho các mùa giải tiếp theo.
 
 | KẾ HOẠCH TRIỂN KHAI |  |  |  |  |
 |---|---|---|---|---|
 | Giai đoạn | Nhận biết (Awareness) GĐ1 – Tam Linh Điểm Nhãn | Tương tác (Engagement) GĐ2 – Tam Linh Bách Luyện | Khuếch đại (Amplify) GĐ3 – Tam Linh Hiển Hách | Duy trì (Sustaining) GĐ3 – Tam Linh Hiển Hách |
 | Thời gian | 01/10 – 27/10/2026 | 28/10 – 06/11/2026 | 07/11 – 22/11/2026 | 23/11 – 12/12/2026 |
-| Hoạt động trọng tâm | - Vận hành hệ thống kênh sở hữu (fanpage và TikTok "Tam Linh Vũ Khúc").⏎- Sản xuất và đăng tải chuỗi short video "Tam Linh Khí Fact" cung cấp kiến thức về bộ môn.⏎- Tổ chức cuộc thi thiết kế cờ "Tam Linh Khắc Họa" (nhận bài 09– 18/10, sơ loại 19/10, bình chọn 19– 20/10, công bố 21/10). | - Ra mắt phim tài liệu "Tam Linh Bách Luyện" về hành trình khổ luyện của vận động viên và công việc chế tác của nghệ nhân.⏎- Cắt các video ngắn, reels từ phim chính để lan tỏa trên TikTok và Facebook.⏎- Tổ chức booth "Tam Linh Kỳ Nguyện" tại sảnh Alpha (26/10) và sảnh Delta (27/10). | - Hé lộ (07/11) và kick-off giải "Thiên Linh Tranh Vũ" (09/11).⏎- Lan tỏa trend "Khi hùng âm Tam Linh vang dội" và chuỗi POV "Khi tôi trở thành...".⏎- Giới thiệu giải đấu tại các CLB trong trường (09– 10/11).⏎- Tổ chức giải "Thiên Linh Tranh Vũ" tại Omega Hub (21–22/11), kèm livestream. | - Đăng chuỗi bài tri ân các đoàn, trọng tài, nhà tài trợ và Ban Tổ chức.⏎- Sản xuất video recap giải đấu và thu thập phản hồi.⏎- Phỏng vấn sâu vận động viên, tổng kết, bàn giao kênh và đánh giá toàn bộ quá trình triển khai. |
-| Mục tiêu | - Thu hút sự chú ý và nâng cao nhận thức của giới trẻ về Lân Sư Rồng.⏎- Khơi gợi sự tò mò về những khía cạnh ít được biết đến của bộ môn.⏎- Giới thiệu chủ đề và câu chuyện của chiến dịch. | - Chuyển từ sự tò mò sang hiểu biết sâu hơn, tạo kết nối cảm xúc với người làm nghề.⏎- Giúp công chúng nhìn thấy mồ hôi, chấn thương và sự kiên trì phía sau mỗi màn trình diễn.⏎- Khơi dậy niềm tự hào của cộng đồng Lân Sư Rồng. | - Biến khán giả thành người đồng hành, cùng cổ vũ và lan tỏa giải đấu.⏎- Thu hút các đoàn tham gia và khán giả đến trực tiếp sân đấu.⏎- Trực tiếp tôn vinh vận động viên qua một sân chơi thi đấu chuyên nghiệp. | Ghi nhận và tri ân những người đã đồng hành, đồng thời củng cố giá trị của dự án và tạo tiền đề duy trì giải đấu qua các năm. |
+| Hoạt động trọng tâm | - Vận hành hệ thống kênh sở hữu (fanpage và TikTok "Tam Linh Vũ Khúc").⏎- Sản xuất và đăng tải chuỗi short video "Tam Linh Khí Fact" cung cấp kiến thức về bộ môn.⏎- Tổ chức cuộc thi thiết kế cờ "Tam Linh Khắc Họa" (nhận bài 09– 18/10, sơ loại 19/10, bình chọn 19– 20/10, công bố 21/10). | - Ra mắt phim tài liệu "Tam Linh Bách Luyện" về hành trình khổ luyện của vận động viên và công việc chế tác của nghệ nhân.⏎- Cắt các video ngắn, reels từ phim chính để lan tỏa trên TikTok và Facebook.⏎- Tổ chức booth "Tam Linh Kỳ Nguyện" tại sảnh Alpha (26/10) và sảnh Delta (27/10). | - Hé lộ (08/11) và kick-off giải "Thiên Linh Tranh Vũ" (09/11).⏎- Lan tỏa trend "Khi hùng âm Tam Linh vang dội" và chuỗi POV "Khi tôi trở thành...".⏎- Giới thiệu giải đấu tại các CLB trong trường (09– 10/11).⏎- Tổ chức giải "Thiên Linh Tranh Vũ" tại Omega Hub (21–22/11), kèm livestream. | - Đăng chuỗi bài tri ân các đoàn, trọng tài, nhà tài trợ và Ban Tổ chức.⏎- Sản xuất video recap giải đấu và thu thập phản hồi.⏎- Phỏng vấn sâu vận động viên, tổng kết, bàn giao kênh và đánh giá toàn bộ quá trình triển khai. |
+| Mục tiêu | - Thu hút sự chú ý và giúp giới trẻ hiểu thêm về Lân Sư Rồng.⏎- Khơi gợi sự tò mò về những khía cạnh ít được biết đến của bộ môn.⏎- Giới thiệu chủ đề và câu chuyện của chiến dịch. | - Chuyển từ sự tò mò sang hiểu biết sâu hơn, tạo kết nối cảm xúc với người làm nghề.⏎- Giúp công chúng nhìn thấy mồ hôi, chấn thương và sự kiên trì phía sau mỗi màn trình diễn.⏎- Khơi dậy niềm tự hào của cộng đồng Lân Sư Rồng. | - Biến khán giả thành người đồng hành, cùng cổ vũ và lan tỏa giải đấu.⏎- Thu hút các đoàn tham gia và khán giả đến trực tiếp sân đấu.⏎- Trực tiếp tôn vinh vận động viên qua một sân chơi thi đấu chuyên nghiệp. | Ghi nhận và tri ân những người đã đồng hành, đồng thời củng cố giá trị của dự án và tạo tiền đề duy trì giải đấu qua các năm. |
 | Trụ cột nội dung | - Giáo dục⏎- Giải trí⏎- Quảng bá | - Truyền cảm hứng⏎- Kết nối | - Quảng bá⏎- Kết nối | - Tri ân⏎- Kết nối |
 | Nội dung chủ đạo (Key hook) | Chuỗi short video "Tam Linh Khí Fact" Những "fact" thú vị về nhạc cụ, kỹ thuật và linh vật, giúp người trẻ tiếp cận Lân Sư Rồng một cách gần gũi và dễ hiểu. | Phim tài liệu "Tam Linh Bách Luyện" Bộ phim được kể bởi chính người trong nghề, ghi lại hành trình khổ luyện quanh năm và sự tỉ mỉ trong từng chiếc đầu lân. | Giải "Thiên Linh Tranh Vũ" Thông điệp:⏎"Đừng chỉ vỗ tay khi tiếng trống nổi". Đây là sân chơi để vận động viên tỏa sáng và được ghi nhận xứng đáng. | Chuỗi tri ân và video recap Lời cảm ơn gửi đến từng đoàn, trọng tài và đơn vị đồng hành; video recap khép lại hành trình của dự án và lan tỏa giá trị tới cộng đồng. |
 | Chiến thuật hỗ trợ | - Seeding hội nhóm Lân Sư Rồng⏎- Truyền thông hỗ trợ từ FPTU Cóc Gia Đường Club⏎- Bảo trợ truyền thông⏎- Always-on content | - Seeding hội nhóm Lân Sư Rồng⏎- Truyền thông hỗ trợ⏎- Bảo trợ truyền thông⏎- Always-on content | - Frame avatar⏎- Đại sứ giải đấu⏎- Bảo trợ truyền thông⏎- Always-on content⏎- Truyền thông offline tại sự kiện và các CLB | - Bảo trợ truyền thông⏎- Chia sẻ lại UGC |
@@ -2588,9 +2575,9 @@ Bảng 60. Phân công nhân sự cuộc thi Tam Linh Khắc Họa
 Kênh TikTok "Tam Linh Vũ Khúc" là kênh vệ tinh của dự án: nội dung được rút gọn thành video dọc ngắn để lan rộng ra ngoài cộng đồng Lân Sư Rồng sẵn có, rồi dẫn người xem về fanpage, phim tài liệu "Tam Linh Bách Luyện" và giải "Thiên Linh Tranh Vũ". Kênh bắt đầu đăng từ cuối tháng 9/2026; phần lớn video được đăng song song với Facebook Reels, riêng chuỗi POV, video meme và short film trích từ phim chỉ đăng trên TikTok. Nội dung bám theo bốn content pillar TikTok (Bảng 13); hashtag, âm thanh, thumbnail và lời kêu gọi hành động tuân theo hướng dẫn nội dung TikTok (Bảng 10). Kênh được vận hành theo các giai đoạn của dự án:
 
 - Chuẩn bị (28/09 – 30/09): video coming soon dự án ra mắt kênh, đăng song song với Facebook Reels; giai đoạn này kênh có 580 lượt xem.
-- GĐ1 – Tam Linh Điểm Nhãn (01/10 – 23/10): đợt đầu chuỗi "Tam Linh Khí Fact" đăng liên tục từ 04/10 đến 09/10 (mục 4.2.2); video meme (10/10), video cơ cấu giải thưởng (12/10) và thông báo gia hạn (14/10) của cuộc thi Tam Linh Khắc Họa; POV múa đầu Lân (11/10), "Tôi ngã rồi bạn ra kéo tôi với" (17/10), POV đánh lố (22/10); video tôn vinh VĐV nữ (20/10), "Điều gì khiến bạn vẫn kiên trì với đam mê" (21/10), các bài trình diễn trong Lân Sư Rồng (22/10) và video coming soon phim "Tam Linh Bách Luyện" (23/10). Giai đoạn đạt 117.231 lượt xem, cao nhất 32.143 lượt trong ngày 09/10.
+- GĐ1 – Tam Linh Điểm Nhãn (01/10 – 27/10): đợt đầu chuỗi "Tam Linh Khí Fact" đăng liên tục từ 04/10 đến 09/10 (mục 4.2.2); video meme (10/10), video cơ cấu giải thưởng (12/10) và thông báo gia hạn (14/10) của cuộc thi Tam Linh Khắc Họa; POV múa đầu Lân (11/10), "Tôi ngã rồi bạn ra kéo tôi với" (17/10), POV đánh lố (22/10); video tôn vinh VĐV nữ (20/10), "Điều gì khiến bạn vẫn kiên trì với đam mê" (21/10), các bài trình diễn trong Lân Sư Rồng (22/10) và video coming soon phim "Tam Linh Bách Luyện" (23/10). Giai đoạn đạt 117.231 lượt xem, cao nhất 32.143 lượt trong ngày 09/10.
 - GĐ2 – Tam Linh Bách Luyện (24/10 – 06/11): poster phim (24/10), trailer (31/10), đếm ngược công chiếu (03/11) và short film trích từ phim (05/11); video địa điểm booth Tam Linh Kỳ Nguyện (25/10) và live update booth (27/10); POV đánh xã (26/10), POV múa Rồng (27/10), transition Lân (28/10), "Mở mắt nếu bạn đã từng" (29/10); các tập "Đầu Lân hay đuôi Lân" (30/10) và "Đầu sư tử cổ truyền miền Bắc" (02/11). Đây là giai đoạn TikTok mạnh nhất với 151.145 lượt xem; ngày ra trailer đạt 40.319 lượt xem, cao nhất toàn chiến dịch, và kênh vượt 500 người theo dõi ngày 01/11.
-- GĐ3 – Tam Linh Hiển Hách (07/11 – 12/12): video hé lộ giải (07/11) và poster kick-off (09/11); chuỗi POV múa đầu Lân, múa Rồng, đánh trống (10/11 – 12/11); chuỗi 14 video giới thiệu các đoàn tham gia giải; trend "Khi hùng âm Tam Linh vang dội" được cộng đồng Lân Sư Rồng hưởng ứng. Tính đến 22/11, giai đoạn đạt 79.007 lượt xem. Tính đến ngày 22/11/2026, kênh TikTok đạt 347.963 lượt xem, 11.251 lượt thích, 243 bình luận và 1.919 chia sẻ, chiếm hơn một nửa tổng lượt xem trên nền tảng số của dự án (621.763 lượt), và đạt mục tiêu tăng 500 người theo dõi từ ngày 01/11. Hai đỉnh lượt xem rơi vào cuối đợt đầu chuỗi "Tam Linh Khí Fact" (09/10) và ngày ra trailer phim (31/10), cho thấy người xem TikTok đón nhận tốt nội dung chuyên môn khi được kể bằng nhịp nhanh và hình ảnh thật của bộ môn. Phân bổ content pillar và các đầu việc thiết kế, sản xuất cho kênh TikTok được trình bày trong Bảng 61 và Bảng 62.
+- GĐ3 – Tam Linh Hiển Hách (07/11 – 12/12): video hé lộ giải (08/11) và poster kick-off (09/11); chuỗi POV múa đầu Lân, múa Rồng, đánh trống (10/11 – 12/11); chuỗi 14 video giới thiệu các đoàn tham gia giải; trend "Khi hùng âm Tam Linh vang dội" được cộng đồng Lân Sư Rồng hưởng ứng. Tính đến 22/11, giai đoạn đạt 79.007 lượt xem. Tính đến ngày 22/11/2026, kênh TikTok đạt 347.963 lượt xem, 11.251 lượt thích, 243 bình luận và 1.919 chia sẻ, chiếm hơn một nửa tổng lượt xem trên nền tảng số của dự án (621.763 lượt), và đạt mục tiêu tăng 500 người theo dõi từ ngày 01/11. Hai đỉnh lượt xem rơi vào cuối đợt đầu chuỗi "Tam Linh Khí Fact" (09/10) và ngày ra trailer phim (31/10), cho thấy người xem TikTok đón nhận tốt nội dung chuyên môn khi được kể bằng nhịp nhanh và hình ảnh thật của bộ môn. Phân bổ content pillar và các đầu việc thiết kế, sản xuất cho kênh TikTok được trình bày trong Bảng 61 và Bảng 62.
 
 | TIKTOK CONTENT TASKLIST |  |  |  |  |
 |---|---|---|---|---|
@@ -3299,11 +3286,11 @@ Từ các điều chỉnh đã ghi trong báo cáo, nhóm rút ra một số bà
 
 ## 6.4 Khuyến nghị và kế hoạch tương lai
 
-- **Duy trì kênh sau dự án:** theo kế hoạch giai đoạn 3, nhóm bàn giao fanpage cho các đơn vị đồng hành để tiếp tục duy trì sau dự án.
+- **Bàn giao sau dự án:** theo kế hoạch giai đoạn 3, nhóm bàn giao fanpage và tài liệu dự án cho FPTU Cóc Gia Đường Club (FCOC) và HLV Trần Quân để tiếp tục duy trì sau dự án.
 - **Duy trì giải đấu:** "Thiên Linh Tranh Vũ" là giải mở rộng lần thứ I. Kế hoạch truyền thông (mục 3.6) đặt mục tiêu xây dựng mạng lưới kết nối với cộng đồng Lân Sư Rồng làm nền tảng cho các mùa giải tiếp theo. Với các mùa sau, Ban Tổ chức có thể chốt lịch và hồ sơ phê duyệt sớm, mở rộng khu vực khán giả và giữ việc áp dụng Luật thi đấu của Liên đoàn Lân Sư Rồng Việt Nam.
 - **Với các đoàn và CLB:** tiếp tục chia sẻ nội dung tập luyện, hậu trường, như cách các đoàn đã làm với 14 video tự giới thiệu và các bài ghép ảnh trên TikTok.
 
-> **[CẦN NHÓM XÁC NHẬN]** Đơn vị nhận bàn giao fanpage và kế hoạch cụ thể cho mùa giải sau.
+> **[CẦN BỔ SUNG]** Bộ tài liệu bàn giao cho FCOC và HLV Trần Quân theo góp ý của Hội đồng: kế hoạch nội dung bốn mùa; quy chuẩn vận hành giải thường niên kèm quản trị rủi ro pháp lý (quyền hình ảnh vận động viên, bản quyền nhạc, an toàn và bảo hiểm chấn thương); lộ trình hợp tác tài trợ dài hạn.
 
 # TÀI LIỆU THAM KHẢO
 
@@ -3332,7 +3319,7 @@ Từ các điều chỉnh đã ghi trong báo cáo, nhóm rút ra một số bà
 
 ## Phụ lục A. Bảng hỏi khảo sát "Khảo sát giới trẻ về bộ môn nghệ thuật Lân Sư Rồng"
 
-Bảng hỏi 4 phần, tạo ngày 27/5/2026 (xem mục 1.5.2). *[CẦN BỔ SUNG bảng hỏi đầy đủ và số phiếu hợp lệ]*
+Bảng hỏi 4 phần, tạo ngày 27/5/2026 (xem mục 1.5.2). Số câu trả lời: 225. *[CẦN BỔ SUNG bảng hỏi đầy đủ]*
 
 ## Phụ lục B. Bộ hướng dẫn phỏng vấn sâu và bản gỡ băng phỏng vấn Ban chuyên môn FCOC
 

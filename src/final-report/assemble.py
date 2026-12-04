@@ -113,6 +113,8 @@ for b in blocks:
     else: md.append(emit_els(b[1]))
 body='\n\n'.join(md)
 body=body.replace('../img2/','img/')
+import fixes
+body=fixes.apply(body)
 # ---- từ viết tắt
 ACR=[('AIDA','Attention – Interest – Desire – Action (Chú ý – Quan tâm – Mong muốn – Hành động)'),('AISAS','Attention – Interest – Search – Action – Share'),
 ('BTC','Ban Tổ chức'),('CLB','Câu lạc bộ'),('ELM','Elaboration Likelihood Model (Mô hình Xác suất Suy ngẫm)'),('FCOC','FPTU Cóc Gia Đường Club'),
