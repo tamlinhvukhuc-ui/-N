@@ -364,7 +364,7 @@ Nguyên tắc vận hành: Hải Ngân lập lịch và kiểm duyệt nội dun
 | Yêu cầu bắt buộc | Có đủ ba linh vật Lân, Sư, Rồng; ba linh vật liên kết trong một tổng thể; bảo đảm tính nhận diện của một lá cờ; tôn trọng giá trị văn hóa; tự thực hiện (không nhận tác phẩm tạo hoàn toàn bằng AI) |
 | Hình thức | Thiết kế 2D, 3D hoặc vẽ tay; kích thước 70 × 110 cm; khuyến nghị 300 DPI trở lên; gửi qua email của dự án |
 | Tiêu chí chấm (100 điểm) | Đáp ứng chủ đề và yêu cầu ba linh vật 20%; Ý tưởng và thông điệp 25%; Sáng tạo 20%; Thẩm mỹ và kỹ thuật 20%; Khai thác yếu tố văn hóa 15% |
-| Giải thưởng (gần 6.000.000 đồng) | 01 Nhất: bảng vẽ Wacom trị giá 3.000.000 đ; 02 Nhì: 500.000 đ/giải; 05 Ba: 200.000 đ/giải; 01 Bình chọn: 500.000 đ. Tác phẩm Nhất được in thành cờ trao cho các đoàn tại giải. Theo thể lệ ban đầu; sau khi đổi hình thức, các bài thi gửi về được hỗ trợ tổng 1.000.000 đ |
+| Giải thưởng (gần 6.000.000 đồng) | 01 Nhất: bảng vẽ Wacom trị giá 3.000.000 đ; 02 Nhì: 500.000 đ/giải; 05 Ba: 200.000 đ/giải; 01 Bình chọn: 500.000 đ. Tác phẩm Nhất được in thành cờ trao cho các đoàn tại giải. |
 | Tiến trình | Nhận bài 09–16/10; sơ loại 17/10; bình chọn online 18–20/10; công bố 21/10 (sau đó gia hạn nhận bài) **[CẦN XÁC NHẬN DỮ LIỆU: mốc gia hạn chính xác]** |
 | Giám khảo | Lưu Hiểu Long; thầy Hoàng Thắng **[CẦN XÁC NHẬN DỮ LIỆU: chức danh giám khảo]** |
 
@@ -410,7 +410,7 @@ Dự án không chạy quảng cáo trả phí. Chi phí online chủ yếu là 
 
 | Hạng mục | Dự trù (đ) | Ghi chú |
 |---|---|---|
-| Hỗ trợ bài thi "Tam Linh Khắc Họa" | 1.000.000 | Thể lệ ban đầu có giải thưởng gần 6.000.000 đ; do đổi hình thức ngày 20/10, các bài thi gửi về được hỗ trợ tổng 1.000.000 đ |
+| Giải thưởng cuộc thi "Tam Linh Khắc Họa" | 5.000.000 | Theo kế hoạch |
 | Sản xuất phim "Tam Linh Bách Luyện" | 12.707.400 | Gồm quay, dựng, xăng xe, đèn, ăn uống, cảm ơn bối cảnh (Bảng 4.31) |
 | Sản xuất "Tam Linh Khí Fact", nội dung TikTok | 0 | Nhóm tự thực hiện |
 | Quảng cáo trả phí | 0 | Không sử dụng |
@@ -462,30 +462,29 @@ Ngân sách dự án gồm hai phần: chi phí tổ chức giải "Thiên Linh 
 | STT | Hạng mục | Nội dung | Số lượng | Đơn giá (đ) | Thành tiền (đ) |
 |---|---|---|---|---|---|
 | **A** | **Giải "Thiên Linh Tranh Vũ"** | Theo Bảng 4.16; trong đó 49.500.000 đ do nhà trường, PDP hỗ trợ | | | **114.170.000** |
-| **B** | **Truyền thông ngoài giải** | | | | **34.078.662** |
+| **B** | **Truyền thông ngoài giải** | | | | **34.943.662** |
 | 1 | Quay phim "Tam Linh Bách Luyện" | Chi phí quay, dựng | 1 | 9.000.000 | 9.000.000 |
 | | | Xăng xe | 1 | 1.000.000 | 1.000.000 |
 | | | Đèn | 1 | 1.700.000 | 1.700.000 |
 | | | Ăn uống | 1 | 507.400 | 507.400 |
 | | | Cảm ơn bối cảnh (giỏ hoa quả) | 2 | 250.000 | 500.000 |
 | | | *Cộng* | | | *12.707.400* |
-| 2 | Cuộc thi "Tam Linh Khắc Họa" | Hỗ trợ các bài thi gửi về | 1 | 1.000.000 | 1.000.000 |
-| 3 | Cờ "Kỳ Nguyện" | In cờ cho 20 đoàn đến giải | 20 | 156.750 | 3.135.000 |
-| 4 | Thiết kế Key Visual | Thiết kế KV demo | 1 | 4.500.000 | 4.500.000 |
+| 2 | Cuộc thi "Tam Linh Khắc Họa" | Giải thưởng | 1 | 5.000.000 | 5.000.000 |
+| 3 | Thiết kế Key Visual | Thiết kế KV demo | 1 | 4.500.000 | 4.500.000 |
 | | | Thiết kế KV chính thức | 1 | 8.000.000 | 8.000.000 |
 | | | *Cộng* | | | *12.500.000* |
-| 5 | Booth truyền thông offline (TTO) "Tam Linh Kỳ Nguyện" | Bình nước | 1 | 891.000 | 891.000 |
+| 4 | Booth truyền thông offline (TTO) "Tam Linh Kỳ Nguyện" | Bình nước | 1 | 891.000 | 891.000 |
 | | | In ấn booth và vận chuyển | 1 | 2.746.262 | 2.746.262 |
 | | | Ghim | 10 | 31.200 | 312.000 |
 | | | Giấy note | 1 | 252.000 | 252.000 |
 | | | Bút | 10 | 7.000 | 70.000 |
 | | | Bánh kẹo | 1 | 465.000 | 465.000 |
 | | | *Cộng* | | | *4.736.262* |
-| | **Tổng dự trù (A + B)** | | | | **148.248.662** |
+| | **Tổng dự trù (A + B)** | | | | **149.113.662** |
 
 *Bảng 4.31. Tổng ngân sách dự kiến*
 
-> Ghi chú: phần B lấy từ bảng budget các chi phí ngoài giải của nhóm (tổng dự trù 34.078.662 đ). Do cuộc thi "Tam Linh Khắc Họa" đổi hình thức ngày 20/10, nhóm không trao giải thưởng theo thể lệ; các bài thi gửi về được hỗ trợ tổng chi phí 1.000.000 đ.
+> Ghi chú: đây là ngân sách theo kế hoạch ban đầu. Trong quá trình triển khai, cuộc thi "Tam Linh Khắc Họa" đổi hình thức và phát sinh hạng mục in cờ "Kỳ Nguyện"; chi phí sau điều chỉnh được trình bày tại mục 6.5.
 
 **Nguồn kinh phí dự kiến.**
 

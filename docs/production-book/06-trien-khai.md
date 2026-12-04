@@ -366,3 +366,5 @@ Mục tiêu UGC theo bộ KPI đã chốt là 150. Số nội dung có căn cứ
 | **Tổng chiến dịch** | **148.248.662** | |
 
 *Bảng 6.24. Tổng chi phí chiến dịch*
+
+So với ngân sách dự kiến (Bảng 4.31, 149.113.662 đ), chi phí sau điều chỉnh có hai thay đổi. Thứ nhất, cuộc thi "Tam Linh Khắc Họa" đổi hình thức ngày 20/10, nên giải thưởng 5.000.000 đ được thay bằng khoản hỗ trợ tổng 1.000.000 đ cho các bài thi gửi về. Thứ hai, phát sinh hạng mục in 20 cờ "Kỳ Nguyện" cho 20 đoàn đến giải (3.135.000 đ). Tổng chi phí chiến dịch vì vậy giảm 865.000 đ, còn 148.248.662 đ.
