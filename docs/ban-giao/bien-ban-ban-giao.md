@@ -14,7 +14,7 @@
 :::
 
 - Căn cứ kế hoạch triển khai dự án truyền thông "Tam Linh Vũ Khúc" (01/10 – 12/12/2026), trong đó giai đoạn cuối gồm tổng kết và bàn giao;
-- Căn cứ vai trò của FPTU Cóc Gia Đường Club là đối tác chuyên môn của dự án và đơn vị đồng tổ chức "Thiên Linh Tranh Vũ" Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026;
+- Căn cứ vai trò của FPTU Cóc Gia Đường Club là đơn vị đồng hành xuyên suốt dự án và đơn vị đồng tổ chức "Thiên Linh Tranh Vũ" Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026;
 - Căn cứ nhu cầu tiếp tục duy trì kênh truyền thông và giải đấu sau khi dự án kết thúc.
 
 Hôm nay, ngày 08 tháng 12 năm 2026, tại Trường Đại học FPT Hà Nội, chúng tôi gồm:

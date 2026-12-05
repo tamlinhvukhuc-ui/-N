@@ -132,7 +132,7 @@ ACR=[('AIDA','Attention – Interest – Desire – Action (Chú ý – Quan tâ
 ('BTC','Ban Tổ chức'),('CLB','Câu lạc bộ'),('ELM','Elaboration Likelihood Model (Mô hình Xác suất Suy ngẫm)'),('FCOC','FPTU Cóc Gia Đường Club'),
 ('GĐ','Giai đoạn'),('HLV','Huấn luyện viên'),('KOL','Key Opinion Leader (Người có ảnh hưởng)'),('KPI','Key Performance Indicator (Chỉ số đo lường hiệu quả)'),
 ('KV','Key Visual (Hình ảnh chủ đạo)'),('LSR','Lân Sư Rồng'),('MC','Người dẫn chương trình'),('O2O','Online to Offline (Kết hợp trực tuyến và trực tiếp)'),
-('PDP','Phòng Phát triển Cá nhân, Trường Đại học FPT'),('PESTEL','Political – Economic – Social – Technological – Environmental – Legal'),('POV','Point of View (Góc nhìn thứ nhất)'),
+('PDP','Chương trình Phát triển Cá nhân, Trường Đại học FPT'),('PESTEL','Political – Economic – Social – Technological – Environmental – Legal'),('POV','Point of View (Góc nhìn thứ nhất)'),
 ('SMART','Specific – Measurable – Achievable – Relevant – Time-bound'),('STP','Segmentation – Targeting – Positioning (Phân khúc – Mục tiêu – Định vị)'),
 ('SWOT','Strengths – Weaknesses – Opportunities – Threats'),('THPT','Trung học phổ thông'),('TNCN','Thu nhập cá nhân'),('TPB','Theory of Planned Behavior (Thuyết Hành vi Dự định)'),
 ('TP.HCM','Thành phố Hồ Chí Minh'),('U&G','Uses and Gratifications (Sử dụng và Thỏa mãn)'),('UGC','User-Generated Content (Nội dung do người dùng tạo)'),
