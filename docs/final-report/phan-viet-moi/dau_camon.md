@@ -1,13 +1,25 @@
 # LỜI CẢM ƠN
 
-Để hoàn thành dự án Tam Linh Vũ Khúc, nhóm đã nhận được sự hướng dẫn và đồng hành của nhiều thầy cô, đơn vị và cá nhân.
+Dự án Tam Linh Vũ Khúc được hoàn thành nhờ sự hướng dẫn, đồng hành và tin tưởng của nhiều thầy cô, đơn vị và cá nhân. Nhóm xin được gửi lời cảm ơn chân thành đến tất cả.
 
-Nhóm xin gửi lời cảm ơn đến ThS. Hoàng Mai Anh và ThS. Nguyễn Thu Thủy Tiên, giảng viên Khoa Truyền thông, Trường Đại học FPT Hà Nội, đã hướng dẫn nhóm trong suốt quá trình thực hiện dự án.
+Trước hết, nhóm xin gửi lời cảm ơn sâu sắc đến ThS. Hoàng Mai Anh và ThS. Nguyễn Thu Thủy Tiên, giảng viên Khoa Truyền thông, Trường Đại học FPT Hà Nội. Những góp ý của hai cô, từ bộ nhận diện, tên các hoạt động đến cách kể chuyện trong phim tài liệu, đã giúp nhóm định hình dự án và đi đến kết quả cuối cùng.
 
-Nhóm xin cảm ơn Cô Nguyễn Thị Phương Lan, Phó Chủ tịch Liên đoàn Lân Sư Rồng Việt Nam, và Thầy Trần Quân, Huấn luyện viên FPTU Cóc Gia Đường Club, đã đồng hành với vai trò cố vấn chuyên môn.
+Nhóm xin trân trọng cảm ơn Cô Nguyễn Thị Phương Lan, Phó Chủ tịch Liên đoàn Lân Sư Rồng Việt Nam, và Thầy Trần Quân, Huấn luyện viên FPTU Cóc Gia Đường Club, đã đồng hành với vai trò cố vấn chuyên môn, giúp nhóm hiểu đúng về bộ môn và bảo đảm tính chính xác của nội dung truyền thông cũng như của giải đấu.
 
-Nhóm xin cảm ơn Trường Đại học FPT Hà Nội, Đoàn Thanh niên Trường Đại học FPT Hà Nội, Phòng Phát triển Cá nhân (PDP), FPTU Cóc Gia Đường Club (FCOC) và Đoàn Lân Sư Rồng Tứ Kỳ – Hà Nội đã cùng nhóm tổ chức giải "Thiên Linh Tranh Vũ". Nhóm cũng cảm ơn Trung tâm tiếng Anh Blue Sky, Công ty Cổ phần DL Media Group và các đơn vị bảo trợ truyền thông đã đồng hành cùng dự án.
+Nhóm xin cảm ơn Trường Đại học FPT Hà Nội, Đoàn Thanh niên Trường Đại học FPT và Phòng Phát triển Cá nhân (PDP) đã phê duyệt, hỗ trợ cơ sở vật chất và kinh phí để giải "Thiên Linh Tranh Vũ" được tổ chức; cảm ơn FPTU Cóc Gia Đường Club (FCOC) đã cùng nhóm đồng tổ chức giải và chia sẻ câu chuyện của mình qua các buổi phỏng vấn; cảm ơn Đoàn Lân Sư Rồng Tứ Kỳ – Hà Nội đã nhận lời làm đơn vị bảo trợ chuyên môn của giải.
 
-Nhóm xin cảm ơn Hội đồng Trọng tài, Ban Giám khảo cuộc thi "Tam Linh Khắc Họa", nghệ nhân MPM Store, các vận động viên, huấn luyện viên Đoàn Lân Sư Rồng Tứ Kỳ – Hà Nội, các đại sứ truyền thông, 19 đoàn Lân Sư Rồng đã tham gia giải và tất cả khán giả đã đến cổ vũ.
+Nhóm xin cảm ơn Công ty Cổ phần DL Media Group và Trung tâm Ngoại ngữ BlueSky đã tài trợ cho giải; cảm ơn các đơn vị bảo trợ truyền thông và hình ảnh Giải Trí Văn Hóa, Youth+, Lân Sư Rồng Nhân Nghĩa Đường và CLB FU Photography đã cùng lan tỏa dự án.
 
-Nhóm thực hiện dự án Tam Linh Vũ Khúc
+Nhóm xin cảm ơn Hội đồng 15 trọng tài đã điều hành chuyên môn của giải; Ban Giám khảo cuộc thi "Tam Linh Khắc Họa"; nghệ nhân MPM Store cùng các huấn luyện viên, vận động viên Đoàn Lân Sư Rồng Tứ Kỳ – Hà Nội đã cho nhóm ghi lại hành trình của mình trong phim tài liệu "Tam Linh Bách Luyện"; CLB nhạc cụ dân tộc FTIC và Blazie Dance Team đã góp tiết mục cho giải; các đại sứ truyền thông; và 80 thành viên Ban Tổ chức đã cùng nhóm vận hành giải.
+
+Cuối cùng, nhóm xin cảm ơn 19 đoàn Lân Sư Rồng với 245 vận động viên đã tham gia giải, các bạn đã trả lời khảo sát, các bạn sinh viên đã gửi lời chúc tại booth "Tam Linh Kỳ Nguyện" và tất cả khán giả đã đến cổ vũ. Chính sự có mặt của mọi người đã làm nên ý nghĩa của thông điệp "Chạm Tam Linh, Vinh Tâm Sức".
+
+Dù đã nhiều cố gắng, báo cáo khó tránh khỏi thiếu sót. Nhóm rất mong nhận được góp ý của quý thầy cô để hoàn thiện hơn.
+
+::: {custom-style="Ký tên"}
+Hà Nội, tháng 12 năm 2026
+:::
+
+::: {custom-style="Ký tên"}
+**Nhóm thực hiện dự án Tam Linh Vũ Khúc**
+:::

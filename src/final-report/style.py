@@ -47,6 +47,9 @@ for nm,al in [('bìa',WD_ALIGN_PARAGRAPH.CENTER),('chú thích hình',WD_ALIGN_P
         pf=st.paragraph_format; pf.alignment=al; pf.line_spacing_rule=WD_LINE_SPACING.DOUBLE if nm!='bìa' else WD_LINE_SPACING.ONE_POINT_FIVE
         pf.space_before=Pt(0); pf.space_after=Pt(6 if nm=='bìa' else 12)
         if nm!='bìa': st.font.italic=True
+if 'ký tên' in bynm:
+    st=bynm['ký tên']; setfont(st,12)
+    st.paragraph_format.alignment=WD_ALIGN_PARAGRAPH.RIGHT; st.paragraph_format.space_after=Pt(0)
 if 'image caption' in bynm: bynm['image caption'].paragraph_format.alignment=WD_ALIGN_PARAGRAPH.CENTER
 for sec in doc.sections:
     sec.page_height=Cm(29.7); sec.page_width=Cm(21)
