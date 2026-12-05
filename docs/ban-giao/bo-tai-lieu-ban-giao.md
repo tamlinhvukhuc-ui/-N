@@ -1,0 +1,281 @@
+::: {custom-style="Bìa"}
+TRƯỜNG ĐẠI HỌC FPT HÀ NỘI – DỰ ÁN TỐT NGHIỆP GRA497
+:::
+
+::: {custom-style="Bìa"}
+**BỘ TÀI LIỆU BÀN GIAO**
+:::
+
+::: {custom-style="Bìa"}
+**DỰ ÁN TRUYỀN THÔNG "TAM LINH VŨ KHÚC"**
+:::
+
+::: {custom-style="Bìa"}
+Bàn giao cho FPTU Cóc Gia Đường Club (FCOC) và HLV Trần Quân
+:::
+
+::: {custom-style="Bìa"}
+Hà Nội, tháng 12/2026
+:::
+
+# THÔNG TIN CHUNG
+
+| Hạng mục | Nội dung |
+|------|----------------|
+| Bên giao | Nhóm dự án "Tam Linh Vũ Khúc": Nguyễn Minh Trang (Trưởng nhóm), Lê Hải Ngân, Ngô Bảo Ngân, Trần Xuân Triển |
+| Bên nhận | FPTU Cóc Gia Đường Club (FCOC), đại diện: **[CẦN BỔ SUNG họ tên, chức vụ]**; HLV Trần Quân |
+| Ngày bàn giao | **[CẦN BỔ SUNG]** (trước 12/12/2026, ngày kết thúc chiến dịch) |
+| Địa điểm | **[CẦN BỔ SUNG]** |
+| Người phụ trách buổi bàn giao | **[CẦN BỔ SUNG]** |
+
+**Phạm vi bàn giao**
+
+| STT | Hạng mục | Nội dung | Phần |
+|--|--------|--------------|---|
+| 1 | Fanpage "Tam Linh Vũ Khúc" | Quyền quản trị trang, lịch sử bài đăng, hướng dẫn vận hành | Phần I |
+| 2 | Kênh TikTok "Tam Linh Vũ Khúc" | Thông tin đăng nhập, email và số điện thoại khôi phục, hướng dẫn vận hành | Phần I |
+| 3 | Kho tư liệu | Phim tài liệu "Tam Linh Bách Luyện", video, ảnh gốc, file thiết kế, bộ nhận diện | Phần I |
+| 4 | Kế hoạch nội dung bốn mùa | Lịch nội dung đề xuất để duy trì hai kênh sau dự án | Phần II |
+| 5 | Quy chuẩn tổ chức giải thường niên | Quy chuẩn vận hành giải "Thiên Linh Tranh Vũ" từ lần thứ II, kèm quản trị rủi ro pháp lý và an toàn | Phần III |
+
+**Hạng mục không bàn giao: quan hệ tài trợ.** Thỏa thuận với các nhà tài trợ của giải lần thứ I (Công ty Cổ phần DL Media Group, Trung tâm Ngoại ngữ BlueSky) chỉ có hiệu lực đến hết dự án, nên không chuyển sang FCOC. Từ lần thứ II, FCOC tự xây dựng hồ sơ và đàm phán tài trợ mới; số liệu của giải lần thứ I tại Phần III có thể dùng làm hồ sơ năng lực.
+
+# PHẦN I. BÀN GIAO FANPAGE, TIKTOK VÀ KHO TƯ LIỆU
+
+## 1. Hiện trạng hai kênh
+
+| Chỉ số | Fanpage "Tam Linh Vũ Khúc" | TikTok "Tam Linh Vũ Khúc" |
+|------|----------|----------|
+| Vai trò trong dự án | Kênh chính: thông tin chính thức về dự án và giải | Kênh vệ tinh: video dọc ngắn, đưa nội dung ra ngoài cộng đồng Lân Sư Rồng |
+| Thời điểm bắt đầu | Bài hint đầu tiên ngày 20/09/2026 | Ra mắt ngày 30/09/2026 |
+| Số bài, video | 112 bài (20/09 – 04/12/2026) | Trung bình 6–7 video mỗi tuần |
+| Lượt xem | Tổng hai kênh: 621.763 lượt xem (tính đến 24/11/2026) | 347.963 lượt xem, 11.251 lượt thích, 243 bình luận, 1.919 chia sẻ (tính đến 22/11/2026) |
+| Người theo dõi | **[CẦN BỔ SUNG]** | Hơn 500 (vượt mốc ngày 01/11/2026) |
+
+Nội dung hiệu quả nhất trong chiến dịch, dùng làm tham chiếu khi lên kế hoạch:
+
+- Trailer phim "Tam Linh Bách Luyện" (31/10/2026): 40.319 lượt xem trong ngày trên TikTok, cao nhất toàn chiến dịch.
+- Chuỗi "Tam Linh Khí Fact" đăng liên tục 04/10 – 09/10/2026: ngày 09/10 đạt 32.143 lượt xem.
+- Nội dung do cộng đồng tạo: 14 video các đoàn tự giới thiệu trước giải; trend "Khi hùng âm Tam Linh vang dội" được thành viên các đoàn dùng để làm video riêng (nhiều video từ hơn 1.000 đến hơn 7.300 lượt xem).
+- Live update ngày thi đấu: 10 bài trong hai ngày 21–22/11/2026.
+
+## 2. Quy trình bàn giao quyền quản trị
+
+**Nguyên tắc chung**
+
+- Thông tin đăng nhập, mật khẩu và mã xác minh được trao trực tiếp tại buổi bàn giao, không gửi qua tin nhắn nhóm hay bình luận.
+- Bên nhận đổi mật khẩu ngay sau khi nhận. Bên giao đăng xuất khỏi mọi thiết bị của mình.
+- Nếu hai kênh được đăng ký bằng email chung của dự án, bàn giao luôn email đó: đổi mật khẩu, số điện thoại và email khôi phục sang thông tin của FCOC.
+
+<<Bảng|Danh mục công việc bàn giao quyền quản trị>>
+
+| Kênh | Việc cần làm | Bên thực hiện | Hoàn thành |
+|---|------------------|------|---|
+| Fanpage | Thêm tài khoản Facebook cá nhân của người đại diện FCOC vào trang với quyền cao nhất (toàn quyền quản lý) | Bên giao | ☐ |
+| | Người đại diện FCOC đăng nhập, xác nhận đã có toàn quyền và thử đăng một bài nháp | Bên nhận | ☐ |
+| | Thêm ít nhất một tài khoản dự phòng của FCOC (HLV Trần Quân hoặc một thành viên Ban chủ nhiệm) với toàn quyền, tránh mất trang khi một tài khoản gặp sự cố | Bên nhận | ☐ |
+| | Cập nhật thông tin liên hệ trên trang (email, số điện thoại, phần giới thiệu) sang thông tin của FCOC | Bên nhận | ☐ |
+| | Thành viên nhóm dự án tự gỡ quyền quản trị của mình, sau khi bên nhận xác nhận đã vận hành được | Bên giao | ☐ |
+| TikTok | Đổi email, số điện thoại liên kết và mật khẩu sang thông tin của người đại diện FCOC | Bên giao và bên nhận | ☐ |
+| | Bật xác minh hai bước trên thiết bị của bên nhận | Bên nhận | ☐ |
+| | Đăng xuất tài khoản khỏi mọi thiết bị của nhóm dự án | Bên giao | ☐ |
+| | Cập nhật phần giới thiệu (bio) nếu FCOC muốn thay đổi | Bên nhận | ☐ |
+| Email dự án (nếu có) | Đổi mật khẩu, số điện thoại và email khôi phục sang FCOC | Bên giao và bên nhận | ☐ |
+
+**Về tên kênh.** Giữ hay đổi tên "Tam Linh Vũ Khúc" do FCOC quyết định. Giữ tên giúp người theo dõi hiện có nhận ra kênh và gắn với giải "Thiên Linh Tranh Vũ"; nếu đổi, nên đăng bài thông báo trước để người theo dõi không bất ngờ.
+
+## 3. Kho tư liệu
+
+<<Bảng|Danh mục kho tư liệu bàn giao>>
+
+| STT | Tư liệu | Ghi chú | Hoàn thành |
+|--|--------|------------|---|
+| 1 | Phim tài liệu "Tam Linh Bách Luyện" (11 phút 19 giây), bản dựng cuối và footage gốc | Quay với nghệ nhân chế tác đầu Lân của MPM Store, HLV và VĐV Đoàn Lân Sư Rồng Tứ Kỳ – Hà Nội | ☐ |
+| 2 | Video đã đăng (Tam Linh Khí Fact, POV, trailer, recap) và file dựng | Dùng lại để cắt video ngắn cho các mùa sau | ☐ |
+| 3 | Ảnh giải "Thiên Linh Tranh Vũ", booth "Tam Linh Kỳ Nguyện" và hậu trường | | ☐ |
+| 4 | Bộ nhận diện: logo, Key Visual, bảng màu, khung ảnh đại diện, mẫu thiết kế | Nhận diện giải dùng màu cam vàng, font Unbounded và Sacviet | ☐ |
+| 5 | Bộ hướng dẫn nội dung Facebook, TikTok và người dẫn video (VJ) | Mục 3.3.3 báo cáo dự án | ☐ |
+| 6 | Lịch đăng bài và bảng số liệu các kênh | | ☐ |
+| 7 | Phiếu đồng thuận sử dụng hình ảnh, thông tin của người tham gia phỏng vấn | Chỉ dùng hình ảnh trong phạm vi người đó đã đồng ý | ☐ |
+| 8 | Hồ sơ giải: điều lệ, đề án, danh sách đoàn, biên bản chấm điểm, kịch bản MC | Phục vụ tổ chức giải lần thứ II | ☐ |
+
+Đường dẫn thư mục lưu trữ: **[CẦN BỔ SUNG]**. Khi bàn giao, chuyển quyền sở hữu thư mục Google Drive sang tài khoản của FCOC, không chỉ chia sẻ quyền xem.
+
+## 4. Hướng dẫn vận hành tóm tắt
+
+| Hạng mục | Quy định đã áp dụng trong dự án |
+|------|------------------|
+| Thông điệp | "Chạm Tam Linh, Vinh Tâm Sức": tôn vinh tâm huyết và hành trình khổ luyện phía sau bộ môn Lân Sư Rồng |
+| Nguyên tắc nội dung | Con người là trung tâm (VĐV, HLV, nghệ nhân, các đoàn); kiến thức dễ tiếp cận ("fact", "hiểu lầm", "POV"); giọng văn rõ ràng, tôn trọng, không quá trẻ trung |
+| Xưng hô | Fanpage xưng "Tam Linh Vũ Khúc", "chúng mình"; bài về giải xưng "Ban Tổ chức"; gọi người đọc là "bạn" |
+| Độ dài caption | Khoảng 50–300 từ; nội dung chính ở đầu bài; ngắt dòng để dễ đọc trên điện thoại |
+| Hashtag | Chính: #TamLinhVuKhuc #TonVinhKhoLuyen #LanSuRongVietnam #NgheThuatVaTheThao #NhungNguoiGiuLua. Mùa giải: #ThienLinhTranhVu kèm năm, #FCOC #CocGiaDuongClub. TikTok tối đa 5 hashtag |
+| Khung giờ đăng | 20:00–21:00 |
+| Video TikTok | Dọc 9:16, dưới 1 phút; text hook ngay giây đầu; có phụ đề; cắt nhịp theo tiếng trống; kết bằng câu hỏi tương tác |
+| Âm thanh | Ưu tiên âm thanh thật của bộ môn (trống, xã, lố); nhạc nền phải bảo đảm bản quyền |
+| Kiểm duyệt | Mọi bài qua người phụ trách kênh duyệt trước khi đăng; nội dung chuyên môn (kỹ thuật, nghi thức, lịch sử) qua HLV Trần Quân duyệt |
+| Dùng AI | Được dùng AI hỗ trợ viết bài nhưng không lạm dụng; người duyệt chịu trách nhiệm về nội dung cuối |
+
+# PHẦN II. KẾ HOẠCH NỘI DUNG BỐN MÙA
+
+Lân Sư Rồng có hai mùa biểu diễn cao điểm là Tết Nguyên đán và Trung Thu, trong khi thông điệp của dự án là sự khổ luyện quanh năm. Kế hoạch dưới đây chia năm thành bốn mùa để hai kênh có nội dung đều đặn: mùa cao điểm tận dụng sự quan tâm của công chúng, mùa thấp điểm kể chuyện tập luyện và chuẩn bị cho giải thường niên. Các ý tưởng dựa trên những định dạng đã dùng trong dự án và kho tư liệu ở Phần I.
+
+<<Bảng|Kế hoạch nội dung bốn mùa>>
+
+| Mùa | Mốc chính | Mục tiêu | Ý tưởng nội dung | Tần suất đề xuất |
+|----|------|------|--------------|----|
+| **Xuân** (tháng 1–3) | Tết Nguyên đán, Rằm tháng Giêng | Đón lượng tìm kiếm Lân Sư Rồng dịp Tết; cho thấy người làm nghề đứng sau những màn múa ngày Tết | - Hậu trường các buổi đi diễn Tết của FCOC.⏎- POV múa đầu Lân, đánh trống ngày Tết.⏎- "Tam Linh Khí Fact" về nghi thức Khai quang Điểm nhãn, "tam bái", ý nghĩa các bài múa (Song Hỷ, Tứ Quý Hưng Long).⏎- Lời chúc năm mới từ VĐV, HLV. | 3–4 bài/tuần |
+| **Hạ** (tháng 4–7) | Mùa tập luyện; đợt tuyển thành viên của FCOC **[CẦN BỔ SUNG thời gian]** | Duy trì kênh ngoài mùa lễ hội; giới thiệu CLB tới sinh viên | - Hành trình tập luyện, thể lực (đầu lân khoảng 5 kg, vật bốc, bay búng).⏎- "Đầu Lân hay đuôi Lân", các vị trí trong một đội.⏎- Short film cắt từ phim "Tam Linh Bách Luyện".⏎- Nội dung tuyển thành viên: một ngày ở CLB, cảm nhận của thành viên mới.⏎- Meme, trend nhẹ. | 2–3 bài/tuần |
+| **Thu** (tháng 8–10) | Trung Thu; khởi động giải năm sau | Đón mùa cao điểm thứ hai; bắt đầu truyền thông giải | - "Tam Linh Khí Fact" về truyền thuyết Lân và Ông Địa, Bắc Sư và Nam Sư, đầu sư tử cổ truyền miền Bắc.⏎- POV trống – xã – lố.⏎- Hậu trường các buổi biểu diễn Trung Thu.⏎- Cuối mùa: hint và hé lộ giải "Thiên Linh Tranh Vũ" lần kế tiếp, kêu gọi các đoàn đăng ký. | 3–4 bài/tuần |
+| **Đông** (tháng 11–12) | Ngày Nhà giáo Việt Nam 20/11; Ngày Văn hóa Việt Nam 24/11; giải thường niên | Truyền thông giải; tôn vinh "người truyền lửa" | - Kick-off giải, giới thiệu Hội đồng trọng tài, video các đoàn tự giới thiệu.⏎- Tri ân HLV, nghệ nhân nhân ngày 20/11.⏎- Live update ngày thi đấu, kết quả, recap, bài tri ân.⏎- Bài kỷ niệm hành trình của kênh. | Theo lịch truyền thông giải; dày nhất trong tuần thi đấu |
+
+**Nội dung nền quanh năm**
+
+- Mỗi tuần ít nhất một video ngắn trên TikTok, đăng song song lên Facebook Reels.
+- Mời các đoàn, CLB gửi video tập luyện để đăng lại, ghi rõ nguồn, như cách 14 đoàn đã làm trước giải lần thứ I.
+- Trả lời bình luận, tin nhắn trong vòng một ngày.
+
+**Phân công đề xuất trong FCOC:** một người phụ trách kênh (lên lịch, viết, duyệt), một người phụ trách hình ảnh và video, HLV Trần Quân duyệt nội dung chuyên môn. **[CẦN BỔ SUNG]** họ tên người phụ trách.
+
+# PHẦN III. QUY CHUẨN TỔ CHỨC GIẢI "THIÊN LINH TRANH VŨ" THƯỜNG NIÊN
+
+## 1. Thông tin chuẩn của giải
+
+| Hạng mục | Quy chuẩn (theo giải lần thứ I năm 2026) |
+|------|------------------|
+| Tên giải | THIÊN LINH TRANH VŨ – Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng lần thứ [N] năm [năm] |
+| Thông điệp | "Đừng chỉ vỗ tay khi tiếng trống nổi" |
+| Đơn vị tổ chức | Lần thứ I: Đoàn Thanh niên Trường Đại học FPT, Chương trình Phát triển Cá nhân (PDP), FCOC và dự án "Tam Linh Vũ Khúc". Từ lần thứ II: **[CẦN XÁC NHẬN]** FCOC chủ trì cùng Đoàn Thanh niên và PDP |
+| Luật thi đấu | Luật thi đấu của Liên đoàn Lân Sư Rồng Việt Nam ban hành năm 2024 (hoặc bản mới nhất tại thời điểm tổ chức) |
+| Phê duyệt | Điều lệ giải do Đoàn Thanh niên phê duyệt (lần thứ I: Quyết định số 01/DL-TLTV/FPT ngày 30/10/2026) |
+| Nội dung thi | Lân Địa Bửu và Rồng truyền thống |
+| Thời lượng | Mỗi lượt thi 7–9 phút; Hội đồng trọng tài chấm khoảng 7 phút |
+| Hội đồng trọng tài | 15 trọng tài có chứng nhận trọng tài quốc gia của Liên đoàn Lân Sư Rồng Việt Nam |
+| Cơ cấu giải | Giải Nhất, Nhì, Ba và Triển vọng cho mỗi nội dung: tiền thưởng, cúp, cờ, huy chương, giấy chứng nhận |
+| Lệ phí | Không thu lệ phí thi đấu |
+| Thời gian | Hai ngày: ngày 1 họp chuyên môn, kiểm lục dụng cụ, bốc thăm và tổng duyệt; ngày 2 khai mạc, thi đấu, bế mạc |
+| Địa điểm | Tòa Omega Hub, Trường Đại học FPT Hà Nội |
+| Nghi thức riêng | Trao cờ lưu niệm và cờ "Tam Linh Kỳ Nguyện" (mặt trước in logo các đoàn, mặt sau in lời chúc thu tại booth) |
+
+**Kết quả lần thứ I để tham chiếu:** 19 đoàn, 245 VĐV, 22 lượt thi (13 lượt Lân Địa Bửu, 9 lượt Rồng chín khúc truyền thống), 01 đoàn biểu diễn khai mạc, 80 nhân sự Ban Tổ chức, khoảng 500 khán giả (ước tính); booth "Tam Linh Kỳ Nguyện" thu 500 lời chúc.
+
+## 2. Lộ trình chuẩn bị
+
+Các mốc dưới đây tính ngược từ ngày thi đấu (ký hiệu T), theo lịch thực tế của lần thứ I (T = 22/11/2026). Lần thứ I phải bảo vệ đề án qua nhiều vòng và chuyển lịch sớm 06 ngày, nên các mùa sau cần nộp đề án sớm hơn mốc đã dùng.
+
+<<Bảng|Lộ trình chuẩn bị giải tính theo ngày thi đấu>>
+
+| Mốc | Lần thứ I | Đầu việc | Bộ phận phụ trách |
+|---|----|---------------|-----|
+| Sớm hơn T – 45 ngày (đề xuất) | – | Chốt ngày, địa điểm; nộp đề án và xin chủ trương của Nhà trường | Điều phối chung |
+| T – 45 ngày | 08/10 | Hoàn thiện đề án, kế hoạch tổ chức, masterplan; bảo vệ đề án | Điều phối chung |
+| T – 34 ngày | 19/10 | Hoàn thiện cơ cấu Ban Tổ chức, tasklist, phân công nhân sự | Nhân sự |
+| Khoảng T – 30 ngày | 26–27/10 | Booth "Tam Linh Kỳ Nguyện" thu lời chúc để in cờ | Truyền thông, Nhân sự |
+| T – 23 ngày | 30/10 | Điều lệ giải được phê duyệt | Chuyên môn |
+| T – 21 ngày | 01/11 | Mời Hội đồng trọng tài, đơn vị bảo trợ chuyên môn; chốt danh sách đoàn | Chuyên môn |
+| T – 18 ngày | 04/11 | Họp toàn Ban Tổ chức lần đầu; đăng ký áo, thẻ | Nhân sự |
+| T – 13 ngày | 09/11 | Kick-off truyền thông, poster chính thức | Truyền thông |
+| T – 6 ngày | 16/11 | Nhận video giới thiệu của các đoàn | Chuyên môn, Truyền thông |
+| T – 5 ngày | 17/11 | Họp chuyên môn Hội đồng trọng tài | Chuyên môn |
+| T – 1 ngày | 21/11 | Bốc thăm thứ tự thi đấu, kiểm lục dụng cụ, tổng duyệt | Chuyên môn, Nhân sự |
+| T | 22/11 | Ngày thi đấu chính thức | Toàn Ban Tổ chức |
+| Từ T + 1 ngày | 23/11 | Kết quả, recap, tri ân, gửi giấy chứng nhận | Truyền thông, Media |
+
+## 3. Cơ cấu Ban Tổ chức
+
+| Bộ phận | Nhiệm vụ |
+|-----|------------------|
+| Điều phối chung | Lập timeline tổng, điều phối giữa các ban, làm việc với Đoàn Thanh niên và PDP |
+| Chuyên môn | Điều lệ giải, Hội đồng trọng tài, bốc thăm, kiểm lục dụng cụ, điều phối lượt thi; tiếp nhận khiếu nại |
+| Nội dung chương trình | Kịch bản MC, agenda, chốt tiết mục biểu diễn |
+| Truyền thông và Thiết kế | Truyền thông trước, trong, sau giải; ấn phẩm, backdrop, cờ, bảng tên đội, thẻ tên |
+| Hậu cần | Âm thanh, ánh sáng, thiết bị, khu vực thi đấu, khu check-in, khu khán giả |
+| Nhân sự | Phân công, quản lý nhân sự Ban Tổ chức (lần thứ I: 80 người), nhân sự dự phòng |
+| Takecare | Đón tiếp đoàn, đại biểu, khán giả; phân luồng khán đài |
+| Media | Quay chụp, phỏng vấn VĐV, livestream, recap |
+| Đối ngoại | Nhà tài trợ, đơn vị bảo trợ truyền thông và chuyên môn |
+
+## 4. Kịch bản ngày thi đấu chuẩn
+
+| Thời gian | Phần | Nội dung |
+|----|----|------------------|
+| 06:30 – 07:00 | Chuẩn bị | Kiểm tra sân khấu, âm thanh, ánh sáng, khu thi đấu; nhân sự vào vị trí |
+| 07:00 – 08:00 | Đón các đoàn | Hướng dẫn khu vực chờ, khu tập kết dụng cụ |
+| 08:00 – 09:00 | Đón đại biểu, khán giả | Check-in, ổn định chỗ ngồi |
+| 09:00 – 10:00 | Khai mạc | Giới thiệu đại biểu, trọng tài, các đoàn; phát biểu; trao cờ lưu niệm và cờ "Tam Linh Kỳ Nguyện"; tiết mục biểu diễn |
+| 10:00 – 11:30 | Thi đấu Lân Địa Bửu | Theo thứ tự bốc thăm |
+| 11:30 – 14:00 | Nghỉ trưa | Set up khu thi đấu Rồng; dùng làm khoảng đệm nếu trễ lịch |
+| 14:00 – 17:00 | Thi đấu Rồng truyền thống | Theo thứ tự bốc thăm |
+| 17:00 – 18:00 | Bế mạc, trao giải | Tiết mục Rồng dạ quang; công bố kết quả; trao giải; chụp ảnh lưu niệm |
+| 18:00 – 18:30 | Kết thúc | Hướng dẫn ra về; dọn dẹp, bàn giao cơ sở vật chất |
+
+Khung giờ thi đấu cần điều chỉnh theo số lượt thi thực tế (lần thứ I: 13 lượt Lân Địa Bửu, 9 lượt Rồng).
+
+## 5. Khung kinh phí tham chiếu
+
+Dự trù kinh phí giải lần thứ I là 114.170.000 đồng (đã gồm thuế GTGT hoặc thuế TNCN):
+
+<<Bảng|Khung kinh phí giải lần thứ I theo nhóm hạng mục>>
+
+| Nhóm hạng mục | Các khoản chính | Kinh phí (đồng) |
+|------|--------------|----|
+| Sân khấu và kỹ thuật | Sân khấu, âm thanh, ánh sáng, backdrop | 25.000.000 |
+| Chuyên môn | 15 trọng tài; 6 phòng khách sạn cho trọng tài | 16.800.000 |
+| Giải thưởng và vinh danh | Tiền thưởng Nhất, Nhì, Ba (hai nội dung); cúp, huy chương, giấy chứng nhận, cờ, decan | 37.220.000 |
+| Đại biểu và hậu cần | Quà đại biểu, tea break, ăn trưa, hỗ trợ y tế | 6.975.000 |
+| Nhân sự Ban Tổ chức | Áo, thẻ; chi phí cán bộ, giảng viên hỗ trợ | 14.675.000 |
+| Chương trình và truyền thông | Văn nghệ, MC, media, in ấn | 13.500.000 |
+| **Tổng** | | **114.170.000** |
+
+Nhà trường và PDP hỗ trợ 49.500.000 đồng (sân khấu, giải thưởng, chi phí cán bộ hỗ trợ). Phần còn lại 64.670.000 đồng lần thứ I đến từ tài trợ và ngân sách Ban Tổ chức. Vì quan hệ tài trợ không được bàn giao, FCOC cần lên phương án huy động khoản này từ sớm, hoặc thu gọn quy mô cho phù hợp.
+
+## 6. Quản trị rủi ro pháp lý và an toàn
+
+<<Bảng|Quy chuẩn quản trị rủi ro pháp lý và an toàn của giải>>
+
+| Rủi ro | Cách làm ở lần thứ I | Quy chuẩn đề xuất từ lần thứ II |
+|-----|----------|--------------|
+| **Quyền hình ảnh VĐV** | Người tham gia phỏng vấn ký phiếu đồng thuận sử dụng hình ảnh và thông tin | - Bộ luật Dân sự 2015, Điều 32: sử dụng hình ảnh cá nhân phải được người đó đồng ý; hình ảnh từ hoạt động thi đấu thể thao, biểu diễn công cộng được dùng mà không cần đồng ý nếu không làm tổn hại danh dự, nhân phẩm, uy tín. Dù vậy, nên đưa điều khoản đồng ý ghi hình, đăng tải vào phiếu đăng ký của đoàn cho rõ ràng, nhất là khi hình ảnh dùng cho bài có nhà tài trợ.⏎- VĐV chưa thành niên: lấy thêm xác nhận của cha mẹ hoặc người giám hộ.⏎- Phỏng vấn, quay riêng một VĐV: ký phiếu đồng thuận riêng.⏎- Gỡ hình ảnh khi VĐV hoặc đoàn yêu cầu. |
+| **Bản quyền âm nhạc** | Ưu tiên âm thanh trống tự ghi; nhạc nền bảo đảm bản quyền; đăng thử ở chế độ riêng tư trước khi công khai | - Video recap, livestream dùng âm thanh tại sân hoặc nhạc trong thư viện bản quyền của nền tảng.⏎- Tiết mục biểu diễn dùng nhạc có bản quyền: hỏi đơn vị biểu diễn về quyền sử dụng trước khi đăng lại.⏎- Nhắc các đơn vị bảo trợ truyền thông tuân thủ khi đăng lại. |
+| **An toàn VĐV** | Kiểm lục dụng cụ theo quy chuẩn; y tế túc trực (kinh phí 2.000.000 đồng); tạm dừng lượt thi, sơ cứu, đưa đến cơ sở y tế khi cần | - Giữ nguyên các bước trên và ghi vào điều lệ.⏎- Xác định trước cơ sở y tế gần nhất và phương tiện di chuyển.⏎- Phiếu đăng ký có cam kết đủ sức khỏe thi đấu của từng VĐV. |
+| **Bảo hiểm chấn thương** | Báo cáo dự án chưa ghi việc mua bảo hiểm **[CẦN XÁC NHẬN]** | - Điều lệ ghi rõ trách nhiệm bảo hiểm: các đoàn tự mua cho VĐV, hoặc Ban Tổ chức mua bảo hiểm tai nạn theo sự kiện nếu có kinh phí.⏎- Lưu danh sách VĐV có bảo hiểm cùng hồ sơ đăng ký. |
+| **An toàn khán giả** | 300 ghế không đủ cho khoảng 500 khán giả (ước tính); xử lý bằng phân luồng, dây line quanh thảm đấu, khu vực đứng và nhân sự Takecare | - Tính sức chứa theo kịch bản đông người: chuẩn bị sẵn khu vực đứng và phân luồng.⏎- Đếm khán giả bằng check-in để có số liệu chính xác.⏎- Giữ khoảng cách an toàn quanh thảm đấu. |
+| **Khiếu nại kết quả** | Công bố điều lệ và Luật thi đấu từ trước; nhận khiếu nại bằng văn bản trong 10 phút sau khi công bố điểm; Trưởng Ban Tổ chức đối chiếu phiếu chấm | Giữ nguyên; lưu phiếu chấm và biên bản khiếu nại cùng hồ sơ giải. |
+| **Phê duyệt và lịch** | Bảo vệ đề án nhiều vòng; lịch chuyển sớm 06 ngày | Nộp đề án sớm; có sẵn phương án ngày dự phòng; thông báo lịch cho các đoàn ngay khi được duyệt. |
+| **Đối tác chuyên môn** | Đơn vị dự kiến không thể đồng hành; thay bằng Đoàn Lân Sư Rồng Tứ Kỳ – Hà Nội | Giữ liên hệ với nhiều đoàn và cố vấn chuyên môn; chốt bằng văn bản sớm. |
+| **Đoàn ở xa đến muộn** | Yêu cầu có mặt trước 60–90 phút, gửi sơ đồ di chuyển, cử người đón | Giữ nguyên; xếp các đoàn ở xa thi lượt sau. |
+
+## 7. Bài học từ giải lần thứ I
+
+- Nộp hồ sơ phê duyệt sớm và luôn có khoảng đệm thời gian trong kế hoạch truyền thông, hậu cần.
+- Giữ quan hệ với nhiều đầu mối chuyên môn để có phương án thay thế.
+- Chuẩn bị khu khán giả cho kịch bản đông hơn dự kiến.
+- Cờ "Tam Linh Kỳ Nguyện" là nghi thức tạo dấu ấn riêng của giải: nên giữ, và mở booth thu lời chúc trước giải khoảng bốn tuần.
+- Video tự giới thiệu của các đoàn vừa là nội dung truyền thông, vừa giúp các đoàn gắn bó với giải: nên đưa thành yêu cầu trong phiếu đăng ký.
+
+# BIÊN BẢN BÀN GIAO
+
+Hôm nay, ngày ...... tháng ...... năm ......, tại ............................................., chúng tôi gồm:
+
+**Bên giao:** Nhóm dự án "Tam Linh Vũ Khúc", đại diện: ............................................
+
+**Bên nhận:** FPTU Cóc Gia Đường Club, đại diện: ............................................; HLV Trần Quân.
+
+Hai bên thống nhất bàn giao các hạng mục sau:
+
+| STT | Hạng mục | Tình trạng | Ghi chú |
+|--|--------------|----|------|
+| 1 | Quyền quản trị fanpage "Tam Linh Vũ Khúc" | ☐ Đã bàn giao | |
+| 2 | Tài khoản TikTok "Tam Linh Vũ Khúc" (đã đổi email, số điện thoại, mật khẩu) | ☐ Đã bàn giao | |
+| 3 | Email dự án (nếu có) | ☐ Đã bàn giao | |
+| 4 | Kho tư liệu (Phần I, mục 3) | ☐ Đã bàn giao | |
+| 5 | Kế hoạch nội dung bốn mùa (Phần II) | ☐ Đã bàn giao | |
+| 6 | Quy chuẩn tổ chức giải thường niên (Phần III) | ☐ Đã bàn giao | |
+
+Quan hệ tài trợ của dự án kết thúc cùng dự án và không thuộc phạm vi bàn giao.
+
+Kể từ ngày ký, bên nhận chịu trách nhiệm quản lý, vận hành các kênh và tư liệu đã nhận. Biên bản được lập thành 02 bản, mỗi bên giữ 01 bản.
+
+| ĐẠI DIỆN BÊN GIAO | ĐẠI DIỆN BÊN NHẬN |
+|---|---|
+| (Ký, ghi rõ họ tên)⏎⏎⏎⏎ | (Ký, ghi rõ họ tên)⏎⏎⏎⏎ |
