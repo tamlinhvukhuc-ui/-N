@@ -35,3 +35,15 @@ Người dùng gửi thêm 7 file ảnh:
 - Chèn ảnh vào Hình 5.1 – 5.4 theo bảng trên.
 - Kiểm tra DSC00433-3.jpg và cho biết dùng ảnh này cho hình nào.
 - Phần mô tả thẻ Core dựa trên mẫu thẻ BTC cùng bộ, vì file THẺ CORE vượt 10 MB nên chưa xem được hình.
+
+## Lần 3 (05/12/2026): chèn ảnh vào các hình merch
+
+- Ghép ảnh gốc thành 3 ảnh minh họa, chèn ngay phía trên chú thích:
+  - Hình 5.1: ảnh áo mặt trước + mặt sau (rộng 430pt).
+  - Hình 5.2: sticker DSC00535 + bình nước/quà DSC00482-3 (rộng 440pt).
+  - Hình 5.3: khung check-in DSC00431 + DSC00437-3 (rộng 380pt).
+- Cách làm: tải bản sao thu nhỏ lên Drive, mở chia sẻ tạm bằng link, chèn vào doc, sau đó đã chuyển 3 bản sao vào thùng rác. Ảnh gốc không bị thay đổi.
+- Chưa chèn được:
+  - Hình 5.4 (Thẻ Core): file PDF 24 MB vượt giới hạn tải 10 MB.
+  - DSC00433-3.jpg (10,4 MB): cũng vượt giới hạn, không dùng được.
+- Nội dung chữ, chú thích và số hình không đổi.
