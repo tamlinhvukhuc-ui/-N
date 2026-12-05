@@ -128,27 +128,27 @@ body=body.replace('../img2/','img/')
 import fixes
 body=fixes.apply(body)
 # ---- từ viết tắt
-ACR=[('AIDA','Attention – Interest – Desire – Action (Chú ý – Quan tâm – Mong muốn – Hành động)'),('AISAS','Attention – Interest – Search – Action – Share'),
-('BTC','Ban Tổ chức'),('CLB','Câu lạc bộ'),('ELM','Elaboration Likelihood Model (Mô hình Xác suất Suy ngẫm)'),('FCOC','FPTU Cóc Gia Đường Club'),
-('GĐ','Giai đoạn'),('HLV','Huấn luyện viên'),('KOL','Key Opinion Leader (Người có ảnh hưởng)'),('KPI','Key Performance Indicator (Chỉ số đo lường hiệu quả)'),
-('KV','Key Visual (Hình ảnh chủ đạo)'),('LSR','Lân Sư Rồng'),('MC','Người dẫn chương trình'),('O2O','Online to Offline (Kết hợp trực tuyến và trực tiếp)'),
-('PDP','Chương trình Phát triển Cá nhân, Trường Đại học FPT'),('PESTEL','Political – Economic – Social – Technological – Environmental – Legal'),('POV','Point of View (Góc nhìn thứ nhất)'),
-('SMART','Specific – Measurable – Achievable – Relevant – Time-bound'),('STP','Segmentation – Targeting – Positioning (Phân khúc – Mục tiêu – Định vị)'),
-('SWOT','Strengths – Weaknesses – Opportunities – Threats'),('THPT','Trung học phổ thông'),('TNCN','Thu nhập cá nhân'),('TPB','Theory of Planned Behavior (Thuyết Hành vi Dự định)'),
-('TP.HCM','Thành phố Hồ Chí Minh'),('U&G','Uses and Gratifications (Sử dụng và Thỏa mãn)'),('UGC','User-Generated Content (Nội dung do người dùng tạo)'),
-('VAT','Thuế giá trị gia tăng'),('VĐV','Vận động viên'),('VJ','Video Jockey (Người dẫn trong video)'),('VNĐ','Việt Nam đồng'),('WOM','Word of Mouth (Truyền miệng)')]
+ACR=[('AIDA','Attention – Interest – Desire – Action'),('AISAS','Attention – Interest – Search – Action – Share'),
+('BTC','Ban Tổ chức (Organizing Committee)'),('CLB','Câu lạc bộ (Club)'),('ELM','Elaboration Likelihood Model'),('FCOC','FPTU Cóc Gia Đường Club'),
+('GĐ','Giai đoạn (Phase)'),('HLV','Huấn luyện viên (Coach)'),('KOL','Key Opinion Leader'),('KPI','Key Performance Indicator'),
+('KV','Key Visual'),('LSR','Lân Sư Rồng (Qilin, Lion and Dragon Dance)'),('MC','Master of Ceremonies'),('O2O','Online to Offline'),
+('PDP','Personal Development Program, FPT University'),('PESTEL','Political – Economic – Social – Technological – Environmental – Legal'),('POV','Point of View'),
+('SMART','Specific – Measurable – Achievable – Relevant – Time-bound'),('STP','Segmentation – Targeting – Positioning'),
+('SWOT','Strengths – Weaknesses – Opportunities – Threats'),('THPT','Trung học phổ thông (Upper Secondary School)'),('TNCN','Thu nhập cá nhân (Personal Income)'),('TPB','Theory of Planned Behavior'),
+('TP.HCM','Thành phố Hồ Chí Minh (Hồ Chí Minh City)'),('U&G','Uses and Gratifications'),('UGC','User-Generated Content'),
+('VAT','Value-Added Tax'),('VĐV','Vận động viên (Athlete)'),('VJ','Video Jockey'),('VNĐ','Việt Nam đồng (Vietnamese Dong)'),('WOM','Word of Mouth')]
 acr=[(a,b) for a,b in ACR if re.search(r'(?<![\wĐđ])'+re.escape(a)+r'(?![\wĐđ])',body)]
 PB='```{=openxml}\n<w:p><w:r><w:br w:type="page"/></w:r></w:p>\n```'
 def field(instr,title):
     return (f'# {title}\n\n```{{=openxml}}\n<w:p><w:r><w:fldChar w:fldCharType="begin" w:dirty="true"/></w:r><w:r><w:instrText xml:space="preserve"> {instr} </w:instrText></w:r>'
-            f'<w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>[Mở bằng Word, bấm chuột phải vào đây và chọn Update Field để hiện danh mục]</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r></w:p>\n```')
+            f'<w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>[Open in Word, right-click here and select Update Field to display this list]</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r></w:p>\n```')
 def listing(title,items):
     return f'# {title}\n\n'+'\n'.join(f'- {render.esc(x)}' for x in items) if items else f'# {title}\n\n(Không có)'
 front=[fm('dau_bia'),PB,'::: {custom-style="Bìa"}\n \n:::',PB,fm('dau_xacnhan'),fm('dau_tomtat'),fm('dau_camon'),
- field('TOC \\o "1-2" \\h \\z \\u','MỤC LỤC'),
- field('TOC \\h \\z \\t "Chú thích hình,1"','DANH MỤC HÌNH'),
- field('TOC \\h \\z \\t "Chú thích bảng,1"','DANH MỤC BẢNG'),
- '# DANH MỤC TỪ VIẾT TẮT\n\n| Từ viết tắt | Nghĩa |\n|---|---|\n'+'\n'.join(f'| {render.esc(a)} | {b} |' for a,b in acr)]
+ field('TOC \\o "1-2" \\h \\z \\u','TABLE OF CONTENTS'),
+ field('TOC \\h \\z \\t "Chú thích hình,1"','LIST OF FIGURES'),
+ field('TOC \\h \\z \\t "Chú thích bảng,1"','LIST OF TABLES'),
+ '# LIST OF ABBREVIATIONS\n\n| Abbreviation | Definition |\n|---|---|\n'+'\n'.join(f'| {render.esc(a)} | {b} |' for a,b in acr)]
 end=[fm('cuoi_tltk'),fm('cuoi_phuluc')]
 full='\n\n'.join(front)+'\n\n'+body+'\n\n'+'\n\n'.join(end)+'\n'
 # ---- tham chiếu theo tên trong phần viết mới: [[Bảng|đầu chú thích]]

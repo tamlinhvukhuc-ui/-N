@@ -1,25 +1,25 @@
-# LỜI CẢM ƠN
+# ACKNOWLEDGEMENTS
 
-Dự án Tam Linh Vũ Khúc được hoàn thành nhờ sự hướng dẫn, đồng hành và tin tưởng của nhiều thầy cô, đơn vị và cá nhân. Nhóm xin được gửi lời cảm ơn chân thành đến tất cả.
+The completion of the Tam Linh Vũ Khúc project would not have been possible without the guidance, support and trust of many lecturers, organizations and individuals. The project team wishes to extend its sincere gratitude to all of them.
 
-Trước hết, nhóm xin gửi lời cảm ơn sâu sắc đến ThS. Hoàng Mai Anh và ThS. Nguyễn Thu Thủy Tiên, giảng viên Khoa Truyền thông, Trường Đại học FPT Hà Nội. Những góp ý của hai cô, từ bộ nhận diện, tên các hoạt động đến cách kể chuyện trong phim tài liệu, đã giúp nhóm định hình dự án và đi đến kết quả cuối cùng.
+First and foremost, the team would like to express its deepest gratitude to Hoàng Mai Anh, M.A., and Nguyễn Thu Thủy Tiên, M.A., lecturers of the Faculty of Communication, FPT University Hanoi. Their feedback, from the visual identity and the naming of activities to the storytelling approach of the documentary film, helped the team shape the project and achieve its final outcomes.
 
-Nhóm xin trân trọng cảm ơn Cô Nguyễn Thị Phương Lan, Phó Chủ tịch Liên đoàn Lân Sư Rồng Việt Nam, và Thầy Trần Quân, Huấn luyện viên FPTU Cóc Gia Đường Club, đã đồng hành với vai trò cố vấn chuyên môn, giúp nhóm hiểu đúng về bộ môn và bảo đảm tính chính xác của nội dung truyền thông cũng như của giải đấu.
+The team respectfully thanks Ms. Nguyễn Thị Phương Lan, Vice President of the Vietnam Lion and Dragon Dance Federation, and Mr. Trần Quân, Coach of FPTU Cóc Gia Đường Club, for serving as expert advisors. Their guidance enabled the team to develop an accurate understanding of the art form and ensured the accuracy of both the communication content and the tournament.
 
-Nhóm xin cảm ơn Trường Đại học FPT Hà Nội, Đoàn Thanh niên Trường Đại học FPT và Chương trình Phát triển Cá nhân (PDP) đã phê duyệt, hỗ trợ cơ sở vật chất và kinh phí để giải "Thiên Linh Tranh Vũ" được tổ chức; cảm ơn FPTU Cóc Gia Đường Club (FCOC), đơn vị đồng hành xuyên suốt dự án, đã cùng nhóm tổ chức giải và chia sẻ câu chuyện của mình qua các buổi phỏng vấn; cảm ơn Đoàn Lân Sư Rồng Tứ Kỳ – Hà Nội đã nhận lời làm đơn vị bảo trợ chuyên môn cho toàn dự án.
+The team is grateful to FPT University Hanoi, the Youth Union of FPT University and the Personal Development Program (PDP) for their approval, facilities and financial support, which made it possible to organize "Thiên Linh Tranh Vũ". The team also thanks FPTU Cóc Gia Đường Club (FCOC), the companion organization throughout the project, for co-organizing the tournament and sharing its stories through the in-depth interviews, and the Tứ Kỳ – Hà Nội Lion and Dragon Dance Troupe for serving as the professional patron of the entire project.
 
-Nhóm xin cảm ơn Công ty Cổ phần DL Media Group và Trung tâm Ngoại ngữ BlueSky đã tài trợ cho giải; cảm ơn các đơn vị bảo trợ truyền thông đã cùng lan tỏa dự án: Đoàn Lân Sư Rồng Nhơn Nghĩa Đường Việt Nam (TP. Hồ Chí Minh), Đoàn Lân Sư Rồng Long Nghĩa Đường (tỉnh Thái Nguyên), Đoàn Lân Sư Rồng Tứ Câu (TP. Đà Nẵng), Đoàn Lân Sư Rồng Tứ Kỳ Hà Nội, Đoàn Lân Sư Rồng Hoàng Thư Đà Nẵng, Đoàn Nghệ thuật Lân Sư Rồng Quang Châu Đường, Câu lạc bộ võ thuật Lân Sư Rồng Nhân Nghĩa Đường, Trang thông tin điện tử tổng hợp Giải trí Văn Hóa và Youth+; cảm ơn CLB FU Photography đã bảo trợ hình ảnh cho giải.
+The team thanks DL Media Group Joint Stock Company and BlueSky Foreign Language Center for sponsoring the tournament, and the media patrons who helped spread the project: Nhơn Nghĩa Đường Vietnam Lion and Dragon Dance Troupe (Hồ Chí Minh City), Long Nghĩa Đường Lion and Dragon Dance Troupe (Thái Nguyên Province), Tứ Câu Lion and Dragon Dance Troupe (Đà Nẵng City), Tứ Kỳ Hà Nội Lion and Dragon Dance Troupe, Hoàng Thư Đà Nẵng Lion and Dragon Dance Troupe, Quang Châu Đường Lion and Dragon Dance Art Troupe, Nhân Nghĩa Đường Lion and Dragon Dance Martial Arts Club, the Giải trí Văn Hóa general news website, and Youth+. The team also thanks FU Photography Club for serving as the official photography patron of the tournament.
 
-Nhóm xin cảm ơn Hội đồng 15 trọng tài đã điều hành chuyên môn của giải; Ban Giám khảo cuộc thi "Tam Linh Khắc Họa"; nghệ nhân MPM Store cùng các huấn luyện viên, vận động viên Đoàn Lân Sư Rồng Tứ Kỳ – Hà Nội đã cho nhóm ghi lại hành trình của mình trong phim tài liệu "Tam Linh Bách Luyện"; CLB nhạc cụ dân tộc FTIC và Blazie Dance Team đã góp tiết mục cho giải; các đại sứ truyền thông; và 80 thành viên Ban Tổ chức đã cùng nhóm vận hành giải.
+The team extends its thanks to the 15-member Referee Panel for overseeing the technical conduct of the tournament; the Judging Panel of the "Tam Linh Khắc Họa" contest; the artisans of MPM Store and the coaches and athletes of the Tứ Kỳ – Hà Nội Lion and Dragon Dance Troupe for allowing the team to document their journey in the documentary film "Tam Linh Bách Luyện"; FTIC Traditional Music Club and Blazie Dance Team for their performances at the tournament; the campaign's media ambassadors; and the 80 members of the Organizing Committee who operated the tournament alongside the team.
 
-Cuối cùng, nhóm xin cảm ơn 19 đoàn Lân Sư Rồng với 245 vận động viên đã tham gia giải, các bạn đã trả lời khảo sát, các bạn sinh viên đã gửi lời chúc tại booth "Tam Linh Kỳ Nguyện" và tất cả khán giả đã đến cổ vũ. Chính sự có mặt của mọi người đã làm nên ý nghĩa của thông điệp "Chạm Tam Linh, Vinh Tâm Sức".
+Finally, the team wishes to thank the 19 troupes and 245 athletes who competed in the tournament, the survey respondents, the students who left their well-wishes at the "Tam Linh Kỳ Nguyện" booth, and every spectator who came to cheer. It is the presence of everyone involved that gave meaning to the message "Chạm Tam Linh, Vinh Tâm Sức".
 
-Dù đã nhiều cố gắng, báo cáo khó tránh khỏi thiếu sót. Nhóm rất mong nhận được góp ý của quý thầy cô để hoàn thiện hơn.
+Despite the team's best efforts, this report inevitably contains shortcomings. The team would greatly appreciate the lecturers' feedback for further improvement.
 
 ::: {custom-style="Ký tên"}
-Hà Nội, tháng 12 năm 2026
+Hà Nội, December 2026
 :::
 
 ::: {custom-style="Ký tên"}
-**Nhóm thực hiện dự án Tam Linh Vũ Khúc**
+**The Tam Linh Vũ Khúc Project Team**
 :::

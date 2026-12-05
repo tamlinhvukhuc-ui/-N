@@ -1,3 +1,3 @@
-# TRANG XÁC NHẬN (APPROVAL SHEET)
+# APPROVAL SHEET
 
-> **[CẦN BỔ SUNG]** Chèn giấy xác nhận có chữ ký và dấu của đơn vị đối tác. Theo hướng dẫn GRA497, dự án độc lập có thể thay bằng xác nhận hợp tác của các tổ chức liên quan (ví dụ: FPTU Cóc Gia Đường Club, Đoàn Thanh niên Trường Đại học FPT Hà Nội, Đoàn Lân Sư Rồng Tứ Kỳ – Hà Nội).
+> **[CẦN BỔ SUNG]** Insert the confirmation letter bearing the signature and official seal of the partner organization. Under the GRA497 guidelines, an independent project may substitute this with letters of collaboration from the relevant organizations (e.g., FPTU Cóc Gia Đường Club, the Youth Union of FPT University Hanoi, and the Tứ Kỳ – Hà Nội Lion and Dragon Dance Troupe).

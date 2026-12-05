@@ -1,37 +1,34 @@
-# TÓM TẮT DỰ ÁN (EXECUTIVE SUMMARY)
+# EXECUTIVE SUMMARY
 
-## Tổng quan dự án theo 5W1H
+## Project Overview (5W1H)
 
-| | Nội dung |
+| | Description |
 |---|---|
-| **What** – Dự án là gì? | Chiến dịch truyền thông ba giai đoạn tôn vinh những con người đứng sau bộ môn Lân Sư Rồng: vận động viên, huấn luyện viên và nghệ nhân chế tác. Hệ sinh thái nội dung gồm chuỗi video kiến thức "Tam Linh Khí Fact", hoạt động "Tam Linh Kỳ Nguyện", phim tài liệu "Tam Linh Bách Luyện" và giải "Thiên Linh Tranh Vũ" – Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng lần thứ I năm 2026. |
-| **Why** – Vì sao cần dự án? | Lân Sư Rồng chủ yếu được công chúng nhìn nhận như một hình thức giải trí lễ hội; những người tập luyện, chế tác quanh năm vẫn ít được biết đến; sân chơi thi đấu chuyên nghiệp tại miền Bắc còn hạn chế. |
-| **Who** – Dành cho ai? | Đối tượng chính: cộng đồng Lân Sư Rồng tại Hà Nội và các tỉnh phía Bắc (vận động viên, huấn luyện viên, nghệ nhân, các đoàn, CLB). Đối tượng thứ cấp: người hâm mộ và giới trẻ Gen Z, Gen Alpha; sinh viên, giảng viên Trường Đại học FPT Hà Nội. |
-| **Where** – Ở đâu? | Online: fanpage Tam Linh Vũ Khúc (kênh chính) và TikTok Tam Linh Vũ Khúc (kênh vệ tinh). Offline: booth "Tam Linh Kỳ Nguyện" tại sảnh Alpha, Delta và giải "Thiên Linh Tranh Vũ" tại tòa Omega Hub, Trường Đại học FPT Hà Nội. |
-| **When** – Khi nào? | Giai đoạn 1 – Tam Linh Điểm Nhãn: 01/10–27/10/2026. Giai đoạn 2 – Tam Linh Bách Luyện: 28/10–06/11/2026. Giai đoạn 3 – Tam Linh Hiển Hách: 07/11–12/12/2026. |
-| **How** – Như thế nào? | Xoay quanh thông điệp "Chạm Tam Linh, Vinh Tâm Sức", triển khai theo mô hình AISAS qua ba giai đoạn; kết hợp kể chuyện hậu trường với cách tiếp cận lấy cộng đồng làm trung tâm, khuyến khích các đoàn cùng tạo và chia sẻ nội dung. |
+| **What** – What is the project? | A three-phase communication campaign honoring the people behind Qilin, Lion and Dragon Dance (Lân Sư Rồng): athletes, coaches and artisans. The campaign's content ecosystem comprises the educational short-video series "Tam Linh Khí Fact", the well-wish collection activity "Tam Linh Kỳ Nguyện", the documentary film "Tam Linh Bách Luyện", and "Thiên Linh Tranh Vũ" (the First FPT University Hanoi Open Qilin, Lion and Dragon Dance Championship 2026). |
+| **Why** – Why is the project needed? | The public largely perceives Qilin, Lion and Dragon Dance as a form of festive entertainment; the practitioners and artisans who train and craft year-round remain little known; and opportunities for professional competition in Northern Vietnam remain limited. |
+| **Who** – Who is the target audience? | Primary audience: the Qilin, Lion and Dragon Dance community in Hà Nội and the northern provinces (athletes, coaches, artisans, troupes and clubs). Secondary audience: enthusiasts and young people of Generation Z and Generation Alpha, as well as students and lecturers of FPT University Hanoi. |
+| **Where** – Where does it take place? | Online: the Tam Linh Vũ Khúc Facebook fanpage (primary channel) and the Tam Linh Vũ Khúc TikTok account (satellite channel). Offline: the "Tam Linh Kỳ Nguyện" booth in the lobbies of the Alpha and Delta buildings, and "Thiên Linh Tranh Vũ" at the Omega Hub building, FPT University Hanoi. |
+| **When** – When does it take place? | Phase 1 – Tam Linh Điểm Nhãn: 1–27 October 2026. Phase 2 – Tam Linh Bách Luyện: 28 October – 6 November 2026. Phase 3 – Tam Linh Hiển Hách: 7 November – 12 December 2026. |
+| **How** – How is it implemented? | Centered on the key message "Chạm Tam Linh, Vinh Tâm Sức" ("Touch the Three Sacred Creatures, Honor the Heart and Effort"), the campaign was implemented in three phases following the AISAS model. It combines behind-the-scenes storytelling with a community-centered approach that encourages troupes to co-create and share content. |
 
-## Kết quả nổi bật
+## Key Results
 
-- Giải "Thiên Linh Tranh Vũ" (21–22/11/2026): 19 đoàn, 245 vận động viên, 02 nội dung, 22 lượt thi đấu, Hội đồng 15 trọng tài; ước tính khoảng 500 khán giả (300 ghế BTC bố trí không đủ chỗ ngồi).
-- Khoảng 2000 người tham gia các hoạt động offline.
-- 621.763 lượt xem (tính đến ngày 24/11/2026) và 30.000 lượt tương tác.
-- Booth "Tam Linh Kỳ Nguyện" thu 500 lời chúc; cuộc thi "Tam Linh Khắc Họa" nhận 15 bài dự thi.
-- Hơn 150 nội dung do người dùng tạo (số chính xác đang được nhóm tổng hợp); hashtag #TamLinhVuKhuc và #ThienLinhTranhVu2026 được dùng trong hơn 150 bài đăng.
-- Fanpage đăng 112 bài (20/09–04/12/2026), khoảng 3.000 người theo dõi; kênh TikTok có 1.877 người theo dõi (tháng 12/2026); phim tài liệu "Tam Linh Bách Luyện" dài 11 phút 19 giây.
-- Số liệu trên tính đến ngày 24/11/2026. Meta Business Suite hiện không còn cung cấp chỉ số lượt tiếp cận (reach) cho trang, nên báo cáo dùng lượt xem (views) làm chỉ số độ phủ.
+- "Thiên Linh Tranh Vũ" (21–22 November 2026): 19 troupes, 245 athletes, two competition categories, 22 performances and a Referee Panel of 15 members; an estimated 500 spectators attended (the 300 seats arranged by the Organizing Committee were insufficient).
+- Approximately 2,000 people took part in the campaign's offline activities.
+- 621,763 views (as of 24 November 2026) and 30,000 engagements.
+- The "Tam Linh Kỳ Nguyện" booth collected 500 well-wishes; the "Tam Linh Khắc Họa" design contest received 15 entries.
+- More than 210 pieces of user-generated content; the hashtags #TamLinhVuKhuc and #ThienLinhTranhVu2026 were used in more than 150 posts.
+- 112 posts were published on the fanpage (20 September – 4 December 2026).
 
-## Về chúng tôi (About Us)
+## About Us
 
-| Thành viên | MSSV | Vai trò trong dự án |
-|---|---|---|
-| Nguyễn Minh Trang | HS194079 | Trưởng nhóm; phụ trách Nghiên cứu và Đối ngoại |
-| Lê Hải Ngân | HS190636 | Trưởng ban Truyền thông và Thiết kế |
-| Ngô Bảo Ngân | HS194036 | Trưởng ban Quan hệ Công chúng |
-| Trần Xuân Triển | HS190358 | Trưởng ban Media |
+| Member | Student ID |
+|---|---|
+| Nguyễn Minh Trang | HS194079 |
+| Lê Hải Ngân | HS190636 |
+| Ngô Bảo Ngân | HS194036 |
+| Trần Xuân Triển | HS190358 |
 
-**Giảng viên hướng dẫn:** ThS. Hoàng Mai Anh, ThS. Nguyễn Thu Thủy Tiên – Giảng viên Khoa Truyền thông, Trường Đại học FPT Hà Nội.
+**Supervisors:** Hoàng Mai Anh, M.A., and Nguyễn Thu Thủy Tiên, M.A. – Lecturers, Faculty of Communication, FPT University Hanoi.
 
-**Cố vấn chuyên môn:** Cô Nguyễn Thị Phương Lan – Phó Chủ tịch Liên đoàn Lân Sư Rồng Việt Nam; Thầy Trần Quân – Huấn luyện viên FPTU Cóc Gia Đường Club.
-
-Phân công chi tiết của từng thành viên được trình bày tại mục 1.3.2.
+**Expert Advisors:** Ms. Nguyễn Thị Phương Lan – Vice President of the Vietnam Lion and Dragon Dance Federation; Mr. Trần Quân – Coach of FPTU Cóc Gia Đường Club.
