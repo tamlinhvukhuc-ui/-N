@@ -96,4 +96,4 @@ Mỗi phụ lục phải được nhắc tới trong thân bài (theo hướng d
 
 **Đã đưa vào:** buổi bàn giao 08/12/2026, bên nhận Nguyễn Huy Đức (Chủ nhiệm FCOC, phụ trách kênh sau bàn giao); fanpage khoảng 3.000 người theo dõi, TikTok 1.877; bộ tài liệu bàn giao để riêng tại `docs/ban-giao/` (D3 xong, chỉ tóm tắt ở 6.4); bảo hiểm: các đoàn tự mua hoặc VĐV ký cam kết sức khỏe.
 
-**Còn chờ:** địa điểm và người phụ trách buổi bàn giao; giấy phép font Sacviet.
+**Còn chờ:** không. Biên bản bàn giao số 01/BBBG-TLVK (08/12/2026, tại Trường Đại học FPT Hà Nội, bên giao Nguyễn Minh Trang) kèm bộ tài liệu: `docs/ban-giao/`.

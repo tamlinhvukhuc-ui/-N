@@ -1,47 +1,104 @@
+| TRƯỜNG ĐẠI HỌC FPT HÀ NỘI⏎**DỰ ÁN "TAM LINH VŨ KHÚC"**⏎――――――⏎Số: 01/BBBG-TLVK | **CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM**⏎**Độc lập – Tự do – Hạnh phúc**⏎――――――――――⏎*Hà Nội, ngày 08 tháng 12 năm 2026* |
+|----------|------------|
+
 ::: {custom-style="Bìa"}
-TRƯỜNG ĐẠI HỌC FPT HÀ NỘI – DỰ ÁN TỐT NGHIỆP GRA497
+ 
 :::
 
 ::: {custom-style="Bìa"}
-**BỘ TÀI LIỆU BÀN GIAO**
+**BIÊN BẢN BÀN GIAO**
 :::
 
 ::: {custom-style="Bìa"}
-**DỰ ÁN TRUYỀN THÔNG "TAM LINH VŨ KHÚC"**
+**Về việc bàn giao kênh truyền thông, bộ nhận diện và tài liệu của dự án "Tam Linh Vũ Khúc" và giải "Thiên Linh Tranh Vũ"**
+:::
+
+- Căn cứ kế hoạch triển khai dự án truyền thông "Tam Linh Vũ Khúc" (01/10 – 12/12/2026), trong đó giai đoạn cuối gồm tổng kết và bàn giao;
+- Căn cứ vai trò của FPTU Cóc Gia Đường Club là đối tác chuyên môn của dự án và đơn vị đồng tổ chức giải "Thiên Linh Tranh Vũ" – Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng lần thứ I năm 2026;
+- Căn cứ nhu cầu tiếp tục duy trì kênh truyền thông và giải đấu sau khi dự án kết thúc.
+
+Hôm nay, ngày 08 tháng 12 năm 2026, tại Trường Đại học FPT Hà Nội, chúng tôi gồm:
+
+**BÊN GIAO (Bên A): NHÓM DỰ ÁN "TAM LINH VŨ KHÚC"**
+
+- Đại diện: Bà **Nguyễn Minh Trang** – Trưởng nhóm dự án.
+- Thành viên: Lê Hải Ngân, Ngô Bảo Ngân, Trần Xuân Triển.
+
+**BÊN NHẬN (Bên B): FPTU CÓC GIA ĐƯỜNG CLUB (FCOC)**
+
+- Đại diện: Ông **Nguyễn Huy Đức** – Chủ nhiệm FPTU Cóc Gia Đường Club, người phụ trách các kênh sau bàn giao.
+- Cùng tham gia: Thầy **Trần Quân** – Huấn luyện viên FPTU Cóc Gia Đường Club.
+
+Hai bên thống nhất lập biên bản bàn giao với các nội dung sau:
+
+**Điều 1. Nội dung bàn giao**
+
+Bên A bàn giao cho Bên B các hạng mục dưới đây. Chi tiết từng hạng mục được trình bày trong Bộ tài liệu bàn giao kèm theo biên bản này.
+
+| STT | Hạng mục | Nội dung bàn giao | Tài liệu kèm theo | Tình trạng |
+|---|-------|-------------|----|-----|
+| 1 | Fanpage "Tam Linh Vũ Khúc" | Quyền quản trị cao nhất; lịch sử 112 bài đăng; khoảng 3.000 người theo dõi | Phần I | ☐ Đã nhận |
+| 2 | Kênh TikTok "Tam Linh Vũ Khúc" | Thông tin đăng nhập; email, số điện thoại khôi phục đã đổi sang Bên B; 1.877 người theo dõi | Phần I | ☐ Đã nhận |
+| 3 | Email dự án (nếu có) | Mật khẩu, thông tin khôi phục đã đổi sang Bên B | Phần I | ☐ Đã nhận |
+| 4 | Kho tư liệu | Phim tài liệu "Tam Linh Bách Luyện", video, ảnh gốc, hồ sơ giải; quyền sở hữu thư mục Google Drive | Phần I | ☐ Đã nhận |
+| 5 | Bộ nhận diện dự án "Tam Linh Vũ Khúc" | File gốc và bản xuất | Phần II | ☐ Đã nhận |
+| 6 | Bộ nhận diện giải "Thiên Linh Tranh Vũ" | File gốc và bản xuất của toàn bộ ấn phẩm online, offline | Phần II | ☐ Đã nhận |
+| 7 | Kế hoạch nội dung bốn mùa | Tài liệu | Phần III | ☐ Đã nhận |
+| 8 | Quy chuẩn tổ chức giải thường niên | Tài liệu | Phần IV | ☐ Đã nhận |
+
+**Điều 2. Hạng mục không bàn giao**
+
+Quan hệ tài trợ của dự án và của giải lần thứ I (Công ty Cổ phần DL Media Group, Trung tâm Ngoại ngữ BlueSky) chỉ có hiệu lực đến hết dự án nên không thuộc phạm vi bàn giao. Việc tìm kiếm tài trợ và tổ chức giải từ lần thứ II do Bên B quyết định theo kế hoạch của câu lạc bộ; Bên A không tham gia.
+
+**Điều 3. Trách nhiệm của các bên**
+
+*Bên A:*
+
+- Bàn giao đầy đủ, đúng hiện trạng các hạng mục tại Điều 1.
+- Chuyển quyền quản trị fanpage, đổi thông tin đăng nhập TikTok và email; đăng xuất khỏi mọi thiết bị của Bên A; tự gỡ quyền quản trị fanpage sau khi Bên B xác nhận đã vận hành được.
+- Không sử dụng các kênh đã bàn giao kể từ ngày ký biên bản.
+
+*Bên B:*
+
+- Quản lý, vận hành và bảo mật thông tin đăng nhập các kênh đã nhận.
+- Được sử dụng, chỉnh sửa bộ nhận diện cho hai kênh và cho các mùa giải tiếp theo; gỡ logo nhà tài trợ của lần thứ I khỏi ấn phẩm các mùa sau.
+- Sử dụng hình ảnh vận động viên, người làm nghề trong phạm vi đã được đồng ý; giữ lời cảm ơn các đơn vị đồng hành sản xuất khi đăng lại phim "Tam Linh Bách Luyện".
+
+*Quyền của Bên A:* các thành viên Bên A được đưa sản phẩm của dự án vào hồ sơ năng lực cá nhân.
+
+**Điều 4. Hiệu lực**
+
+Biên bản có hiệu lực kể từ ngày ký. Kể từ ngày ký, Bên B chịu trách nhiệm quản lý, vận hành các kênh và tài liệu đã nhận. Biên bản gồm Bộ tài liệu bàn giao kèm theo, được lập thành 02 bản có giá trị như nhau, mỗi bên giữ 01 bản.
+
+| **ĐẠI DIỆN BÊN GIAO**⏎*(Ký, ghi rõ họ tên)*⏎⏎⏎⏎⏎**Nguyễn Minh Trang** | **ĐẠI DIỆN BÊN NHẬN**⏎*(Ký, ghi rõ họ tên)*⏎⏎⏎⏎⏎**Nguyễn Huy Đức** |
+|---------|---------|
+
+::: {custom-style="Bìa"}
+ 
 :::
 
 ::: {custom-style="Bìa"}
-Bàn giao cho FPTU Cóc Gia Đường Club (FCOC) và HLV Trần Quân
+**HUẤN LUYỆN VIÊN FPTU CÓC GIA ĐƯỜNG CLUB**
 :::
 
 ::: {custom-style="Bìa"}
-Hà Nội, tháng 12/2026
+*(Ký, ghi rõ họ tên)*
 :::
 
-# THÔNG TIN CHUNG
+::: {custom-style="Bìa"}
+⏎⏎⏎**Trần Quân**
+:::
 
-| Hạng mục | Nội dung |
-|------|----------------|
-| Bên giao | Nhóm dự án "Tam Linh Vũ Khúc": Nguyễn Minh Trang (Trưởng nhóm), Lê Hải Ngân, Ngô Bảo Ngân, Trần Xuân Triển |
-| Bên nhận | FPTU Cóc Gia Đường Club (FCOC), đại diện: Nguyễn Huy Đức – Chủ nhiệm FPTU Cóc Gia Đường Club; HLV Trần Quân |
-| Ngày bàn giao | 08/12/2026 |
-| Người phụ trách kênh sau bàn giao | Nguyễn Huy Đức – Chủ nhiệm FPTU Cóc Gia Đường Club |
-| Địa điểm | **[CẦN BỔ SUNG]** |
-| Người phụ trách buổi bàn giao | **[CẦN BỔ SUNG]** |
+# TÀI LIỆU KÈM THEO: BỘ TÀI LIỆU BÀN GIAO
 
-**Phạm vi bàn giao**
+*Kèm theo Biên bản bàn giao số 01/BBBG-TLVK ngày 08/12/2026.*
 
-| STT | Hạng mục | Nội dung | Phần |
-|--|--------|--------------|---|
-| 1 | Fanpage "Tam Linh Vũ Khúc" | Quyền quản trị trang, lịch sử bài đăng, hướng dẫn vận hành | Phần I |
-| 2 | Kênh TikTok "Tam Linh Vũ Khúc" | Thông tin đăng nhập, email và số điện thoại khôi phục, hướng dẫn vận hành | Phần I |
-| 3 | Kho tư liệu | Phim tài liệu "Tam Linh Bách Luyện", video, ảnh gốc, hồ sơ giải | Phần I |
-| 4 | Bộ nhận diện dự án "Tam Linh Vũ Khúc" | Logo, bảng màu, typography, Key Visual, hình tượng, frame avatar, mẫu ấn phẩm và video | Phần II |
-| 5 | Bộ nhận diện giải "Thiên Linh Tranh Vũ" | Key Visual, font, hình tượng, frame avatar, toàn bộ ấn phẩm online và offline của giải | Phần II |
-| 6 | Kế hoạch nội dung bốn mùa | Lịch nội dung đề xuất để duy trì hai kênh sau dự án | Phần III |
-| 7 | Quy chuẩn tổ chức giải thường niên | Quy chuẩn vận hành giải "Thiên Linh Tranh Vũ" từ lần thứ II, kèm quản trị rủi ro pháp lý và an toàn | Phần IV |
-
-**Hạng mục không bàn giao: quan hệ tài trợ.** Thỏa thuận với các nhà tài trợ của giải lần thứ I (Công ty Cổ phần DL Media Group, Trung tâm Ngoại ngữ BlueSky) chỉ có hiệu lực đến hết dự án, nên không chuyển sang FCOC. Từ lần thứ II, FCOC tự xây dựng hồ sơ và đàm phán tài trợ mới; số liệu của giải lần thứ I tại Phần IV có thể dùng làm hồ sơ năng lực.
+| Phần | Nội dung |
+|----|--------------|
+| Phần I | Bàn giao fanpage, TikTok và kho tư liệu |
+| Phần II | Bàn giao bộ nhận diện dự án và giải đấu |
+| Phần III | Kế hoạch nội dung bốn mùa |
+| Phần IV | Quy chuẩn tổ chức giải "Thiên Linh Tranh Vũ" thường niên |
 
 # PHẦN I. BÀN GIAO FANPAGE, TIKTOK VÀ KHO TƯ LIỆU
 
@@ -124,8 +181,8 @@ Thư mục lưu trữ trên Google Drive: https://drive.google.com/drive/u/0/fol
 ## 1. Nguyên tắc bàn giao
 
 - Bàn giao toàn bộ bộ nhận diện của dự án "Tam Linh Vũ Khúc" và của giải "Thiên Linh Tranh Vũ", gồm **file gốc có thể chỉnh sửa** (định dạng theo phần mềm nhóm đã dùng) và **bản xuất** (PNG nền trong suốt cho logo, PNG/JPG cho ấn phẩm mạng xã hội, PDF cho ấn phẩm in).
-- Các hạng mục thiết kế do thành viên nhóm dự án trực tiếp thực hiện. Sau bàn giao, FCOC được sử dụng và chỉnh sửa bộ nhận diện cho hai kênh và cho các mùa giải tiếp theo; thành viên nhóm giữ quyền đưa sản phẩm vào hồ sơ năng lực cá nhân. **[CẦN XÁC NHẬN]** hai bên thống nhất điều khoản này tại buổi bàn giao.
-- Font chữ: Unbounded (phát hành miễn phí trên Google Fonts); Sacviet **[CẦN XÁC NHẬN giấy phép sử dụng]**. Bàn giao kèm file font hoặc đường dẫn tải.
+- Các hạng mục thiết kế do thành viên nhóm dự án trực tiếp thực hiện. Sau bàn giao, FCOC được sử dụng và chỉnh sửa bộ nhận diện cho hai kênh và cho các mùa giải tiếp theo; thành viên nhóm giữ quyền đưa sản phẩm vào hồ sơ năng lực cá nhân. Điều khoản này được ghi tại Điều 3 của biên bản.
+- Font chữ: Unbounded (phát hành miễn phí trên Google Fonts); Sacviet (Bên nhận kiểm tra điều kiện giấy phép của font trước khi dùng cho mục đích thương mại). Bàn giao kèm file font hoặc đường dẫn tải.
 - Logo của đơn vị tổ chức, nhà tài trợ và đơn vị bảo trợ trên ấn phẩm giải lần thứ I chỉ dùng cho mùa giải đó. Từ lần thứ II, gỡ logo nhà tài trợ cũ và thay bằng cụm logo của mùa giải mới.
 - Thư mục bộ nhận diện chia hai nhánh: "01_Tam Linh Vũ Khúc" và "02_Thiên Linh Tranh Vũ", mỗi nhánh có thư mục "File gốc" và "Bản xuất".
 
@@ -314,31 +371,3 @@ Nhà trường và PDP hỗ trợ 49.500.000 đồng (sân khấu, giải thư�
 - Cờ "Tam Linh Kỳ Nguyện" là nghi thức tạo dấu ấn riêng của giải: nên giữ, và mở booth thu lời chúc trước giải khoảng bốn tuần.
 - Video tự giới thiệu của các đoàn vừa là nội dung truyền thông, vừa giúp các đoàn gắn bó với giải: nên đưa thành yêu cầu trong phiếu đăng ký.
 
-# BIÊN BẢN BÀN GIAO
-
-Hôm nay, ngày 08 tháng 12 năm 2026, tại ............................................., chúng tôi gồm:
-
-**Bên giao:** Nhóm dự án "Tam Linh Vũ Khúc", đại diện: ............................................
-
-**Bên nhận:** FPTU Cóc Gia Đường Club, đại diện: Nguyễn Huy Đức – Chủ nhiệm CLB; HLV Trần Quân.
-
-Hai bên thống nhất bàn giao các hạng mục sau:
-
-| STT | Hạng mục | Tình trạng | Ghi chú |
-|--|--------------|----|------|
-| 1 | Quyền quản trị fanpage "Tam Linh Vũ Khúc" | ☐ Đã bàn giao | |
-| 2 | Tài khoản TikTok "Tam Linh Vũ Khúc" (đã đổi email, số điện thoại, mật khẩu) | ☐ Đã bàn giao | |
-| 3 | Email dự án (nếu có) | ☐ Đã bàn giao | |
-| 4 | Kho tư liệu (Phần I, mục 3) | ☐ Đã bàn giao | |
-| 5 | Bộ nhận diện dự án "Tam Linh Vũ Khúc": file gốc và bản xuất (Phần II) | ☐ Đã bàn giao | |
-| 6 | Bộ nhận diện giải "Thiên Linh Tranh Vũ": file gốc và bản xuất (Phần II) | ☐ Đã bàn giao | |
-| 7 | Kế hoạch nội dung bốn mùa (Phần III) | ☐ Đã bàn giao | |
-| 8 | Quy chuẩn tổ chức giải thường niên (Phần IV) | ☐ Đã bàn giao | |
-
-Quan hệ tài trợ của dự án kết thúc cùng dự án và không thuộc phạm vi bàn giao.
-
-Kể từ ngày ký, bên nhận chịu trách nhiệm quản lý, vận hành các kênh và tư liệu đã nhận. Biên bản được lập thành 02 bản, mỗi bên giữ 01 bản.
-
-| ĐẠI DIỆN BÊN GIAO | ĐẠI DIỆN BÊN NHẬN |
-|---|---|
-| (Ký, ghi rõ họ tên)⏎⏎⏎⏎ | (Ký, ghi rõ họ tên)⏎⏎⏎⏎ |
