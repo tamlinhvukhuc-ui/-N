@@ -9,7 +9,8 @@ Bảng dưới đây đặt từng mục tiêu SMART tại mục 3.2.2 cạnh k�
 | Lượt xem | 1.000.000 | 621.763 | Đạt khoảng 62% | Mục 2.1.1 |
 | Lượt tương tác | Hơn 50.000 | 30.000 | Đạt 60% | Mục 2.1.1 |
 | Nội dung do người dùng tạo (UGC) | 150 | Hơn 150 (số chính xác đang được nhóm tổng hợp) | Đạt | Mục 2.1.1 |
-| Người theo dõi fanpage | Tăng 1.000 | **[CẦN XÁC NHẬN DỮ LIỆU]** | – | – |
+| Người theo dõi fanpage | Tăng 1.000 | Khoảng 3.000 (fanpage lập mới cho dự án; số liệu tháng 12/2026) | Vượt | – |
+| Người theo dõi TikTok | Tăng 500 | 1.877 (số liệu tháng 12/2026) | Vượt | Mục 4.2.3 |
 | **Hoạt động** | | | | |
 | Bài dự thi "Tam Linh Khắc Họa" | Tối thiểu 30 bài | 15 bài; ngày 20/10/2026 chuyển sang hoạt động "Tam Linh Kỳ Nguyện" | Đạt 50% | Mục 4.2.2 |
 | Booth "Tam Linh Kỳ Nguyện" | 2 địa điểm; đủ lời chúc để in cờ cho các đoàn | Sảnh Alpha (26/10) và sảnh Delta (27/10/2026); thu 500 lời chúc | Đạt | Mục 4.3.1 |

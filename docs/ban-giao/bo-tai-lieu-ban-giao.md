@@ -23,8 +23,9 @@ Hà Nội, tháng 12/2026
 | Hạng mục | Nội dung |
 |------|----------------|
 | Bên giao | Nhóm dự án "Tam Linh Vũ Khúc": Nguyễn Minh Trang (Trưởng nhóm), Lê Hải Ngân, Ngô Bảo Ngân, Trần Xuân Triển |
-| Bên nhận | FPTU Cóc Gia Đường Club (FCOC), đại diện: **[CẦN BỔ SUNG họ tên, chức vụ]**; HLV Trần Quân |
-| Ngày bàn giao | **[CẦN BỔ SUNG]** (trước 12/12/2026, ngày kết thúc chiến dịch) |
+| Bên nhận | FPTU Cóc Gia Đường Club (FCOC), đại diện: Nguyễn Huy Đức – Chủ nhiệm FPTU Cóc Gia Đường Club; HLV Trần Quân |
+| Ngày bàn giao | 08/12/2026 |
+| Người phụ trách kênh sau bàn giao | Nguyễn Huy Đức – Chủ nhiệm FPTU Cóc Gia Đường Club |
 | Địa điểm | **[CẦN BỔ SUNG]** |
 | Người phụ trách buổi bàn giao | **[CẦN BỔ SUNG]** |
 
@@ -52,7 +53,7 @@ Hà Nội, tháng 12/2026
 | Thời điểm bắt đầu | Bài hint đầu tiên ngày 20/09/2026 | Ra mắt ngày 30/09/2026 |
 | Số bài, video | 112 bài (20/09 – 04/12/2026) | Trung bình 6–7 video mỗi tuần |
 | Lượt xem | Tổng hai kênh: 621.763 lượt xem (tính đến 24/11/2026) | 347.963 lượt xem, 11.251 lượt thích, 243 bình luận, 1.919 chia sẻ (tính đến 22/11/2026) |
-| Người theo dõi | **[CẦN BỔ SUNG]** | Hơn 500 (vượt mốc ngày 01/11/2026) |
+| Người theo dõi (tháng 12/2026) | Khoảng 3.000 | 1.877 (vượt mốc 500 ngày 01/11/2026) |
 
 Nội dung hiệu quả nhất trong chiến dịch, dùng làm tham chiếu khi lên kế hoạch:
 
@@ -101,7 +102,7 @@ Nội dung hiệu quả nhất trong chiến dịch, dùng làm tham chiếu khi
 | 7 | Phiếu đồng thuận sử dụng hình ảnh, thông tin của người tham gia phỏng vấn | Chỉ dùng hình ảnh trong phạm vi người đó đã đồng ý | ☐ |
 | 8 | Hồ sơ giải: điều lệ, đề án, danh sách đoàn, biên bản chấm điểm, kịch bản MC | Phục vụ tổ chức giải lần thứ II | ☐ |
 
-Đường dẫn thư mục lưu trữ: **[CẦN BỔ SUNG]**. Khi bàn giao, chuyển quyền sở hữu thư mục Google Drive sang tài khoản của FCOC, không chỉ chia sẻ quyền xem.
+Thư mục lưu trữ trên Google Drive: https://drive.google.com/drive/u/0/folders/1bMWHfC36EhxgNbrE5QKiTc2BEsYVK_AZ. Khi bàn giao, chuyển quyền sở hữu thư mục Google Drive sang tài khoản của FCOC, không chỉ chia sẻ quyền xem.
 
 ## 4. Hướng dẫn vận hành tóm tắt
 
@@ -185,7 +186,7 @@ Lân Sư Rồng có hai mùa biểu diễn cao điểm là Tết Nguyên đán v
 | Mùa | Mốc chính | Mục tiêu | Ý tưởng nội dung | Tần suất đề xuất |
 |----|------|------|--------------|----|
 | **Xuân** (tháng 1–3) | Tết Nguyên đán, Rằm tháng Giêng | Đón lượng tìm kiếm Lân Sư Rồng dịp Tết; cho thấy người làm nghề đứng sau những màn múa ngày Tết | - Hậu trường các buổi đi diễn Tết của FCOC.⏎- POV múa đầu Lân, đánh trống ngày Tết.⏎- "Tam Linh Khí Fact" về nghi thức Khai quang Điểm nhãn, "tam bái", ý nghĩa các bài múa (Song Hỷ, Tứ Quý Hưng Long).⏎- Lời chúc năm mới từ VĐV, HLV. | 3–4 bài/tuần |
-| **Hạ** (tháng 4–7) | Mùa tập luyện; đợt tuyển thành viên của FCOC **[CẦN BỔ SUNG thời gian]** | Duy trì kênh ngoài mùa lễ hội; giới thiệu CLB tới sinh viên | - Hành trình tập luyện, thể lực (đầu lân khoảng 5 kg, vật bốc, bay búng).⏎- "Đầu Lân hay đuôi Lân", các vị trí trong một đội.⏎- Short film cắt từ phim "Tam Linh Bách Luyện".⏎- Nội dung tuyển thành viên: một ngày ở CLB, cảm nhận của thành viên mới.⏎- Meme, trend nhẹ. | 2–3 bài/tuần |
+| **Hạ** (tháng 4–7) | Mùa tập luyện, ngoài mùa lễ hội | Duy trì kênh ngoài mùa lễ hội; giới thiệu CLB tới sinh viên | - Hành trình tập luyện, thể lực (đầu lân khoảng 5 kg, vật bốc, bay búng).⏎- "Đầu Lân hay đuôi Lân", các vị trí trong một đội.⏎- Short film cắt từ phim "Tam Linh Bách Luyện".⏎- Giới thiệu CLB: một ngày ở CLB, cảm nhận của thành viên mới.⏎- Meme, trend nhẹ. | 2–3 bài/tuần |
 | **Thu** (tháng 8–10) | Trung Thu; khởi động giải năm sau | Đón mùa cao điểm thứ hai; bắt đầu truyền thông giải | - "Tam Linh Khí Fact" về truyền thuyết Lân và Ông Địa, Bắc Sư và Nam Sư, đầu sư tử cổ truyền miền Bắc.⏎- POV trống – xã – lố.⏎- Hậu trường các buổi biểu diễn Trung Thu.⏎- Cuối mùa: hint và hé lộ giải "Thiên Linh Tranh Vũ" lần kế tiếp, kêu gọi các đoàn đăng ký. | 3–4 bài/tuần |
 | **Đông** (tháng 11–12) | Ngày Nhà giáo Việt Nam 20/11; Ngày Văn hóa Việt Nam 24/11; giải thường niên | Truyền thông giải; tôn vinh "người truyền lửa" | - Kick-off giải, giới thiệu Hội đồng trọng tài, video các đoàn tự giới thiệu.⏎- Tri ân HLV, nghệ nhân nhân ngày 20/11.⏎- Live update ngày thi đấu, kết quả, recap, bài tri ân.⏎- Bài kỷ niệm hành trình của kênh. | Theo lịch truyền thông giải; dày nhất trong tuần thi đấu |
 
@@ -195,7 +196,7 @@ Lân Sư Rồng có hai mùa biểu diễn cao điểm là Tết Nguyên đán v
 - Mời các đoàn, CLB gửi video tập luyện để đăng lại, ghi rõ nguồn, như cách 14 đoàn đã làm trước giải lần thứ I.
 - Trả lời bình luận, tin nhắn trong vòng một ngày.
 
-**Phân công đề xuất trong FCOC:** một người phụ trách kênh (lên lịch, viết, duyệt), một người phụ trách hình ảnh và video, HLV Trần Quân duyệt nội dung chuyên môn. **[CẦN BỔ SUNG]** họ tên người phụ trách.
+**Phân công trong FCOC:** Nguyễn Huy Đức (Chủ nhiệm CLB) phụ trách hai kênh sau bàn giao: lên lịch, viết và duyệt bài. Đề xuất thêm một thành viên phụ trách hình ảnh, video; HLV Trần Quân duyệt nội dung chuyên môn.
 
 # PHẦN IV. QUY CHUẨN TỔ CHỨC GIẢI "THIÊN LINH TRANH VŨ" THƯỜNG NIÊN
 
@@ -205,7 +206,7 @@ Lân Sư Rồng có hai mùa biểu diễn cao điểm là Tết Nguyên đán v
 |------|------------------|
 | Tên giải | THIÊN LINH TRANH VŨ – Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng lần thứ [N] năm [năm] |
 | Thông điệp | "Đừng chỉ vỗ tay khi tiếng trống nổi" |
-| Đơn vị tổ chức | Lần thứ I: Đoàn Thanh niên Trường Đại học FPT, Chương trình Phát triển Cá nhân (PDP), FCOC và dự án "Tam Linh Vũ Khúc". Từ lần thứ II: **[CẦN XÁC NHẬN]** FCOC chủ trì cùng Đoàn Thanh niên và PDP |
+| Đơn vị tổ chức | Lần thứ I: Đoàn Thanh niên Trường Đại học FPT, Chương trình Phát triển Cá nhân (PDP), FCOC và dự án "Tam Linh Vũ Khúc". Từ lần thứ II: do FCOC quyết định theo kế hoạch của CLB tại thời điểm tổ chức; nhóm dự án không tham gia |
 | Luật thi đấu | Luật thi đấu của Liên đoàn Lân Sư Rồng Việt Nam ban hành năm 2024 (hoặc bản mới nhất tại thời điểm tổ chức) |
 | Phê duyệt | Điều lệ giải do Đoàn Thanh niên phê duyệt (lần thứ I: Quyết định số 01/DL-TLTV/FPT ngày 30/10/2026) |
 | Nội dung thi | Lân Địa Bửu và Rồng truyền thống |
@@ -297,8 +298,8 @@ Nhà trường và PDP hỗ trợ 49.500.000 đồng (sân khấu, giải thư�
 |-----|----------|--------------|
 | **Quyền hình ảnh VĐV** | Người tham gia phỏng vấn ký phiếu đồng thuận sử dụng hình ảnh và thông tin | - Bộ luật Dân sự 2015, Điều 32: sử dụng hình ảnh cá nhân phải được người đó đồng ý; hình ảnh từ hoạt động thi đấu thể thao, biểu diễn công cộng được dùng mà không cần đồng ý nếu không làm tổn hại danh dự, nhân phẩm, uy tín. Dù vậy, nên đưa điều khoản đồng ý ghi hình, đăng tải vào phiếu đăng ký của đoàn cho rõ ràng, nhất là khi hình ảnh dùng cho bài có nhà tài trợ.⏎- VĐV chưa thành niên: lấy thêm xác nhận của cha mẹ hoặc người giám hộ.⏎- Phỏng vấn, quay riêng một VĐV: ký phiếu đồng thuận riêng.⏎- Gỡ hình ảnh khi VĐV hoặc đoàn yêu cầu. |
 | **Bản quyền âm nhạc** | Ưu tiên âm thanh trống tự ghi; nhạc nền bảo đảm bản quyền; đăng thử ở chế độ riêng tư trước khi công khai | - Video recap, livestream dùng âm thanh tại sân hoặc nhạc trong thư viện bản quyền của nền tảng.⏎- Tiết mục biểu diễn dùng nhạc có bản quyền: hỏi đơn vị biểu diễn về quyền sử dụng trước khi đăng lại.⏎- Nhắc các đơn vị bảo trợ truyền thông tuân thủ khi đăng lại. |
-| **An toàn VĐV** | Kiểm lục dụng cụ theo quy chuẩn; y tế túc trực (kinh phí 2.000.000 đồng); tạm dừng lượt thi, sơ cứu, đưa đến cơ sở y tế khi cần | - Giữ nguyên các bước trên và ghi vào điều lệ.⏎- Xác định trước cơ sở y tế gần nhất và phương tiện di chuyển.⏎- Phiếu đăng ký có cam kết đủ sức khỏe thi đấu của từng VĐV. |
-| **Bảo hiểm chấn thương** | Báo cáo dự án chưa ghi việc mua bảo hiểm **[CẦN XÁC NHẬN]** | - Điều lệ ghi rõ trách nhiệm bảo hiểm: các đoàn tự mua cho VĐV, hoặc Ban Tổ chức mua bảo hiểm tai nạn theo sự kiện nếu có kinh phí.⏎- Lưu danh sách VĐV có bảo hiểm cùng hồ sơ đăng ký. |
+| **An toàn VĐV** | Kiểm lục dụng cụ theo quy chuẩn; y tế túc trực (kinh phí 2.000.000 đồng); tạm dừng lượt thi, sơ cứu, đưa đến cơ sở y tế khi cần | - Giữ nguyên các bước trên và ghi vào điều lệ.⏎- Xác định trước cơ sở y tế gần nhất và phương tiện di chuyển.⏎- Kèm giấy cam kết sức khỏe của từng VĐV (xem dòng bảo hiểm bên dưới). |
+| **Bảo hiểm chấn thương** | Ban Tổ chức không mua bảo hiểm. Các đoàn tự mua bảo hiểm cho VĐV, hoặc VĐV ký giấy cam kết sức khỏe và tự chịu trách nhiệm nếu có vấn đề phát sinh | - Giữ cách làm này và ghi rõ trong điều lệ giải.⏎- Phiếu đăng ký của đoàn ghi rõ VĐV đã có bảo hiểm hay ký giấy cam kết; không nhận VĐV thiếu cả hai.⏎- Lưu bản gốc giấy cam kết và danh sách VĐV có bảo hiểm cùng hồ sơ giải. |
 | **An toàn khán giả** | 300 ghế không đủ cho khoảng 500 khán giả (ước tính); xử lý bằng phân luồng, dây line quanh thảm đấu, khu vực đứng và nhân sự Takecare | - Tính sức chứa theo kịch bản đông người: chuẩn bị sẵn khu vực đứng và phân luồng.⏎- Đếm khán giả bằng check-in để có số liệu chính xác.⏎- Giữ khoảng cách an toàn quanh thảm đấu. |
 | **Khiếu nại kết quả** | Công bố điều lệ và Luật thi đấu từ trước; nhận khiếu nại bằng văn bản trong 10 phút sau khi công bố điểm; Trưởng Ban Tổ chức đối chiếu phiếu chấm | Giữ nguyên; lưu phiếu chấm và biên bản khiếu nại cùng hồ sơ giải. |
 | **Phê duyệt và lịch** | Bảo vệ đề án nhiều vòng; lịch chuyển sớm 06 ngày | Nộp đề án sớm; có sẵn phương án ngày dự phòng; thông báo lịch cho các đoàn ngay khi được duyệt. |
@@ -315,11 +316,11 @@ Nhà trường và PDP hỗ trợ 49.500.000 đồng (sân khấu, giải thư�
 
 # BIÊN BẢN BÀN GIAO
 
-Hôm nay, ngày ...... tháng ...... năm ......, tại ............................................., chúng tôi gồm:
+Hôm nay, ngày 08 tháng 12 năm 2026, tại ............................................., chúng tôi gồm:
 
 **Bên giao:** Nhóm dự án "Tam Linh Vũ Khúc", đại diện: ............................................
 
-**Bên nhận:** FPTU Cóc Gia Đường Club, đại diện: ............................................; HLV Trần Quân.
+**Bên nhận:** FPTU Cóc Gia Đường Club, đại diện: Nguyễn Huy Đức – Chủ nhiệm CLB; HLV Trần Quân.
 
 Hai bên thống nhất bàn giao các hạng mục sau:
 

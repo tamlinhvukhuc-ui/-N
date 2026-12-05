@@ -18,7 +18,7 @@
 - 621.763 lượt xem (tính đến ngày 24/11/2026) và 30.000 lượt tương tác.
 - Booth "Tam Linh Kỳ Nguyện" thu 500 lời chúc; cuộc thi "Tam Linh Khắc Họa" nhận 15 bài dự thi.
 - Hơn 150 nội dung do người dùng tạo (số chính xác đang được nhóm tổng hợp); hashtag #TamLinhVuKhuc và #ThienLinhTranhVu2026 được dùng trong hơn 150 bài đăng.
-- Fanpage đăng 112 bài (20/09–04/12/2026); phim tài liệu "Tam Linh Bách Luyện" dài 11 phút 19 giây.
+- Fanpage đăng 112 bài (20/09–04/12/2026), khoảng 3.000 người theo dõi; kênh TikTok có 1.877 người theo dõi (tháng 12/2026); phim tài liệu "Tam Linh Bách Luyện" dài 11 phút 19 giây.
 - Số liệu trên tính đến ngày 24/11/2026. Meta Business Suite hiện không còn cung cấp chỉ số lượt tiếp cận (reach) cho trang, nên báo cáo dùng lượt xem (views) làm chỉ số độ phủ.
 
 ## Về chúng tôi (About Us)

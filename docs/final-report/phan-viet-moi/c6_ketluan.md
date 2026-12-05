@@ -8,6 +8,6 @@ Tam Linh Vũ Khúc được triển khai từ ngày 01/10 đến ngày 12/12/202
 - Tạo cơ hội để cộng đồng cùng kể chuyện: các đoàn gửi về 14 video tự giới thiệu trước giải; thành viên các đoàn dùng ấn phẩm "Khi hùng âm Tam Linh vang dội" để tạo nội dung riêng trên TikTok (nhiều bài từ hơn 1.000 đến hơn 7.300 lượt xem). Báo cáo ghi nhận hơn 150 nội dung do người dùng tạo; booth "Tam Linh Kỳ Nguyện" thu 500 lời chúc gửi các đoàn.
 - Theo số liệu ghi trong báo cáo: khoảng 2000 người tham gia các hoạt động offline; 621.763 lượt xem (tính đến ngày 24/11/2026) và 30.000 lượt tương tác.
 
-**Những điểm chưa đạt:** một số chỉ số chưa đạt mục tiêu tại thời điểm ghi nhận (lượt xem, lượt tương tác, số bài dự thi "Tam Linh Khắc Họa"), lượt tiếp cận không đo được do Meta Business Suite không còn cung cấp chỉ số này, số khán giả mới là ước tính, số người theo dõi fanpage chưa có số liệu. Chi tiết tại mục 5.2.1 và mục 6.2.
+**Những điểm chưa đạt:** một số chỉ số chưa đạt mục tiêu tại thời điểm ghi nhận (lượt xem, lượt tương tác, số bài dự thi "Tam Linh Khắc Họa"), lượt tiếp cận không đo được do Meta Business Suite không còn cung cấp chỉ số này, số khán giả mới là ước tính. Chi tiết tại mục 5.2.1 và mục 6.2.
 
 > **[CẦN NHÓM XÁC NHẬN]** Mục này được tổng hợp từ số liệu đã có trong báo cáo. Khi có số liệu chốt cuối chiến dịch và kết quả khảo sát sau chiến dịch (Chương V), nhóm cập nhật lại.
