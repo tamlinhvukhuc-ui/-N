@@ -6,7 +6,7 @@ Trong Word, bấm Ctrl+F rồi dán đoạn chữ ở cột "Tìm (Ctrl+F)" đ�
 | Việc | Chỗ sửa (Ctrl+F) |
 |---|---|
 | Mục tiêu reach: 300.000 hay 500.000 | 1.5.1 "S – Cụ thể (Specific)"; 3.2.2 "Toàn chiến dịch (3 tháng)"; 5.2.1 dòng "Lượt tiếp cận" |
-| Giai đoạn 2 bắt đầu 24/10 hay 28/10 | Đang ghi 28/10: Tóm tắt, 2.1.1 "Giai đoạn 2 (28/10/2026", 3.1 "Giai đoạn 2: Tam Linh Bách Luyện". Đang ghi 24/10: 3.4.3 "Phát hành Giai đoạn 2 (24/10", 4.2.3 "GĐ2 – Tam Linh Bách Luyện (24/10" |
+| Giai đoạn 2 bắt đầu 24/10 hay 28/10 | Đang ghi 28/10: Tóm tắt, 2.1.1 "Giai đoạn 2 (28/10/2026", 3.1 "Giai đoạn 2: Tam Linh Bách Luyện". Đang ghi 24/10: 3.4.3 "Giai đoạn 2 (24/10", 4.2.3 "GĐ2 – Tam Linh Bách Luyện (24/10" |
 
 ## Theo thứ tự trong file
 | # | Việc | Mục | Tìm (Ctrl+F) | Làm gì |
@@ -17,10 +17,10 @@ Trong Word, bấm Ctrl+F rồi dán đoạn chữ ở cột "Tìm (Ctrl+F)" đ�
 | 4 | Nguồn 82% | 2.4.2 | `(Q&Me) [CẦN XÁC NHẬN` | Ghi rõ 82% là của nhóm đối tượng nào |
 | 5 | Kế hoạch buổi cuối | 3.6 | `Bảng 52. Kế hoạch triển khai` | Thêm đoạn hoặc bảng kế hoạch buổi cuối ngay sau bảng (ngày, nội dung, người phụ trách) |
 | 6 | Quản lý rủi ro | 3.7 | `Bản báo cáo gốc chưa có mục quản lý rủi ro` | Thay ghi chú bằng bảng rủi ro tổng hợp |
-| 7 | Buổi cuối thực tế | 4.1 | `kết thúc ngày 12/12/2026` | Ghi buổi cuối đã diễn ra thế nào |
+| 7 | Buổi cuối thực tế | 4.1 | `khởi động ngày 25/09/2026 đến khi kết thúc` | Ghi buổi cuối đã diễn ra thế nào |
 | 8 | Phân vai nhóm – BTC – trọng tài – bảo trợ | 4.2.1 | `Phân công nhân sự giải Thiên Linh Tranh Vũ` | Thêm bảng phân vai và phối hợp ngay sau Bảng 54 |
 | 9 | Số bài dự thi Khắc Họa | 4.2.2 | `số bài dự thi không đạt mục tiêu tối thiểu 30 bài` | Ghi số bài thực tế |
-| 10 | Tổng VĐV, khán giả thực tế | 4.3.1 | `quy tụ 19 đoàn` | Thêm tổng số VĐV và số khán giả vào câu này |
+| 10 | Tổng VĐV, khán giả thực tế | 4.3.1 | `Quy mô tổ chức: Giải đấu mở cửa tự do` | Thêm tổng số VĐV và số khán giả vào câu này |
 | 11 | Số lời chúc | 4.3.1 | `Truyền thông trực tiếp tại Booth` | Thêm số lời chúc thu được; xóa ghi chú "[Hàng ảnh trên…" sau khi xếp ảnh |
 | 12 | Ngày hé lộ giải | 4.3.2 | `Bài viết chuyển nhịp sang Giai` | Kiểm tra ngày 07/11 có đúng không (bài hé lộ ghi 08/11) |
 | 13 | Số liệu và ảnh chụp từng hoạt động; thời lượng xem phim | 5.1.1 | `Ảnh chụp số liệu (Meta Business Suite` | Thay ghi chú bằng ảnh chụp và nhận xét từng hoạt động; phim: ảnh chụp thời lượng xem trung bình trên tổng 11 phút 19 giây và phân tích nguyên nhân |
