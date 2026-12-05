@@ -10,11 +10,11 @@
 :::
 
 ::: {custom-style="Bìa"}
-**Về việc bàn giao kênh truyền thông, bộ nhận diện và tài liệu của dự án "Tam Linh Vũ Khúc" và giải "Thiên Linh Tranh Vũ"**
+**Về việc bàn giao kênh truyền thông, bộ nhận diện và tài liệu của dự án "Tam Linh Vũ Khúc" và "Thiên Linh Tranh Vũ" Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026**
 :::
 
 - Căn cứ kế hoạch triển khai dự án truyền thông "Tam Linh Vũ Khúc" (01/10 – 12/12/2026), trong đó giai đoạn cuối gồm tổng kết và bàn giao;
-- Căn cứ vai trò của FPTU Cóc Gia Đường Club là đối tác chuyên môn của dự án và đơn vị đồng tổ chức giải "Thiên Linh Tranh Vũ" – Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng lần thứ I năm 2026;
+- Căn cứ vai trò của FPTU Cóc Gia Đường Club là đối tác chuyên môn của dự án và đơn vị đồng tổ chức "Thiên Linh Tranh Vũ" Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026;
 - Căn cứ nhu cầu tiếp tục duy trì kênh truyền thông và giải đấu sau khi dự án kết thúc.
 
 Hôm nay, ngày 08 tháng 12 năm 2026, tại Trường Đại học FPT Hà Nội, chúng tôi gồm:
@@ -42,13 +42,13 @@ Bên A bàn giao cho Bên B các hạng mục dưới đây. Chi tiết từng h
 | 3 | Email dự án (nếu có) | Mật khẩu, thông tin khôi phục đã đổi sang Bên B | Phần I | ☐ Đã nhận |
 | 4 | Kho tư liệu | Phim tài liệu "Tam Linh Bách Luyện", video, ảnh gốc, hồ sơ giải; quyền sở hữu thư mục Google Drive | Phần I | ☐ Đã nhận |
 | 5 | Bộ nhận diện dự án "Tam Linh Vũ Khúc" | File gốc và bản xuất | Phần II | ☐ Đã nhận |
-| 6 | Bộ nhận diện giải "Thiên Linh Tranh Vũ" | File gốc và bản xuất của toàn bộ ấn phẩm online, offline | Phần II | ☐ Đã nhận |
+| 6 | Bộ nhận diện "Thiên Linh Tranh Vũ" Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026 | File gốc và bản xuất của toàn bộ ấn phẩm online, offline | Phần II | ☐ Đã nhận |
 | 7 | Kế hoạch nội dung bốn mùa | Tài liệu | Phần III | ☐ Đã nhận |
 | 8 | Quy chuẩn tổ chức giải thường niên | Tài liệu | Phần IV | ☐ Đã nhận |
 
 **Điều 2. Hạng mục không bàn giao**
 
-Quan hệ tài trợ của dự án và của giải lần thứ I (Công ty Cổ phần DL Media Group, Trung tâm Ngoại ngữ BlueSky) chỉ có hiệu lực đến hết dự án nên không thuộc phạm vi bàn giao. Việc tìm kiếm tài trợ và tổ chức giải từ lần thứ II do Bên B quyết định theo kế hoạch của câu lạc bộ; Bên A không tham gia.
+Quan hệ tài trợ của dự án và của "Thiên Linh Tranh Vũ" Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026 (Công ty Cổ phần DL Media Group, Trung tâm Ngoại ngữ BlueSky) chỉ có hiệu lực đến hết dự án nên không thuộc phạm vi bàn giao. Việc tìm kiếm tài trợ và tổ chức giải từ lần thứ II do Bên B quyết định theo kế hoạch của câu lạc bộ; Bên A không tham gia.
 
 **Điều 3. Trách nhiệm của các bên**
 
@@ -152,7 +152,7 @@ Nội dung hiệu quả nhất trong chiến dịch, dùng làm tham chiếu khi
 |--|--------|------------|---|
 | 1 | Phim tài liệu "Tam Linh Bách Luyện" (11 phút 19 giây), bản dựng cuối và footage gốc | Quay với nghệ nhân chế tác đầu Lân của MPM Store, HLV và VĐV Đoàn Lân Sư Rồng Tứ Kỳ – Hà Nội | ☐ |
 | 2 | Video đã đăng (Tam Linh Khí Fact, POV, trailer, recap) và file dựng | Dùng lại để cắt video ngắn cho các mùa sau | ☐ |
-| 3 | Ảnh giải "Thiên Linh Tranh Vũ", booth "Tam Linh Kỳ Nguyện" và hậu trường | | ☐ |
+| 3 | Ảnh "Thiên Linh Tranh Vũ" Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026, booth "Tam Linh Kỳ Nguyện" và hậu trường | | ☐ |
 | 4 | Bộ nhận diện dự án và giải | Danh mục chi tiết tại Phần II | ☐ |
 | 5 | Bộ hướng dẫn nội dung Facebook, TikTok và người dẫn video (VJ) | Mục 3.3.3 báo cáo dự án | ☐ |
 | 6 | Lịch đăng bài và bảng số liệu các kênh | | ☐ |
@@ -180,7 +180,7 @@ Thư mục lưu trữ trên Google Drive: https://drive.google.com/drive/u/0/fol
 
 ## 1. Nguyên tắc bàn giao
 
-- Bàn giao toàn bộ bộ nhận diện của dự án "Tam Linh Vũ Khúc" và của giải "Thiên Linh Tranh Vũ", gồm **file gốc có thể chỉnh sửa** (định dạng theo phần mềm nhóm đã dùng) và **bản xuất** (PNG nền trong suốt cho logo, PNG/JPG cho ấn phẩm mạng xã hội, PDF cho ấn phẩm in).
+- Bàn giao toàn bộ bộ nhận diện của dự án "Tam Linh Vũ Khúc" và của "Thiên Linh Tranh Vũ" Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026, gồm **file gốc có thể chỉnh sửa** (định dạng theo phần mềm nhóm đã dùng) và **bản xuất** (PNG nền trong suốt cho logo, PNG/JPG cho ấn phẩm mạng xã hội, PDF cho ấn phẩm in).
 - Các hạng mục thiết kế do thành viên nhóm dự án trực tiếp thực hiện. Sau bàn giao, FCOC được sử dụng và chỉnh sửa bộ nhận diện cho hai kênh và cho các mùa giải tiếp theo; thành viên nhóm giữ quyền đưa sản phẩm vào hồ sơ năng lực cá nhân. Điều khoản này được ghi tại Điều 3 của biên bản.
 - Font chữ: Unbounded (phát hành miễn phí trên Google Fonts); Sacviet (Bên nhận kiểm tra điều kiện giấy phép của font trước khi dùng cho mục đích thương mại). Bàn giao kèm file font hoặc đường dẫn tải.
 - Logo của đơn vị tổ chức, nhà tài trợ và đơn vị bảo trợ trên ấn phẩm giải lần thứ I chỉ dùng cho mùa giải đó. Từ lần thứ II, gỡ logo nhà tài trợ cũ và thay bằng cụm logo của mùa giải mới.
@@ -203,9 +203,9 @@ Thư mục lưu trữ trên Google Drive: https://drive.google.com/drive/u/0/fol
 | 9 | Ấn phẩm booth "Tam Linh Kỳ Nguyện" | Standee dự án, bảng formex 85 x 200 cm, khung check-in, sticker dự án. | ☐ |
 | 10 | Mẫu video | Logo xuất hiện trên toàn bộ video; tiêu đề, phụ đề theo bảng màu. Xuất MP4, Full HD 1080p, 30 FPS; bản ngang 16:9 cho Facebook, bản dọc 9:16 cho TikTok và Reels. | ☐ |
 
-## 3. Bộ nhận diện giải "Thiên Linh Tranh Vũ"
+## 3. Bộ nhận diện "Thiên Linh Tranh Vũ" Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026
 
-<<Bảng|Danh mục bộ nhận diện giải "Thiên Linh Tranh Vũ">>
+<<Bảng|Danh mục bộ nhận diện "Thiên Linh Tranh Vũ" Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026>>
 
 | STT | Thành tố | Mô tả và quy định sử dụng | Hoàn thành |
 |--|------|--------------|----|
@@ -226,7 +226,7 @@ Thư mục lưu trữ trên Google Drive: https://drive.google.com/drive/u/0/fol
 |------|----------|----------|
 | Màu, font, hình tượng Lân và Rồng | ✔ | |
 | Tên giải "Thiên Linh Tranh Vũ" và thông điệp | ✔ | |
-| Dòng "lần thứ I năm 2026" | | Đổi theo lần thứ và năm của mùa mới |
+| Dòng "Lần thứ I Năm 2026" | | Đổi theo lần thứ và năm của mùa mới |
 | Hashtag #ThienLinhTranhVu2026 | | Đổi năm |
 | Cụm logo đơn vị tổ chức, nhà tài trợ, bảo trợ | | Thay theo mùa mới; gỡ logo nhà tài trợ cũ |
 | Cờ "Tam Linh Kỳ Nguyện", bảng tên đội, certificate | | In lại theo danh sách đoàn và lời chúc của mùa mới |
@@ -250,7 +250,7 @@ Lân Sư Rồng có hai mùa biểu diễn cao điểm là Tết Nguyên đán v
 **Nội dung nền quanh năm**
 
 - Mỗi tuần ít nhất một video ngắn trên TikTok, đăng song song lên Facebook Reels.
-- Mời các đoàn, CLB gửi video tập luyện để đăng lại, ghi rõ nguồn, như cách 14 đoàn đã làm trước giải lần thứ I.
+- Mời các đoàn, CLB gửi video tập luyện để đăng lại, ghi rõ nguồn, như cách 14 đoàn đã làm trước "Thiên Linh Tranh Vũ" Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026.
 - Trả lời bình luận, tin nhắn trong vòng một ngày.
 
 **Phân công trong FCOC:** Nguyễn Huy Đức (Chủ nhiệm CLB) phụ trách hai kênh sau bàn giao: lên lịch, viết và duyệt bài. Đề xuất thêm một thành viên phụ trách hình ảnh, video; HLV Trần Quân duyệt nội dung chuyên môn.
@@ -259,9 +259,9 @@ Lân Sư Rồng có hai mùa biểu diễn cao điểm là Tết Nguyên đán v
 
 ## 1. Thông tin chuẩn của giải
 
-| Hạng mục | Quy chuẩn (theo giải lần thứ I năm 2026) |
+| Hạng mục | Quy chuẩn (theo "Thiên Linh Tranh Vũ" Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026) |
 |------|------------------|
-| Tên giải | THIÊN LINH TRANH VŨ – Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng lần thứ [N] năm [năm] |
+| Tên giải | "Thiên Linh Tranh Vũ" Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ [N] Năm [năm] (lần thứ I: "Thiên Linh Tranh Vũ" Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026) |
 | Thông điệp | "Đừng chỉ vỗ tay khi tiếng trống nổi" |
 | Đơn vị tổ chức | Lần thứ I: Đoàn Thanh niên Trường Đại học FPT, Chương trình Phát triển Cá nhân (PDP), FCOC và dự án "Tam Linh Vũ Khúc". Từ lần thứ II: do FCOC quyết định theo kế hoạch của CLB tại thời điểm tổ chức; nhóm dự án không tham gia |
 | Luật thi đấu | Luật thi đấu của Liên đoàn Lân Sư Rồng Việt Nam ban hành năm 2024 (hoặc bản mới nhất tại thời điểm tổ chức) |
@@ -331,9 +331,9 @@ Khung giờ thi đấu cần điều chỉnh theo số lượt thi thực tế (
 
 ## 5. Khung kinh phí tham chiếu
 
-Dự trù kinh phí giải lần thứ I là 114.170.000 đồng (đã gồm thuế GTGT hoặc thuế TNCN):
+Dự trù kinh phí "Thiên Linh Tranh Vũ" Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026 là 114.170.000 đồng (đã gồm thuế GTGT hoặc thuế TNCN):
 
-<<Bảng|Khung kinh phí giải lần thứ I theo nhóm hạng mục>>
+<<Bảng|Khung kinh phí "Thiên Linh Tranh Vũ" Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026 theo nhóm hạng mục>>
 
 | Nhóm hạng mục | Các khoản chính | Kinh phí (đồng) |
 |------|--------------|----|
@@ -363,7 +363,7 @@ Nhà trường và PDP hỗ trợ 49.500.000 đồng (sân khấu, giải thư�
 | **Đối tác chuyên môn** | Đơn vị dự kiến không thể đồng hành; thay bằng Đoàn Lân Sư Rồng Tứ Kỳ – Hà Nội | Giữ liên hệ với nhiều đoàn và cố vấn chuyên môn; chốt bằng văn bản sớm. |
 | **Đoàn ở xa đến muộn** | Yêu cầu có mặt trước 60–90 phút, gửi sơ đồ di chuyển, cử người đón | Giữ nguyên; xếp các đoàn ở xa thi lượt sau. |
 
-## 7. Bài học từ giải lần thứ I
+## 7. Bài học từ "Thiên Linh Tranh Vũ" Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026
 
 - Nộp hồ sơ phê duyệt sớm và luôn có khoảng đệm thời gian trong kế hoạch truyền thông, hậu cần.
 - Giữ quan hệ với nhiều đầu mối chuyên môn để có phương án thay thế.

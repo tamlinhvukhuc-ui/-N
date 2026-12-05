@@ -2,6 +2,7 @@
 
 - Trả lời bằng tiếng Việt.
 - Không dùng chữ "di sản" trong tên các hạng mục nội dung.
+- Khi nhắc tới giải đấu, luôn ghi đầy đủ tên: "Thiên Linh Tranh Vũ" Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026 (báo cáo tự áp qua `src/final-report/tengiai.py`; không đổi hashtag và lời kêu gọi trích nguyên văn).
 - Máy chạy của mỗi phiên là tạm thời: làm xong phần nào thì commit và push lên GitHub phần đó, để phiên khác và máy khác thấy được.
 - Trước khi bắt đầu, chạy `git pull` để lấy thay đổi từ các phiên khác.
 - Tài liệu, ghi chú để trong `docs/`; mã nguồn để trong `src/`.

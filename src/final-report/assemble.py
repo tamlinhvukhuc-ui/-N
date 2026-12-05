@@ -158,6 +158,8 @@ def rref(m):
     assert len(hits)==1,(typ,pre,hits)
     return f'{typ} {hits[0]}'
 full=re.sub(r'\[\[(Bảng|Hình)\|([^\]]+)\]\]',rref,full)
+import tengiai
+full=tengiai.apply(full)
 open(f'{OUT}/final-report-tam-linh-vu-khuc.md','w').write(full)
 print('Hình',cnt['Hình'],'Bảng',cnt['Bảng'],'viết tắt',len(acr))
 print('ref Bảng/Hình chưa đổi:',sorted(set(re.findall(r'(?:Hình|Bảng) \d+\.\d+',body)))[:30])
