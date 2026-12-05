@@ -59,6 +59,22 @@ FIXES=[
 ('"Thiên Linh Tranh Vũ" Bằng chữ: Một trăm mười bốn triệu một trăm bảy mươi nghìn đồng.\n:::','"Thiên Linh Tranh Vũ"\n:::\n\nBằng chữ: Một trăm mười bốn triệu một trăm bảy mươi nghìn đồng.',1),
 ('truyền thông online Ghi chú: các hạng mục thiết kế, content, quay phim và dựng video do thành viên nhóm dự án trực tiếp thực hiện nên không phát sinh chi phí thuê ngoài.\n:::','truyền thông online\n:::\n\nGhi chú: các hạng mục thiết kế, content, quay phim và dựng video do thành viên nhóm dự án trực tiếp thực hiện nên không phát sinh chi phí thuê ngoài.',1),
 ('| TỔNG KINH PHÍ HOẠT ĐỘNG TRUYỀN |  |  |  |  |  | 25.437.400 |\n| THÔNG ONLINE |  |  |  |  |  |  |','| TỔNG KINH PHÍ HOẠT ĐỘNG TRUYỀN THÔNG ONLINE |  |  |  |  |  | 25.437.400 |',1),
+# --- Số liệu nhóm cung cấp 05/12/2026
+('Chiến dịch tiếp cận khoảng \\[số\\] người dùng, tạo ra 621.763 lượt xem (tính đến ngày 24/11/2026), 30.000 lượt tương tác và hơn 150 nội dung do người dùng tự tạo (UGC).','Tính đến ngày 24/11/2026, chiến dịch tạo ra 621.763 lượt xem, 30.000 lượt tương tác và hơn 150 nội dung do người dùng tự tạo (UGC; số chính xác đang được nhóm tổng hợp). Meta Business Suite hiện không còn cung cấp chỉ số lượt tiếp cận (reach) cho trang, nên báo cáo dùng lượt xem làm chỉ số độ phủ.',1),
+('| Phát hành | Giai đoạn 2 (24/10– 06/11/2026) |','| Phát hành | Giai đoạn 2 (28/10 – 06/11/2026); poster phim đăng từ 24/10/2026 |',1),
+('- GĐ2 – Tam Linh Bách Luyện (24/10 – 06/11): poster phim (24/10),','- GĐ2 – Tam Linh Bách Luyện (28/10 – 06/11), tính cả các nội dung mở màn cho phim và booth đăng từ 24/10: poster phim (24/10),',1),
+('Tuy nhiên, số bài dự thi không đạt mục tiêu tối thiểu 30 bài:','Tuy nhiên, cuộc thi chỉ nhận được 15 bài dự thi, không đạt mục tiêu tối thiểu 30 bài:',1),
+('cùng 01 đoàn biểu diễn khai mạc. Công tác vận hành gồm 80 nhân sự BTC, 15 trọng tài chuyên môn và khu vực khán đài được bố trí 300 ghế ngồi.','cùng 01 đoàn biểu diễn khai mạc, với tổng cộng 245 vận động viên. Công tác vận hành gồm 80 nhân sự BTC, 15 trọng tài chuyên môn và khu vực khán đài được bố trí 300 ghế ngồi. Ước tính có khoảng 500 khán giả đến theo dõi, số ghế bố trí không đủ chỗ ngồi.',1),
+('Khu vực khán giả chỉ bố trí 150 ghế ngồi trong khi lượng sinh viên','Khu vực khán giả chỉ bố trí 300 ghế ngồi trong khi lượng sinh viên',1),
+('- Truyền thông trực tiếp tại Booth “Tam Linh Kỳ Nguyện” \\[Hàng ảnh trên — 4 ảnh ngang nhỏ + 1 ảnh lớn bên phải\\]\n- 4 ảnh nhỏ: Sinh viên','- Truyền thông trực tiếp tại Booth “Tam Linh Kỳ Nguyện”: trong hai ngày, booth thu được 500 lời chúc gửi các đoàn.\n- Hoạt động tại booth: sinh viên',1),
+('- 1 ảnh lớn bên phải: Cụm ấn phẩm','- Ấn phẩm trưng bày: cụm ấn phẩm',1),
+('Sinh viên và giảng viên ghé booth viết lời chúc gửi đến các đoàn, check-in','Sinh viên và giảng viên ghé booth viết lời chúc gửi đến các đoàn (tổng cộng 500 lời chúc), check-in',1),
+('| Fanpage Facebook, TikTok | 07/11/2026 |','| Fanpage Facebook, TikTok | 08/11/2026 |',1),
+# --- Phỏng vấn FCOC: đối chiếu với bản gỡ băng
+('Phó chủ nhiệm Nguyễn Thế Đức, thành viên Tuấn Phong |','Phó chủ nhiệm Nguyễn Thế Đức, thành viên Tuấn Phong và một thành viên chưa ghi tên trong bản ghi (4 người) |',1),
+('- Niềm tự hào: không chỉ đến từ tiếng vỗ tay mà từ khoảnh khắc “chinh phục được chính mình” khi làm chủ chiếc đầu lân và thực hiện thành công kỹ thuật khó.','- Niềm tự hào: một thành viên chia sẻ việc tập thể lực đến lúc nhấc được chiếc đầu lân và làm được động tác khiến bạn “rất hạnh phúc”; khoảnh khắc tự hào nhất là khi biểu diễn dịp Trung Thu, mọi người đứng dậy vỗ tay.',1),
+('- Tình anh em và truyền nghề: CLB đang thưa thành viên, việc huấn luyện gặp khó khăn; ban chuyên môn','- Tình anh em và truyền nghề: theo thành viên Tuấn Phong, CLB đang thưa thành viên, việc huấn luyện yếu hơn trước; ban chuyên môn',1),
+('- Về thế hệ trẻ: anh Nguyễn Thế Đức nhận định Gen Z có thể lực tốt nhưng một bộ phận tham gia vì sở thích nhất thời, chưa bền bỉ như thế hệ trước.','- Về thế hệ trẻ: anh Nguyễn Thế Đức nhận định Gen Z có thể lực tốt nhưng một bộ phận tham gia vì sở thích, trải nghiệm, chưa có nhiều đam mê và cống hiến. Một thành viên khác cho rằng Gen Z, Gen Alpha đón nhận bộ môn qua hình ảnh, video trên mạng xã hội với thái độ tích cực, cởi mở.\n- Truyền thống và hiện đại: anh Nguyễn Sỹ Long cho rằng điều quan trọng là “mang được giá trị bản sắc của Lân Sư Rồng cho xã hội”; thành viên Tuấn Phong nhắn người trẻ “tiếp tục giữ lửa cho truyền thống” và đến với bộ môn “một cách đam mê nhất”.',1),
 ]
 def apply(s):
     for old,new,n in FIXES:

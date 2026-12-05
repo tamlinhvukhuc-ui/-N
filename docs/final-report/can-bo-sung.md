@@ -85,3 +85,9 @@ Mỗi phụ lục phải được nhắc tới trong thân bài (theo hướng d
 | F5 | Chuỗi hint (3 bài đố trước khi ra mắt dự án) | **Đã sửa thành 20/09 – 28/09** (bảng tiến độ mục 4.1) và "bài hint đầu tiên ngày 20/09" (mục 4.3.2, Tóm tắt, 6.1). Giữ nguyên: việc "thiết kế chuỗi bài hint 19/09 – 25/09" (lịch làm việc, mục 4.2.2) và "89 bài từ 25/9" (kế hoạch tần suất đăng, mục 3.3.4) |
 | F6 | Nguồn kinh phí | **Đã sửa** câu ở mục 3.5.1 theo mục 4.3.1: Nhà trường và PDP hỗ trợ 49.500.000; 64.670.000 từ tài trợ và ngân sách Ban Tổ chức. Chưa ghi nguồn cho 34.943.662 chi phí truyền thông ngoài giải |
 | F7 | Tổng ngân sách | 149.113.662 (dự kiến) và 148.248.662 (thực tế): ghi rõ lý do chênh lệch ở 4.4 |
+
+## Cập nhật 05/12/2026 (theo số liệu nhóm gửi)
+
+**Đã đưa vào báo cáo:** lượt xem thay cho lượt tiếp cận (Meta không còn chỉ số reach; số liệu tính đến 24/11/2026); GĐ2 từ 28/10; 245 VĐV, 19 đoàn, khoảng 500 khán giả (300 ghế không đủ); 500 lời chúc; 15 bài Khắc Họa; bài chuyển nhịp 08/11; mã hóa phỏng vấn đối chiếu bản gỡ băng (4 người, có C5); bảng rủi ro 3.7 (D4); bảng RACI 4.2.1 (D2); kế hoạch giai đoạn khép lại 3.6 (D1); bảng đối chiếu SMART 5.2.1; hạn chế dữ liệu 6.2; bài học từng thành viên 6.3.
+
+**Còn chờ nhóm:** số UGC chính xác; số người theo dõi fanpage tăng thêm; thời lượng xem phim; ảnh chụp số liệu từng hoạt động; phản hồi các bên (5.3); ngày, địa điểm, người phụ trách buổi bàn giao và bộ tài liệu bàn giao (D3); tên thành viên FCOC thứ tư và ngày phỏng vấn (26/5 hay 01/6); các ô "Thực tế" còn [CẦN XÁC NHẬN DỮ LIỆU] trong bảng rủi ro 3.7; vai trò A trong bảng RACI.

@@ -10,8 +10,8 @@ PDF="$1"; S=src/final-report; D=docs/final-report
 T=$(mktemp -d); mkdir -p "$T/w/sec" "$T/img2"
 cp $S/*.py "$T/w/"
 ( cd "$T/w" && python3 extract.py "$PDF" blocks.json ../img2 && python3 elements.py blocks.json els.json >/dev/null && python3 assemble.py "$T/out" "$OLDPWD/$D/phan-viet-moi" )
-rm -rf "$D/img"; cp -r "$T/out/img" "$D/"; cp "$T/out/final-report-tam-linh-vu-khuc.md" "$D/"
-sed 's/<br>/⏎/g' "$D/final-report-tam-linh-vu-khuc.md" > "$T/src.md"
-( cd "$D" && pandoc "$T/src.md" -f markdown-yaml_metadata_block -t docx -o "$T/raw.docx" )
-python3 -I $S/style.py "$T/raw.docx" "$D/final-report-tam-linh-vu-khuc.docx"
-rm -rf "$T"; echo "Đã xuất $D/final-report-tam-linh-vu-khuc.docx"
+sed 's/<br>/⏎/g' "$T/out/final-report-tam-linh-vu-khuc.md" > "$T/src.md"
+[ -n "${KEEP_MD:-}" ] && cp "$T/out/final-report-tam-linh-vu-khuc.md" "$KEEP_MD"
+( cd "$T/out" && pandoc "$T/src.md" -f markdown-yaml_metadata_block -t docx -o "$T/raw.docx" )
+python3 -I $S/style.py "$T/raw.docx" "$D/FINAL-REPORT-TAM-LINH-VU-KHUC.docx"
+rm -rf "$T"; echo "Đã xuất $D/FINAL-REPORT-TAM-LINH-VU-KHUC.docx"

@@ -1,5 +1,7 @@
 # Vị trí cần sửa trong FINAL-REPORT-TAM-LINH-VU-KHUC.docx (05/12/2026)
 
+> Cập nhật 05/12/2026: các dòng 5, 6 và các số liệu GĐ2, ghế, lời chúc, bài dự thi, lượt tiếp cận đã được sửa trực tiếp trong file Word. Xem `can-bo-sung.md` phần "Cập nhật 05/12/2026" để biết mục còn chờ.
+
 Trong Word, bấm Ctrl+F rồi dán đoạn chữ ở cột "Tìm (Ctrl+F)" để nhảy tới đúng chỗ. Sắp theo thứ tự từ đầu đến cuối file.
 
 ## Quyết định trước khi sửa

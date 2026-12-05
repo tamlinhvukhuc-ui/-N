@@ -151,6 +151,13 @@ front=[fm('dau_bia'),PB,'::: {custom-style="Bìa"}\n \n:::',PB,fm('dau_xacnhan')
  '# DANH MỤC TỪ VIẾT TẮT\n\n| Từ viết tắt | Nghĩa |\n|---|---|\n'+'\n'.join(f'| {render.esc(a)} | {b} |' for a,b in acr)]
 end=[fm('cuoi_tltk'),fm('cuoi_phuluc')]
 full='\n\n'.join(front)+'\n\n'+body+'\n\n'+'\n\n'.join(end)+'\n'
+# ---- tham chiếu theo tên trong phần viết mới: [[Bảng|đầu chú thích]]
+def rref(m):
+    typ,pre=m.group(1),m.group(2)
+    hits=re.findall(r'^'+typ+r' (\d+)\. '+re.escape(pre),full,flags=re.M)
+    assert len(hits)==1,(typ,pre,hits)
+    return f'{typ} {hits[0]}'
+full=re.sub(r'\[\[(Bảng|Hình)\|([^\]]+)\]\]',rref,full)
 open(f'{OUT}/final-report-tam-linh-vu-khuc.md','w').write(full)
 print('Hình',cnt['Hình'],'Bảng',cnt['Bảng'],'viết tắt',len(acr))
 print('ref Bảng/Hình chưa đổi:',sorted(set(re.findall(r'(?:Hình|Bảng) \d+\.\d+',body)))[:30])

@@ -13,12 +13,13 @@
 
 ## Kết quả nổi bật
 
-- Giải "Thiên Linh Tranh Vũ" (21–22/11/2026): 19 đoàn, 02 nội dung, 22 lượt thi đấu, Hội đồng 15 trọng tài.
+- Giải "Thiên Linh Tranh Vũ" (21–22/11/2026): 19 đoàn, 245 vận động viên, 02 nội dung, 22 lượt thi đấu, Hội đồng 15 trọng tài; ước tính khoảng 500 khán giả (300 ghế BTC bố trí không đủ chỗ ngồi).
 - Khoảng 2000 người tham gia các hoạt động offline.
 - 621.763 lượt xem (tính đến ngày 24/11/2026) và 30.000 lượt tương tác.
-- Hơn 150 nội dung do người dùng tạo; hashtag #TamLinhVuKhuc và #ThienLinhTranhVu2026 được dùng trong hơn 150 bài đăng.
+- Booth "Tam Linh Kỳ Nguyện" thu 500 lời chúc; cuộc thi "Tam Linh Khắc Họa" nhận 15 bài dự thi.
+- Hơn 150 nội dung do người dùng tạo (số chính xác đang được nhóm tổng hợp); hashtag #TamLinhVuKhuc và #ThienLinhTranhVu2026 được dùng trong hơn 150 bài đăng.
 - Fanpage đăng 112 bài (20/09–04/12/2026); phim tài liệu "Tam Linh Bách Luyện" dài 11 phút 19 giây.
-- Lượt tiếp cận: **[CẦN XÁC NHẬN DỮ LIỆU]** (bản gốc để trống).
+- Số liệu trên tính đến ngày 24/11/2026. Meta Business Suite hiện không còn cung cấp chỉ số lượt tiếp cận (reach) cho trang, nên báo cáo dùng lượt xem (views) làm chỉ số độ phủ.
 
 ## Về chúng tôi (About Us)
 
