@@ -34,11 +34,13 @@ Hà Nội, tháng 12/2026
 |--|--------|--------------|---|
 | 1 | Fanpage "Tam Linh Vũ Khúc" | Quyền quản trị trang, lịch sử bài đăng, hướng dẫn vận hành | Phần I |
 | 2 | Kênh TikTok "Tam Linh Vũ Khúc" | Thông tin đăng nhập, email và số điện thoại khôi phục, hướng dẫn vận hành | Phần I |
-| 3 | Kho tư liệu | Phim tài liệu "Tam Linh Bách Luyện", video, ảnh gốc, file thiết kế, bộ nhận diện | Phần I |
-| 4 | Kế hoạch nội dung bốn mùa | Lịch nội dung đề xuất để duy trì hai kênh sau dự án | Phần II |
-| 5 | Quy chuẩn tổ chức giải thường niên | Quy chuẩn vận hành giải "Thiên Linh Tranh Vũ" từ lần thứ II, kèm quản trị rủi ro pháp lý và an toàn | Phần III |
+| 3 | Kho tư liệu | Phim tài liệu "Tam Linh Bách Luyện", video, ảnh gốc, hồ sơ giải | Phần I |
+| 4 | Bộ nhận diện dự án "Tam Linh Vũ Khúc" | Logo, bảng màu, typography, Key Visual, hình tượng, frame avatar, mẫu ấn phẩm và video | Phần II |
+| 5 | Bộ nhận diện giải "Thiên Linh Tranh Vũ" | Key Visual, font, hình tượng, frame avatar, toàn bộ ấn phẩm online và offline của giải | Phần II |
+| 6 | Kế hoạch nội dung bốn mùa | Lịch nội dung đề xuất để duy trì hai kênh sau dự án | Phần III |
+| 7 | Quy chuẩn tổ chức giải thường niên | Quy chuẩn vận hành giải "Thiên Linh Tranh Vũ" từ lần thứ II, kèm quản trị rủi ro pháp lý và an toàn | Phần IV |
 
-**Hạng mục không bàn giao: quan hệ tài trợ.** Thỏa thuận với các nhà tài trợ của giải lần thứ I (Công ty Cổ phần DL Media Group, Trung tâm Ngoại ngữ BlueSky) chỉ có hiệu lực đến hết dự án, nên không chuyển sang FCOC. Từ lần thứ II, FCOC tự xây dựng hồ sơ và đàm phán tài trợ mới; số liệu của giải lần thứ I tại Phần III có thể dùng làm hồ sơ năng lực.
+**Hạng mục không bàn giao: quan hệ tài trợ.** Thỏa thuận với các nhà tài trợ của giải lần thứ I (Công ty Cổ phần DL Media Group, Trung tâm Ngoại ngữ BlueSky) chỉ có hiệu lực đến hết dự án, nên không chuyển sang FCOC. Từ lần thứ II, FCOC tự xây dựng hồ sơ và đàm phán tài trợ mới; số liệu của giải lần thứ I tại Phần IV có thể dùng làm hồ sơ năng lực.
 
 # PHẦN I. BÀN GIAO FANPAGE, TIKTOK VÀ KHO TƯ LIỆU
 
@@ -93,7 +95,7 @@ Nội dung hiệu quả nhất trong chiến dịch, dùng làm tham chiếu khi
 | 1 | Phim tài liệu "Tam Linh Bách Luyện" (11 phút 19 giây), bản dựng cuối và footage gốc | Quay với nghệ nhân chế tác đầu Lân của MPM Store, HLV và VĐV Đoàn Lân Sư Rồng Tứ Kỳ – Hà Nội | ☐ |
 | 2 | Video đã đăng (Tam Linh Khí Fact, POV, trailer, recap) và file dựng | Dùng lại để cắt video ngắn cho các mùa sau | ☐ |
 | 3 | Ảnh giải "Thiên Linh Tranh Vũ", booth "Tam Linh Kỳ Nguyện" và hậu trường | | ☐ |
-| 4 | Bộ nhận diện: logo, Key Visual, bảng màu, khung ảnh đại diện, mẫu thiết kế | Nhận diện giải dùng màu cam vàng, font Unbounded và Sacviet | ☐ |
+| 4 | Bộ nhận diện dự án và giải | Danh mục chi tiết tại Phần II | ☐ |
 | 5 | Bộ hướng dẫn nội dung Facebook, TikTok và người dẫn video (VJ) | Mục 3.3.3 báo cáo dự án | ☐ |
 | 6 | Lịch đăng bài và bảng số liệu các kênh | | ☐ |
 | 7 | Phiếu đồng thuận sử dụng hình ảnh, thông tin của người tham gia phỏng vấn | Chỉ dùng hình ảnh trong phạm vi người đó đã đồng ý | ☐ |
@@ -116,7 +118,65 @@ Nội dung hiệu quả nhất trong chiến dịch, dùng làm tham chiếu khi
 | Kiểm duyệt | Mọi bài qua người phụ trách kênh duyệt trước khi đăng; nội dung chuyên môn (kỹ thuật, nghi thức, lịch sử) qua HLV Trần Quân duyệt |
 | Dùng AI | Được dùng AI hỗ trợ viết bài nhưng không lạm dụng; người duyệt chịu trách nhiệm về nội dung cuối |
 
-# PHẦN II. KẾ HOẠCH NỘI DUNG BỐN MÙA
+# PHẦN II. BÀN GIAO BỘ NHẬN DIỆN DỰ ÁN VÀ GIẢI ĐẤU
+
+## 1. Nguyên tắc bàn giao
+
+- Bàn giao toàn bộ bộ nhận diện của dự án "Tam Linh Vũ Khúc" và của giải "Thiên Linh Tranh Vũ", gồm **file gốc có thể chỉnh sửa** (định dạng theo phần mềm nhóm đã dùng) và **bản xuất** (PNG nền trong suốt cho logo, PNG/JPG cho ấn phẩm mạng xã hội, PDF cho ấn phẩm in).
+- Các hạng mục thiết kế do thành viên nhóm dự án trực tiếp thực hiện. Sau bàn giao, FCOC được sử dụng và chỉnh sửa bộ nhận diện cho hai kênh và cho các mùa giải tiếp theo; thành viên nhóm giữ quyền đưa sản phẩm vào hồ sơ năng lực cá nhân. **[CẦN XÁC NHẬN]** hai bên thống nhất điều khoản này tại buổi bàn giao.
+- Font chữ: Unbounded (phát hành miễn phí trên Google Fonts); Sacviet **[CẦN XÁC NHẬN giấy phép sử dụng]**. Bàn giao kèm file font hoặc đường dẫn tải.
+- Logo của đơn vị tổ chức, nhà tài trợ và đơn vị bảo trợ trên ấn phẩm giải lần thứ I chỉ dùng cho mùa giải đó. Từ lần thứ II, gỡ logo nhà tài trợ cũ và thay bằng cụm logo của mùa giải mới.
+- Thư mục bộ nhận diện chia hai nhánh: "01_Tam Linh Vũ Khúc" và "02_Thiên Linh Tranh Vũ", mỗi nhánh có thư mục "File gốc" và "Bản xuất".
+
+## 2. Bộ nhận diện dự án "Tam Linh Vũ Khúc"
+
+<<Bảng|Danh mục bộ nhận diện dự án "Tam Linh Vũ Khúc">>
+
+| STT | Thành tố | Mô tả và quy định sử dụng | Hoàn thành |
+|--|------|--------------|----|
+| 1 | Logo | Cụm chữ "TAM LINH VŨ KHÚC" xếp dọc bốn dòng; nét dọc đầu mỗi dòng nối thành thân tre có đốt và lá; dấu ngã chữ "Vũ" và dấu sắc chữ "Khúc" vẽ thành nét cọ.⏎Phiên bản chính: vàng kim trên nền đỏ. Phiên bản phụ: chữ đỏ trên nền vàng, dùng cho avatar và Key Visual bản ngang. | ☐ |
+| 2 | Bảng màu | Đỏ giấy bồi #711717 (nền chủ đạo); Vàng kim #D4AF37 (logo, line-art, chữ trên nền đỏ); Vàng đậm #DBAD00 (tên các hoạt động). Đỏ giấy bồi và vàng kim dùng thống nhất trên mọi ấn phẩm. | ☐ |
+| 3 | Typography tên hoạt động | Tên hoạt động dùng chung cấu trúc logo: chữ xếp dọc, thân tre bên trái, màu vàng đậm (đã có Tam Linh Khắc Họa, Tam Linh Bách Luyện). Hoạt động mới của kênh có thể đặt tên theo cùng cấu trúc. | ☐ |
+| 4 | Key Visual | Bản dọc và bản ngang; nền đỏ trầm có vân giấy, mây cuộn ở nền và chân hình. | ☐ |
+| 5 | Hình tượng biểu trưng | Nét line-art vàng kim đơn sắc: ba linh vật Lân, Sư, Rồng; nhóm người làm nghề vẽ dạng bóng, không chi tiết gương mặt (VĐV nâng đầu lân, VĐV trên cọc Mai Hoa Thung, nhạc công đánh trống, VĐV cầm gậy rồng). Có thể tách lẻ từng hình để dùng cho bài đăng. | ☐ |
+| 6 | Avatar và frame avatar | Avatar fanpage (logo đỏ trên nền vàng); frame avatar để trống vòng tròn cho người dùng ghép ảnh, logo ở dưới. | ☐ |
+| 7 | Mẫu ấn phẩm mạng xã hội | Mẫu bài graphic, ảnh bìa fanpage, thumbnail video. | ☐ |
+| 8 | Ấn phẩm phim "Tam Linh Bách Luyện" | Poster, standee phim, thumbnail, ảnh đếm ngược; giữ lời cảm ơn đơn vị đồng hành sản xuất (MPM Store, Đoàn Lân Sư Rồng Tứ Kỳ – Hà Nội) khi đăng lại. | ☐ |
+| 9 | Ấn phẩm booth "Tam Linh Kỳ Nguyện" | Standee dự án, bảng formex 85 x 200 cm, khung check-in, sticker dự án. | ☐ |
+| 10 | Mẫu video | Logo xuất hiện trên toàn bộ video; tiêu đề, phụ đề theo bảng màu. Xuất MP4, Full HD 1080p, 30 FPS; bản ngang 16:9 cho Facebook, bản dọc 9:16 cho TikTok và Reels. | ☐ |
+
+## 3. Bộ nhận diện giải "Thiên Linh Tranh Vũ"
+
+<<Bảng|Danh mục bộ nhận diện giải "Thiên Linh Tranh Vũ">>
+
+| STT | Thành tố | Mô tả và quy định sử dụng | Hoàn thành |
+|--|------|--------------|----|
+| 1 | Màu sắc | Màu chủ đạo Cam vàng #F4A830, giữ tông đỏ của dự án; nền đỏ thẫm có đốm sáng và nét vẽ phát sáng. | ☐ |
+| 2 | Font và tên giải | Font chính Unbounded, font phụ Sacviet; tên giải viết thư pháp màu trắng ở trung tâm Key Visual. | ☐ |
+| 3 | Key Visual | Bản dọc và bản ngang; dùng đồng bộ cho ấn phẩm online và offline. | ☐ |
+| 4 | Hình tượng | Lân lông vàng cam và Rồng đỏ vảy vàng, tương ứng hai nội dung thi Lân Địa Bửu và Rồng truyền thống. | ☐ |
+| 5 | Frame avatar | Frame Ban Tổ chức (cụm logo đơn vị tổ chức ở trên, vòng tròn ảnh ở giữa, tên giải ở dưới) kèm caption mẫu; frame riêng cho cán bộ đồng hành; đăng trên khunghinh.net. | ☐ |
+| 6 | Ấn phẩm mạng xã hội | Poster hé lộ, kick-off, poster giải; giới thiệu Hội đồng trọng tài, đơn vị tổ chức; agenda, thứ tự thi đấu, hướng dẫn di chuyển; mẫu live update, kết quả, tri ân. Kích thước 1200 x 1200 px hoặc 1200 x 800 px. | ☐ |
+| 7 | Ấn phẩm sân khấu và màn hình | Backdrop sân khấu 4 x 8 m; backdrop check-in 3 x 6 m; Key Visual cho màn LED và màn TV cánh khu vực thi đấu. | ☐ |
+| 8 | Cờ | Cờ lưu niệm trao các đoàn; cờ giải thưởng; cờ "Tam Linh Kỳ Nguyện" in hai mặt (mặt trước logo các đoàn, mặt sau lời chúc thu tại booth). | ☐ |
+| 9 | Giải thưởng và vinh danh | Cúp, huy chương và dây huy chương, decan bục trao huy chương; certificate cho đoàn đạt giải, trọng tài và đơn vị bảo trợ chuyên môn. | ☐ |
+| 10 | Ấn phẩm vận hành | Bảng tên đội; thẻ tên Ban Tổ chức theo ban; áo Ban Tổ chức và trọng tài. | ☐ |
+
+## 4. Cập nhật bộ nhận diện giải cho các mùa sau
+
+| Thành tố | Giữ nguyên | Cập nhật mỗi mùa |
+|------|----------|----------|
+| Màu, font, hình tượng Lân và Rồng | ✔ | |
+| Tên giải "Thiên Linh Tranh Vũ" và thông điệp | ✔ | |
+| Dòng "lần thứ I năm 2026" | | Đổi theo lần thứ và năm của mùa mới |
+| Hashtag #ThienLinhTranhVu2026 | | Đổi năm |
+| Cụm logo đơn vị tổ chức, nhà tài trợ, bảo trợ | | Thay theo mùa mới; gỡ logo nhà tài trợ cũ |
+| Cờ "Tam Linh Kỳ Nguyện", bảng tên đội, certificate | | In lại theo danh sách đoàn và lời chúc của mùa mới |
+| Ngày, địa điểm trên poster, backdrop, agenda | | Cập nhật theo kế hoạch mùa mới |
+
+Giữ nguyên màu, font và hình tượng qua các mùa giúp người xem nhận ra giải ngay từ ấn phẩm đầu tiên, và giúp các đoàn đã tham gia lần thứ I dễ tìm lại thông tin.
+
+# PHẦN III. KẾ HOẠCH NỘI DUNG BỐN MÙA
 
 Lân Sư Rồng có hai mùa biểu diễn cao điểm là Tết Nguyên đán và Trung Thu, trong khi thông điệp của dự án là sự khổ luyện quanh năm. Kế hoạch dưới đây chia năm thành bốn mùa để hai kênh có nội dung đều đặn: mùa cao điểm tận dụng sự quan tâm của công chúng, mùa thấp điểm kể chuyện tập luyện và chuẩn bị cho giải thường niên. Các ý tưởng dựa trên những định dạng đã dùng trong dự án và kho tư liệu ở Phần I.
 
@@ -137,7 +197,7 @@ Lân Sư Rồng có hai mùa biểu diễn cao điểm là Tết Nguyên đán v
 
 **Phân công đề xuất trong FCOC:** một người phụ trách kênh (lên lịch, viết, duyệt), một người phụ trách hình ảnh và video, HLV Trần Quân duyệt nội dung chuyên môn. **[CẦN BỔ SUNG]** họ tên người phụ trách.
 
-# PHẦN III. QUY CHUẨN TỔ CHỨC GIẢI "THIÊN LINH TRANH VŨ" THƯỜNG NIÊN
+# PHẦN IV. QUY CHUẨN TỔ CHỨC GIẢI "THIÊN LINH TRANH VŨ" THƯỜNG NIÊN
 
 ## 1. Thông tin chuẩn của giải
 
@@ -269,8 +329,10 @@ Hai bên thống nhất bàn giao các hạng mục sau:
 | 2 | Tài khoản TikTok "Tam Linh Vũ Khúc" (đã đổi email, số điện thoại, mật khẩu) | ☐ Đã bàn giao | |
 | 3 | Email dự án (nếu có) | ☐ Đã bàn giao | |
 | 4 | Kho tư liệu (Phần I, mục 3) | ☐ Đã bàn giao | |
-| 5 | Kế hoạch nội dung bốn mùa (Phần II) | ☐ Đã bàn giao | |
-| 6 | Quy chuẩn tổ chức giải thường niên (Phần III) | ☐ Đã bàn giao | |
+| 5 | Bộ nhận diện dự án "Tam Linh Vũ Khúc": file gốc và bản xuất (Phần II) | ☐ Đã bàn giao | |
+| 6 | Bộ nhận diện giải "Thiên Linh Tranh Vũ": file gốc và bản xuất (Phần II) | ☐ Đã bàn giao | |
+| 7 | Kế hoạch nội dung bốn mùa (Phần III) | ☐ Đã bàn giao | |
+| 8 | Quy chuẩn tổ chức giải thường niên (Phần IV) | ☐ Đã bàn giao | |
 
 Quan hệ tài trợ của dự án kết thúc cùng dự án và không thuộc phạm vi bàn giao.
 
