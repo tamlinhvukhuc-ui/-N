@@ -22,6 +22,6 @@ Các hạn chế của dự án được chia thành ba nhóm: hạn chế trong
 
 **Chưa đo được thay đổi về thái độ (chủ quan).** Nhóm chưa thực hiện khảo sát sau chiến dịch và phỏng vấn sâu vận động viên sau giải như kế hoạch đánh giá tại mục 3.2.2, nên chưa có dữ liệu đo thay đổi về thái độ của công chúng.
 
-**Số liệu ước tính (chủ quan).** Số khán giả tại giải là ước tính (khoảng 500 người), chưa có số liệu check-in; số nội dung do người dùng tạo đang được nhóm tổng hợp.
+**Số liệu ước tính (chủ quan).** Số khán giả tại giải là ước tính (khoảng 500 người), chưa có số liệu check-in.
 
 **Mẫu khảo sát chưa đại diện (chủ quan).** Mẫu khảo sát trước chiến dịch nghiêng về học sinh 15–18 tuổi (mục 1.5.2), nên kết quả chưa đại diện cho toàn bộ nhóm công chúng mục tiêu.

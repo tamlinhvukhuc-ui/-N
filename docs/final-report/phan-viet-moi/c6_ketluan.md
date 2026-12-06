@@ -20,7 +20,7 @@ Nhóm giữ vai trò chủ chốt xuyên suốt chiến dịch, từ khâu nghi�
 
 #### 6.1.1.3 Tạo cơ hội để cộng đồng cùng kể chuyện
 
-Chiến dịch không chỉ đăng nội dung từ phía nhóm mà còn mở không gian để chính người trong nghề lên tiếng. Các đoàn gửi về 14 video tự giới thiệu trước giải; thành viên các đoàn dùng ấn phẩm "Khi hùng âm Tam Linh vang dội" để tạo nội dung riêng trên TikTok (nhiều bài từ hơn 1.000 đến hơn 7.300 lượt xem). Báo cáo ghi nhận hơn 150 nội dung do người dùng tạo. Theo số liệu ghi trong báo cáo, khoảng 2000 người tham gia các hoạt động offline; các kênh đạt 621.763 lượt xem (tính đến ngày 24/11/2026) và 30.000 lượt tương tác.
+Chiến dịch không chỉ đăng nội dung từ phía nhóm mà còn mở không gian để chính người trong nghề lên tiếng. Các đoàn gửi về 14 video tự giới thiệu trước giải; thành viên các đoàn dùng ấn phẩm "Khi hùng âm Tam Linh vang dội" để tạo nội dung riêng trên TikTok (nhiều bài từ hơn 1.000 đến hơn 7.300 lượt xem). Chiến dịch ghi nhận hơn 210 nội dung do người dùng tạo. Theo số liệu ghi trong báo cáo, khoảng 2000 người tham gia các hoạt động offline; các kênh đạt 621.763 lượt xem (tính đến ngày 24/11/2026) và 30.000 lượt tương tác.
 
 ### 6.1.2 Điểm hạn chế
 

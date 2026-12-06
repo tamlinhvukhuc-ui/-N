@@ -8,7 +8,7 @@ Bảng dưới đây đặt từng mục tiêu SMART tại mục 3.2.2 cạnh k�
 | Lượt tiếp cận | 500.000 | Meta Business Suite không còn cung cấp chỉ số lượt tiếp cận cho trang; nhóm dùng lượt xem làm chỉ số độ phủ thay thế | Không đo được | Mục 2.1.1 |
 | Lượt xem | 1.000.000 | 621.763 | Đạt khoảng 62% | Mục 2.1.1 |
 | Lượt tương tác | Hơn 50.000 | 30.000 | Đạt 60% | Mục 2.1.1 |
-| Nội dung do người dùng tạo (UGC) | 150 | Hơn 150 (số chính xác đang được nhóm tổng hợp) | Đạt | Mục 2.1.1 |
+| Nội dung do người dùng tạo (UGC) | 150 | Hơn 210 | Đạt | Mục 2.1.1 |
 | Người theo dõi fanpage | Tăng 1.000 | Khoảng 3.000 (fanpage lập mới cho dự án; số liệu tháng 12/2026) | Vượt | – |
 | Người theo dõi TikTok | Tăng 500 | 1.877 (số liệu tháng 12/2026) | Vượt | Mục 4.2.3 |
 | **Hoạt động** | | | | |
