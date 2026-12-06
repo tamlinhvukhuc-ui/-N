@@ -684,7 +684,7 @@ Eligibility and format || - Individuals; each entry must include all three sacre
 Judging criteria (100 points) || Theme, concept, creativity, aesthetics and cultural value.
 Prize structure || 01 First Prize (3,000,000 VND), 02 Second Prizes (500,000 VND), 05 Third Prizes (200,000 VND), 01 People's Choice Award (500,000 VND); total value of 5,500,000 VND.
 Timeline || - Submissions: 9–18 October 2026. ¶ - Preliminary screening: 19 October 2026. ¶ - Public voting: 19–20 October 2026. ¶ - Announcement of results: 21 October 2026.
-Actual adjustment || Because the contest required in-depth knowledge of the colours and motifs of the art form, the submitted entries still contained inaccurate details and posed a communication risk if published. On 20 October 2026 the team converted the activity into "Tam Linh Kỳ Nguyện" so that everyone could take part by sending a well-wish to the troupes; the flags presented to the troupes were created from the collected well-wishes instead of the first-prize entry (Section 4.5.6).
+Actual adjustment || Because the contest required in-depth knowledge of the colours and motifs of the art form, the submitted entries still contained inaccurate details and posed a communication risk if published. On 20 October 2026 the team converted the activity into "Tam Linh Kỳ Nguyện" so that everyone could take part by sending a well-wish to the troupes; the flags presented to the troupes were created from the collected well-wishes instead of the first-prize entry (Section 4.5.1).
 :::
 
 <<TB|Table 35. Overview of the "Tam Linh Khắc Họa" contest>>
@@ -1000,12 +1000,12 @@ Activity || Risk || Level || Contingency plan || Actual outcome
  || Copyright infringement or use of AI || High || Preliminary screening; require original files or evidence of the creative process || Occurred: entries were screened and violations notified before the activity was converted into "Tam Linh Kỳ Nguyện" from 20 October 2026 (Section 4.2.2)
 Fanpage, TikTok || Errors in technical knowledge or tournament information || High || The expert advisors and FCOC review content before publication; correct or remove posts when errors are found || Did not occur
  || Videos lack appeal in the first three seconds || High || Open with a curiosity-provoking question and festival drum sounds; subtitles || Views reached approximately 62% of the target (Section 5.2.1)
-Unforeseen risks || The proposal was defended before two units and the tournament dates were adjusted three times (30–31 October → 28–29 November → 21–22 November 2026) owing to a change in university policy, the approval lead-time rule and the schedule of the 10th National Sports Games || – || Not included in the original plan || Updated the documentation for each department; adjusted the communication and logistics timeline (Table 79; Section 4.5.1)
- || The originally intended professional patron was unable to participate || – || Not included in the original plan || Connected with the Tứ Kỳ Hà Nội Lion and Dragon Dance Troupe; added 02 expert advisors and nationally certified referees (Table 79; Section 4.5.2)
- || Entries to the "Tam Linh Khắc Họa" contest contained inaccurate colours and motifs, posing a communication risk if published || – || Not included in the original plan || Converted into "Tam Linh Kỳ Nguyện" from 20 October 2026; the flags presented to the troupes were created from the collected well-wishes instead of the first-prize entry (Section 4.5.6)
+Unforeseen risks || Entries to the "Tam Linh Khắc Họa" contest contained inaccurate colours and motifs, posing a communication risk if published || – || Not included in the original plan || Converted into "Tam Linh Kỳ Nguyện" from 20 October 2026; the flags presented to the troupes were created from the collected well-wishes instead of the first-prize entry (Section 4.5.1)
+ || The proposal was defended before two units and the tournament dates were adjusted three times (30–31 October → 28–29 November → 21–22 November 2026) owing to a change in university policy, the approval lead-time rule and the schedule of the 10th National Sports Games || – || Not included in the original plan || Updated the documentation for each department; adjusted the communication and logistics timeline (Table 79; Section 4.5.2)
+ || The originally intended professional patron was unable to participate || – || Not included in the original plan || Connected with the Tứ Kỳ Hà Nội Lion and Dragon Dance Troupe; added 02 expert advisors and nationally certified referees (Table 79; Section 4.5.3)
 :::
 
-The first two unforeseen risks involved parties outside the team (the university and the professional partner); the third stemmed from the specialized nature of the discipline. The lessons learned are presented in Section 6.3.
+The first unforeseen risk stemmed from the specialized nature of the discipline; the other two involved parties outside the team (the university and the professional partner). The lessons learned are presented in Section 6.3.
 
 ## Chapter III Conclusion
 

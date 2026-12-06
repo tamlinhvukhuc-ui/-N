@@ -8,7 +8,7 @@ Một cuộc thi đòi hỏi hiểu biết chuyên sâu về tạo hình linh v�
 
 #### 6.3.1.2 Đối chiếu lịch với quy định phê duyệt và lịch của ngành ngay từ đầu
 
-Lịch giải phải điều chỉnh ba lần (mục 4.5.1). Quy định bảo vệ đề án trước kick-off ít nhất 01 tháng, lịch Đại hội Thể dục Thể thao toàn quốc và lịch thi cuối kỳ của sinh viên đều ảnh hưởng trực tiếp đến ngày tổ chức. Trước khi chốt lịch, cần rà các mốc này và luôn có ngày dự phòng; kế hoạch truyền thông và hậu cần cũng cần khoảng đệm cho những thay đổi như vậy.
+Lịch giải phải điều chỉnh ba lần (mục 4.5.2). Quy định bảo vệ đề án trước kick-off ít nhất 01 tháng, lịch Đại hội Thể dục Thể thao toàn quốc và lịch thi cuối kỳ của sinh viên đều ảnh hưởng trực tiếp đến ngày tổ chức. Trước khi chốt lịch, cần rà các mốc này và luôn có ngày dự phòng; kế hoạch truyền thông và hậu cần cũng cần khoảng đệm cho những thay đổi như vậy.
 
 #### 6.3.1.3 Chuẩn bị phương án thay thế cho đối tác chuyên môn
 
@@ -24,7 +24,7 @@ Meta Business Suite không còn cung cấp chỉ số lượt tiếp cận nên 
 
 #### 6.3.1.6 Thiết kế bộ nhận diện có khả năng mở rộng
 
-Khi giải được Nhà trường xem là sự kiện độc lập, nhóm phải đổi tên gọi và key visual giữa chừng, đồng thời xin để dự án vẫn được ghi nhận là đơn vị đồng tổ chức (mục 4.5.5). Bộ nhận diện của một dự án có sự kiện lớn nên được thiết kế sẵn khả năng tách thành nhận diện riêng mà vẫn giữ liên kết với dự án, và vai trò của dự án trong truyền thông của sự kiện cần được thống nhất với các bên ngay từ khi bảo vệ đề án.
+Khi giải được Nhà trường xem là sự kiện độc lập, nhóm phải đổi tên gọi và key visual giữa chừng, đồng thời xin để dự án vẫn được ghi nhận là đơn vị đồng tổ chức (mục 4.5.6). Bộ nhận diện của một dự án có sự kiện lớn nên được thiết kế sẵn khả năng tách thành nhận diện riêng mà vẫn giữ liên kết với dự án, và vai trò của dự án trong truyền thông của sự kiện cần được thống nhất với các bên ngay từ khi bảo vệ đề án.
 
 ### 6.3.2 Bài học của từng thành viên
 
@@ -36,7 +36,7 @@ Việc bảo vệ đề án với hai đơn vị và điều chỉnh lịch ba l
 
 #### 6.3.2.2 Lê Hải Ngân – Trưởng ban Truyền thông và Thiết kế, Trưởng ban Truyền thông giải
 
-Cuộc thi "Tam Linh Khắc Họa" nhận 15 bài so với mục tiêu 30 bài, dù các bài truyền thông của cuộc thi đạt 40.329 lượt xem. Lượt xem cao chưa chắc dẫn đến tham gia khi hoạt động đòi hỏi kiến thức chuyên sâu, nên cần thử rào cản tham gia trước khi chốt hình thức. Lượt xem đạt khoảng 62% và lượt tương tác đạt 60% mục tiêu; mục tiêu truyền thông số nên được đặt từ số liệu thực tế của kênh sau vài tuần đầu, rồi điều chỉnh theo giai đoạn. Kiểm duyệt nội dung chuyên môn với cố vấn trước khi đăng giúp giữ đúng kiến thức về bộ môn, nhưng cần tính thời gian duyệt vào timeline đăng bài. Với hoạt động mời công chúng sáng tác về bộ môn, cần cung cấp sẵn tư liệu về màu sắc, họa tiết của từng linh vật và có bước duyệt chuyên môn trước khi đăng bình chọn, vì các bài dự thi "Tam Linh Khắc Họa" gửi về còn chi tiết chưa đúng (mục 4.5.6).
+Cuộc thi "Tam Linh Khắc Họa" nhận 15 bài so với mục tiêu 30 bài, dù các bài truyền thông của cuộc thi đạt 40.329 lượt xem. Lượt xem cao chưa chắc dẫn đến tham gia khi hoạt động đòi hỏi kiến thức chuyên sâu, nên cần thử rào cản tham gia trước khi chốt hình thức. Lượt xem đạt khoảng 62% và lượt tương tác đạt 60% mục tiêu; mục tiêu truyền thông số nên được đặt từ số liệu thực tế của kênh sau vài tuần đầu, rồi điều chỉnh theo giai đoạn. Kiểm duyệt nội dung chuyên môn với cố vấn trước khi đăng giúp giữ đúng kiến thức về bộ môn, nhưng cần tính thời gian duyệt vào timeline đăng bài. Với hoạt động mời công chúng sáng tác về bộ môn, cần cung cấp sẵn tư liệu về màu sắc, họa tiết của từng linh vật và có bước duyệt chuyên môn trước khi đăng bình chọn, vì các bài dự thi "Tam Linh Khắc Họa" gửi về còn chi tiết chưa đúng (mục 4.5.1).
 
 #### 6.3.2.3 Ngô Bảo Ngân – Trưởng ban Quan hệ Công chúng, phụ trách nhân sự giải
 

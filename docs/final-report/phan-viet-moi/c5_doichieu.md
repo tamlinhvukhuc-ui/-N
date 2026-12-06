@@ -12,7 +12,7 @@ Bảng dưới đây đặt từng mục tiêu SMART tại mục 3.2.2 cạnh k�
 | Người theo dõi fanpage | Tăng 1.000 | Khoảng 3.000 (fanpage lập mới cho dự án; số liệu tháng 12/2026) | Vượt | – |
 | Người theo dõi TikTok | Tăng 500 | 1.877 (số liệu tháng 12/2026) | Vượt | Mục 4.2.3 |
 | **Hoạt động** | | | | |
-| Bài dự thi "Tam Linh Khắc Họa" | Tối thiểu 30 bài | 15 bài; ngày 20/10/2026 chuyển sang hoạt động "Tam Linh Kỳ Nguyện" | Đạt 50% | Mục 4.2.2, 4.5.6 |
+| Bài dự thi "Tam Linh Khắc Họa" | Tối thiểu 30 bài | 15 bài; ngày 20/10/2026 chuyển sang hoạt động "Tam Linh Kỳ Nguyện" | Đạt 50% | Mục 4.2.2, 4.5.1 |
 | Booth "Tam Linh Kỳ Nguyện" | 2 địa điểm; đủ lời chúc để in cờ cho các đoàn | Sảnh Alpha (26/10) và sảnh Delta (27/10/2026); thu 500 lời chúc | Đạt | Mục 4.3.1 |
 | Người tham gia các hoạt động | 2.000 | Khoảng 2.000 người tham gia các hoạt động offline | Đạt | Mục 2.1.1 |
 | **Giải "Thiên Linh Tranh Vũ"** | | | | |
@@ -26,6 +26,6 @@ Bảng dưới đây đặt từng mục tiêu SMART tại mục 3.2.2 cạnh k�
 - **M – Đo lường được:** lượt xem, lượt tương tác lấy từ Meta Business Suite và TikTok Analytics; số đoàn, vận động viên lấy từ danh sách đăng ký; lời chúc và bài dự thi được thống kê trực tiếp. Chỉ số lượt tiếp cận không đo được do Meta Business Suite không còn cung cấp; số khán giả là ước tính, chưa có số liệu check-in.
 - **A – Khả thi:** mục tiêu về giải đấu được đặt sát với năng lực tổ chức và mạng lưới đối tác. Mục tiêu 1.000.000 lượt xem và 30 bài dự thi đặt cao so với kết quả thực tế; đây là điểm cần cân nhắc khi đặt mục tiêu cho các dự án tương tự.
 - **R – Phù hợp:** giải đấu với 19 đoàn và 245 vận động viên tạo được sân chơi thi đấu cho cộng đồng Lân Sư Rồng phía Bắc, đúng với định hướng "Chạm Tam Linh, Vinh Tâm Sức".
-- **T – Có thời hạn:** các hoạt động diễn ra trong khung 01/10–12/12/2026; riêng lịch giải phải điều chỉnh ba lần trước khi chốt ngày 21–22/11/2026 (mục 4.5.1).
+- **T – Có thời hạn:** các hoạt động diễn ra trong khung 01/10–12/12/2026; riêng lịch giải phải điều chỉnh ba lần trước khi chốt ngày 21–22/11/2026 (mục 4.5.2).
 
 > **[CẦN BỔ SUNG]** Hướng dẫn GRA497 yêu cầu ảnh chụp màn hình số liệu (Meta Business Suite, TikTok Analytics) kèm theo bảng này.

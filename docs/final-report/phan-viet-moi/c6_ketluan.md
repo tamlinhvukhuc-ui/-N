@@ -30,6 +30,6 @@ Một số chỉ số chưa đạt mục tiêu tại thời điểm ghi nhận: 
 
 #### 6.1.2.2 Tiến độ và dữ liệu đánh giá
 
-Lịch giải phải điều chỉnh ba lần trước khi chốt ngày 21–22/11/2026 (mục 4.5.1), buộc nhóm điều chỉnh tiến độ truyền thông và hậu cần. Về dữ liệu, lượt tiếp cận không đo được do Meta Business Suite không còn cung cấp chỉ số này, còn số khán giả mới là ước tính. Chi tiết tại mục 5.2.1 và mục 6.2.
+Lịch giải phải điều chỉnh ba lần trước khi chốt ngày 21–22/11/2026 (mục 4.5.2), buộc nhóm điều chỉnh tiến độ truyền thông và hậu cần. Về dữ liệu, lượt tiếp cận không đo được do Meta Business Suite không còn cung cấp chỉ số này, còn số khán giả mới là ước tính. Chi tiết tại mục 5.2.1 và mục 6.2.
 
 > **[CẦN NHÓM XÁC NHẬN]** Mục này được tổng hợp từ số liệu đã có trong báo cáo. Khi có số liệu chốt cuối chiến dịch và kết quả khảo sát sau chiến dịch (Chương V), nhóm cập nhật lại.
