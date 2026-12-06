@@ -24,7 +24,7 @@ Meta Business Suite không còn cung cấp chỉ số lượt tiếp cận nên 
 
 #### 6.3.1.6 Thiết kế bộ nhận diện có khả năng mở rộng
 
-Khi giải được Nhà trường xem là sự kiện độc lập, nhóm phải đổi tên gọi và key visual giữa chừng, đồng thời xin để dự án vẫn được ghi nhận là đơn vị đồng tổ chức (mục 4.5.6). Bộ nhận diện của một dự án có sự kiện lớn nên được thiết kế sẵn khả năng tách thành nhận diện riêng mà vẫn giữ liên kết với dự án, và vai trò của dự án trong truyền thông của sự kiện cần được thống nhất với các bên ngay từ khi bảo vệ đề án.
+Khi giải được Nhà trường xem là sự kiện độc lập, nhóm phải đổi tên gọi và key visual giữa chừng, đồng thời xin để dự án vẫn được ghi nhận là đơn vị đồng tổ chức (mục 4.5.4). Bộ nhận diện của một dự án có sự kiện lớn nên được thiết kế sẵn khả năng tách thành nhận diện riêng mà vẫn giữ liên kết với dự án, và vai trò của dự án trong truyền thông của sự kiện cần được thống nhất với các bên ngay từ khi bảo vệ đề án.
 
 ### 6.3.2 Bài học của từng thành viên
 

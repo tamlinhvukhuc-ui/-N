@@ -14,11 +14,11 @@ Các hạn chế của dự án được chia thành ba nhóm: hạn chế trong
 
 **Thay đổi đơn vị bảo trợ chuyên môn (khách quan).** Liên đoàn Lân Sư Rồng Việt Nam, đơn vị được kỳ vọng bảo trợ chuyên môn, có biến động nội bộ nên chưa thể bảo trợ với tư cách đơn vị; nhóm kết nối Đoàn Lân Sư Rồng Tứ Kỳ Hà Nội thay thế (mục 4.5.3).
 
-**Giải trùng tuần thi cuối kỳ (khách quan).** Ngày thi đấu rơi vào tuần thi cuối kỳ của sinh viên, gây khó khăn cho việc bố trí khoảng 80 nhân sự Ban Tổ chức (mục 4.5.4).
+**Tên gọi, nhận diện và vai trò của dự án trong truyền thông giải (khách quan).** Nhà trường xem giải là sự kiện độc lập, nên nhóm phải đổi tên và key visual cho giải, đồng thời xin để dự án vẫn được ghi nhận là đơn vị đồng tổ chức (mục 4.5.4).
 
-**Nghi thức tâm linh trong trường học (khách quan).** Đặc thù của bộ môn đòi hỏi nghi thức cúng bái, trong khi giải diễn ra trong khuôn viên trường học (mục 4.5.5).
+**Giải trùng tuần thi cuối kỳ (khách quan).** Ngày thi đấu rơi vào tuần thi cuối kỳ của sinh viên, gây khó khăn cho việc bố trí khoảng 80 nhân sự Ban Tổ chức (mục 4.5.5).
 
-**Tên gọi, nhận diện và vai trò của dự án trong truyền thông giải (khách quan).** Nhà trường xem giải là sự kiện độc lập, nên nhóm phải đổi tên và key visual cho giải, đồng thời xin để dự án vẫn được ghi nhận là đơn vị đồng tổ chức (mục 4.5.6).
+**Nghi thức tâm linh trong trường học (khách quan).** Đặc thù của bộ môn đòi hỏi nghi thức cúng bái, trong khi giải diễn ra trong khuôn viên trường học (mục 4.5.6).
 
 **Quá tải khu vực khán giả (chủ quan).** Khu vực khán giả bố trí 300 ghế nhưng lượng người đến theo dõi (ước tính khoảng 500 người) vượt sức chứa, gây quá tải ở một số khung giờ. Kế hoạch ban đầu chỉ dự phòng cho trường hợp khán giả ít hơn kỳ vọng (Bảng 27).
 

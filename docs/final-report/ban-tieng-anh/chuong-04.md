@@ -812,9 +812,9 @@ Change of the professional patron before implementation. || Internal changes mea
 Overcrowding of the seating area at certain peak competition times. || The spectator area had only 300 seats, while the number of students and supporters who came to watch in person at the Omega Hub building exceeded expectations. || • Managed entry and exit flows and set up barrier lines to keep a safe distance around the competition mat. ¶ • Deployed Takecare staff to guide spectators to additional standing areas. ¶ • Made crowd-management announcements through the MC to ensure the safety of athletes and spectators.
 Some troupes travelling long distances risked arriving late for their floor run-throughs and performances. || The tournament brought together 19 troupes from Hà Nội and the northern provinces travelling to Hòa Lạc, which made them susceptible to peak-hour traffic. || Required troupes to arrive 60–90 minutes early and provided a route map; assigned Takecare staff to receive the troupes; worked with the Referee Panel to adjust the order flexibly when necessary.
 Some guests who had confirmed their attendance arrived late or changed their plans at short notice. || Shortly before the opening, a few dignitaries and guests had not yet arrived within the scheduled reception window. || Reconfirmed each guest's schedule close to the start time; flexibly adjusted the MC's pacing and rearranged seating in the dignitaries' area.
-The tournament took place during students' final examination week. || The Organizing Committee needed approximately 80 staff over 21–22 November, coinciding with the final examinations of FPT University students. || Surveyed staff availability for the rehearsal day and competition day before assigning tasks to each position (Section 4.5.4).
-Spiritual rituals of the discipline in an educational setting. || The discipline's high risk of injury means it is accompanied by worship rituals, while the tournament was held on a university campus. || With the university's approval, the ritual was held in the university's shrine room on the 7th floor of the Alpha building; the Organizing Committee prepared incense for the troupes (Section 4.5.5).
-The university regarded the tournament as an event independent of the project. || The project had become widely known through Phases 1 and 2, but the tournament required its own name and identity. || Named the tournament "Thiên Linh Tranh Vũ", retained the red–gold palette with purple and pink accents; requested that the project still be credited as a co-organizer in tournament communications (Section 4.5.6).
+The tournament took place during students' final examination week. || The Organizing Committee needed approximately 80 staff over 21–22 November, coinciding with the final examinations of FPT University students. || Surveyed staff availability for the rehearsal day and competition day before assigning tasks to each position (Section 4.5.5).
+Spiritual rituals of the discipline in an educational setting. || The discipline's high risk of injury means it is accompanied by worship rituals, while the tournament was held on a university campus. || With the university's approval, the ritual was held in the university's shrine room on the 7th floor of the Alpha building; the Organizing Committee prepared incense for the troupes (Section 4.5.6).
+The university regarded the tournament as an event independent of the project. || The project had become widely known through Phases 1 and 2, but the tournament required its own name and identity. || Named the tournament "Thiên Linh Tranh Vũ", retained the red–gold palette with purple and pink accents; requested that the project still be credited as a co-organizer in tournament communications (Section 4.5.4).
 :::
 
 <<TB|Table 79. Risks that arose at the {T}>>
@@ -1100,19 +1100,7 @@ Under the original plan, the Vietnam Lion and Dragon Dance Federation was expect
 
 **Response:** the team engaged the Tứ Kỳ – Hà Nội Lion and Dragon Dance Troupe as professional patron of the entire project; invited 02 expert advisors, Ms. Nguyễn Thị Phương Lan (Vice President of the Vietnam Lion and Dragon Dance Federation, participating in a personal capacity) and Mr. Trần Quân; and invited a Referee Panel of 15 nationally certified referees to officiate. As a result, the tournament was still conducted under the 2024 Competition Rules of the Vietnam Lion and Dragon Dance Federation.
 
-### 4.5.4 Tournament during Final Examination Week
-
-The dates of 21–22 November 2026 fell during the final examination week of FPT University students, while the Organizing Committee required approximately 80 staff over the two days.
-
-**Response:** the team surveyed staff availability for the dress rehearsal day (21 November) and the official competition day (22 November) before assigning tasks to each position, so that each person was scheduled in time slots that did not clash with their examinations.
-
-### 4.5.5 Spiritual Rituals in an Educational Setting
-
-Qilin, Lion and Dragon Dance carries a high risk of injury and is therefore accompanied by worship rituals of a spiritual nature. As the tournament was held on a university campus, the team needed an approach that suited the educational environment while respecting the customs of the troupes.
-
-**Response:** with the university's approval, the ritual was held in the university's shrine room on the 7th floor of the Alpha building. The Organizing Committee prepared incense for the troupes.
-
-### 4.5.6 Communication with Multiple Partners
+### 4.5.4 Communication with Multiple Partners
 
 As the tournament was co-organized by multiple parties, communication faced two main challenges.
 
@@ -1120,3 +1108,14 @@ As the tournament was co-organized by multiple parties, communication faced two 
 
 **Second, preserving the project's role in tournament communications.** Because the tournament was an independent university event, the team had to propose and request that, in all external communications, the "Tam Linh Vũ Khúc" project still be credited as a co-organizer of the tournament. As a result, the project was presented alongside the Youth Union, PDP and FPTU Cóc Gia Đường Club in the post introducing the 04 organizers and on the tournament's materials.
 
+### 4.5.5 Tournament during Final Examination Week
+
+The dates of 21–22 November 2026 fell during the final examination week of FPT University students, while the Organizing Committee required approximately 80 staff over the two days.
+
+**Response:** the team surveyed staff availability for the dress rehearsal day (21 November) and the official competition day (22 November) before assigning tasks to each position, so that each person was scheduled in time slots that did not clash with their examinations.
+
+### 4.5.6 Spiritual Rituals in an Educational Setting
+
+Qilin, Lion and Dragon Dance carries a high risk of injury and is therefore accompanied by worship rituals of a spiritual nature. As the tournament was held on a university campus, the team needed an approach that suited the educational environment while respecting the customs of the troupes.
+
+**Response:** with the university's approval, the ritual was held in the university's shrine room on the 7th floor of the Alpha building. The Organizing Committee prepared incense for the troupes.
