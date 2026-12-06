@@ -46,6 +46,9 @@ L,R=tb.rows[0].cells
 para([('Thành viên nhóm GRA497_G23','b')],A.LEFT,4,before=6,cell=L)
 for n in ['Nguyễn Minh Trang – HS194079','Lê Hải Ngân – HS190636','Ngô Bảo Ngân – HS194036','Trần Xuân Triển – HS190358']:
     para(n,A.LEFT,2,cell=L)
+para([('Giảng viên hướng dẫn','b')],A.LEFT,4,before=12,cell=L)
+para('ThS. Hoàng Mai Anh',A.LEFT,2,cell=L)
+para('ThS. Nguyễn Thu Thủy Tiên',A.LEFT,2,cell=L)
 para([('Hà Nội, ngày ..... tháng 12 năm 2026','i')],A.CENTER,4,before=6,cell=R)
 para([('Đại diện Công ty Cổ phần DL Media Group','b')],A.CENTER,0,cell=R)
 para([('(Ký, ghi rõ họ tên và đóng dấu)','i')],A.CENTER,60,size=11,cell=R)
