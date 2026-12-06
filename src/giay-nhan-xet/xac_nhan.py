@@ -3,6 +3,9 @@
 import sys
 from docx import Document
 from docx.shared import Pt, Cm
+from docx.enum.table import WD_CELL_VERTICAL_ALIGNMENT as V
+import os
+LOGO=os.path.join(os.path.dirname(__file__),'../../docs/giay-nhan-xet/img/logo-dl-media.png')
 from docx.enum.text import WD_ALIGN_PARAGRAPH as A
 from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
@@ -10,10 +13,10 @@ from docx.oxml import OxmlElement
 TEN='TAM LINH VŨ KHÚC – Chiến dịch truyền thông tôn vinh nghệ thuật Lân, Sư, Rồng'
 d=Document()
 s=d.sections[0]; s.page_height=Cm(29.7); s.page_width=Cm(21)
-s.top_margin=Cm(2); s.bottom_margin=Cm(2); s.left_margin=Cm(3); s.right_margin=Cm(2)
+s.top_margin=Cm(1.5); s.bottom_margin=Cm(1.5); s.left_margin=Cm(3); s.right_margin=Cm(2)
 st=d.styles['Normal']; st.font.name='Times New Roman'; st.font.size=Pt(13)
 st.element.rPr.rFonts.set(qn('w:eastAsia'),'Times New Roman')
-st.paragraph_format.line_spacing=1.2
+st.paragraph_format.line_spacing=1.15
 
 def para(parts,align=A.JUSTIFY,after=8,before=0,size=None,cell=None):
     p=(cell.add_paragraph() if cell else d.add_paragraph())
@@ -29,7 +32,12 @@ def rule(p):
     for k,v in (('val','single'),('sz','8'),('space','4'),('color','000000')): e.set(qn('w:'+k),v)
     b.append(e); pPr.append(b)
 
-para([('CÔNG TY CỔ PHẦN DL MEDIA GROUP','b')],A.LEFT,14,size=11)
+hd=d.add_table(rows=1,cols=2); hd.autofit=False
+for col,c,w in zip(hd.columns,hd.rows[0].cells,(Cm(3.0),Cm(13.0))): col.width=w; c.width=w; c.vertical_alignment=V.CENTER
+c=hd.rows[0].cells[0]; c.paragraphs[0].add_run().add_picture(LOGO,width=Cm(2.5))
+c=hd.rows[0].cells[1]; c._tc.remove(c.paragraphs[0]._p)
+para([('CÔNG TY CỔ PHẦN DL MEDIA GROUP','b')],A.LEFT,0,size=13,cell=c)
+rule(para('',A.LEFT,6,size=4))
 para([('GIẤY XÁC NHẬN','b')],A.CENTER,14,size=18)
 para([('Tên dự án: ','b'),(TEN,'b')],A.LEFT,12)
 para([('Văn bản này xác nhận rằng chúng tôi đã xem xét nội dung báo cáo dự án tốt nghiệp ',''),('"'+TEN+'"','b'),(' do nhóm sinh viên GRA497_G23, Trường Đại học FPT thực hiện.','')])

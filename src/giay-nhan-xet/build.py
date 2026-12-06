@@ -3,6 +3,9 @@
 import sys
 from docx import Document
 from docx.shared import Pt, Cm
+from docx.enum.table import WD_CELL_VERTICAL_ALIGNMENT as V
+import os
+LOGO=os.path.join(os.path.dirname(__file__),'../../docs/giay-nhan-xet/img/logo-dl-media.png')
 from docx.enum.text import WD_ALIGN_PARAGRAPH as A
 from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
@@ -24,8 +27,15 @@ def para(parts,align=A.JUSTIFY,after=6,before=0,size=None,cell=None):
         if size: r.font.size=Pt(size)
     return p
 
-para([('CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM','b')],A.CENTER,0)
-para([('Độc lập – Tự do – Hạnh phúc','bu')],A.CENTER,18)
+hd=d.add_table(rows=1,cols=2); hd.autofit=False
+for col,c,w in zip(hd.columns,hd.rows[0].cells,(Cm(6.2),Cm(9.8))): col.width=w; c.width=w; c.vertical_alignment=V.CENTER
+c=hd.rows[0].cells[0]; c.paragraphs[0].alignment=A.CENTER; c.paragraphs[0].add_run().add_picture(LOGO,width=Cm(2.4))
+para([('CÔNG TY CỔ PHẦN','b')],A.CENTER,0,size=11,cell=c)
+para([('DL MEDIA GROUP','b')],A.CENTER,0,size=11,cell=c)
+c=hd.rows[0].cells[1]; c._tc.remove(c.paragraphs[0]._p)
+para([('CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM','b')],A.CENTER,0,size=12,cell=c)
+para([('Độc lập – Tự do – Hạnh phúc','bu')],A.CENTER,0,cell=c)
+d.add_paragraph().paragraph_format.space_after=Pt(6)
 para([('Hà Nội, ngày ..... tháng 12 năm 2026','i')],A.RIGHT,18)
 para([('GIẤY NHẬN XÉT','b')],A.CENTER,2,size=16)
 para([('Về dự án "TAM LINH VŨ KHÚC"','b')],A.CENTER,18)
