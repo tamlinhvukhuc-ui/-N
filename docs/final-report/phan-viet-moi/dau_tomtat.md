@@ -9,7 +9,7 @@
 | **Who** – Who is the target audience? | Primary audience: the Qilin, Lion and Dragon Dance community in Hà Nội and the northern provinces (athletes, coaches, artisans, troupes and clubs). Secondary audience: enthusiasts and young people of Generation Z and Generation Alpha, as well as students and lecturers of FPT University Hanoi. |
 | **Where** – Where does it take place? | Online: the Tam Linh Vũ Khúc Facebook fanpage (primary channel) and the Tam Linh Vũ Khúc TikTok account (satellite channel). Offline: the "Tam Linh Kỳ Nguyện" booth in the lobbies of the Alpha and Delta buildings, and "Thiên Linh Tranh Vũ" at the Omega Hub building, FPT University Hanoi. |
 | **When** – When does it take place? | Phase 1 – Tam Linh Điểm Nhãn: 1–27 October 2026. Phase 2 – Tam Linh Bách Luyện: 28 October – 6 November 2026. Phase 3 – Tam Linh Hiển Hách: 7 November – 12 December 2026. |
-| **How** – How is it implemented? | Centered on the key message "Chạm Tam Linh, Vinh Tâm Sức" ("Touch the Three Sacred Creatures, Honor the Heart and Effort"), the campaign was implemented in three phases following the AISAS model. It combines behind-the-scenes storytelling with a community-centered approach that encourages troupes to co-create and share content. |
+| **How** – How is it implemented? | Centered on the key message "Chạm Tam Linh, Vinh Tâm Sức" ("Touch the Three Spirits, Honor the Devotion Behind"), the campaign was implemented in three phases following the AISAS model. It combines behind-the-scenes storytelling with a community-centered approach that encourages troupes to co-create and share content. |
 
 ## Key Results
 
