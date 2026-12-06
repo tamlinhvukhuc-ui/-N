@@ -6,9 +6,9 @@ Từ các điều chỉnh đã ghi trong báo cáo, nhóm rút ra các bài họ
 
 Một cuộc thi đòi hỏi hiểu biết chuyên sâu về tạo hình linh vật khó thu hút đủ người tham gia, dù các bài truyền thông của cuộc thi vẫn có lượt xem cao. Khi chuyển sang hình thức gửi lời chúc đơn giản hơn, dự án vẫn giữ được mục tiêu trao cờ cho các đoàn. Với đề tài có tính chuyên môn cao, người làm truyền thông cần thử mức độ dễ tham gia trước khi chốt hình thức hoạt động.
 
-#### 6.3.1.2 Dự phòng thời gian cho thủ tục phê duyệt
+#### 6.3.1.2 Đối chiếu lịch với quy định phê duyệt và lịch của ngành ngay từ đầu
 
-Lịch giải bị đẩy sớm 06 ngày sau nhiều vòng bảo vệ đề án. Kế hoạch truyền thông và hậu cần cần có khoảng đệm cho những thay đổi như vậy, nhất là khi sự kiện diễn ra trong khuôn viên và phụ thuộc vào quy trình của Nhà trường.
+Lịch giải phải điều chỉnh ba lần (mục 4.5.1). Quy định bảo vệ đề án trước kick-off ít nhất 01 tháng, lịch Đại hội Thể dục Thể thao toàn quốc và lịch thi cuối kỳ của sinh viên đều ảnh hưởng trực tiếp đến ngày tổ chức. Trước khi chốt lịch, cần rà các mốc này và luôn có ngày dự phòng; kế hoạch truyền thông và hậu cần cũng cần khoảng đệm cho những thay đổi như vậy.
 
 #### 6.3.1.3 Chuẩn bị phương án thay thế cho đối tác chuyên môn
 
@@ -22,13 +22,17 @@ Khán đài 300 ghế không đủ cho khoảng 500 khán giả (ước tính). 
 
 Meta Business Suite không còn cung cấp chỉ số lượt tiếp cận nên mục tiêu 500.000 lượt tiếp cận không đối chiếu được; số khán giả chỉ có ước tính. Cần chọn chỉ số đo được ngay từ khi đặt mục tiêu, chụp màn hình số liệu định kỳ và đếm khán giả bằng check-in.
 
+#### 6.3.1.6 Thiết kế bộ nhận diện có khả năng mở rộng
+
+Khi giải được Nhà trường xem là sự kiện độc lập, nhóm phải đổi tên gọi và key visual giữa chừng, đồng thời xin để dự án vẫn được ghi nhận là đơn vị đồng tổ chức (mục 4.5.5). Bộ nhận diện của một dự án có sự kiện lớn nên được thiết kế sẵn khả năng tách thành nhận diện riêng mà vẫn giữ liên kết với dự án, và vai trò của dự án trong truyền thông của sự kiện cần được thống nhất với các bên ngay từ khi bảo vệ đề án.
+
 ### 6.3.2 Bài học của từng thành viên
 
 Phần này được viết theo vai trò của từng thành viên tại mục 1.3.2 và những sự việc đã ghi trong báo cáo; từng thành viên rà lại và bổ sung theo trải nghiệm riêng trước khi nộp.
 
 #### 6.3.2.1 Nguyễn Minh Trang – Trưởng nhóm, Nghiên cứu và Đối ngoại, Phó Trưởng Ban Tổ chức giải
 
-Việc bảo vệ đề án qua nhiều vòng và chuyển lịch sớm 06 ngày cho thấy hồ sơ làm việc với Nhà trường cần có sẵn phương án lịch thay thế và khoảng đệm thời gian. Khi đơn vị bảo trợ chuyên môn dự kiến không thể đồng hành, giải vẫn diễn ra nhờ kết nối được Đoàn Lân Sư Rồng Tứ Kỳ Hà Nội; bài học là giữ quan hệ với nhiều đầu mối chuyên môn ngay từ đầu. Về nghiên cứu, mẫu khảo sát tập trung ở học sinh 15–18 tuổi, lệch so với nhóm công chúng 16–30 tuổi; lần sau cần chọn kênh phát phiếu theo đúng nhóm đối tượng và ghi đầy đủ ngày, người tham gia phỏng vấn.
+Việc bảo vệ đề án với hai đơn vị và điều chỉnh lịch ba lần cho thấy hồ sơ làm việc với Nhà trường cần có sẵn phương án lịch thay thế, khoảng đệm thời gian và phải được đối chiếu với lịch các giải cấp quốc gia. Khi đơn vị bảo trợ chuyên môn dự kiến không thể đồng hành, giải vẫn diễn ra nhờ kết nối được Đoàn Lân Sư Rồng Tứ Kỳ Hà Nội; bài học là giữ quan hệ với nhiều đầu mối chuyên môn ngay từ đầu. Về nghiên cứu, mẫu khảo sát tập trung ở học sinh 15–18 tuổi, lệch so với nhóm công chúng 16–30 tuổi; lần sau cần chọn kênh phát phiếu theo đúng nhóm đối tượng và ghi đầy đủ ngày, người tham gia phỏng vấn.
 
 #### 6.3.2.2 Lê Hải Ngân – Trưởng ban Truyền thông và Thiết kế, Trưởng ban Truyền thông giải
 

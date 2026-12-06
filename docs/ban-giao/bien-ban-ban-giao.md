@@ -279,7 +279,7 @@ Lân Sư Rồng có hai mùa biểu diễn cao điểm là Tết Nguyên đán v
 
 ## 2. Lộ trình chuẩn bị
 
-Các mốc dưới đây tính ngược từ ngày thi đấu (ký hiệu T), theo lịch thực tế của lần thứ I (T = 22/11/2026). Lần thứ I phải bảo vệ đề án qua nhiều vòng và chuyển lịch sớm 06 ngày, nên các mùa sau cần nộp đề án sớm hơn mốc đã dùng.
+Các mốc dưới đây tính ngược từ ngày thi đấu (ký hiệu T), theo lịch thực tế của lần thứ I (T = 22/11/2026). Lần thứ I phải bảo vệ đề án với hai đơn vị và điều chỉnh lịch ba lần (30–31/10 → 28–29/11 → 21–22/11/2026): theo quy định, đề án phải được bảo vệ trước ngày kick-off ít nhất 01 tháng, và lịch 28–29/11 trùng nội dung Lân Sư Rồng tại Đại hội Thể dục Thể thao toàn quốc lần thứ X. Các mùa sau cần nộp đề án sớm hơn mốc đã dùng, đồng thời rà lịch các giải cấp quốc gia và lịch thi cuối kỳ của sinh viên trước khi chốt ngày.
 
 <<Bảng|Lộ trình chuẩn bị giải tính theo ngày thi đấu>>
 
@@ -359,7 +359,7 @@ Nhà trường và PDP hỗ trợ 49.500.000 đồng (sân khấu, giải thư�
 | **Bảo hiểm chấn thương** | Ban Tổ chức không mua bảo hiểm. Các đoàn tự mua bảo hiểm cho VĐV, hoặc VĐV ký giấy cam kết sức khỏe và tự chịu trách nhiệm nếu có vấn đề phát sinh | - Giữ cách làm này và ghi rõ trong điều lệ giải.⏎- Phiếu đăng ký của đoàn ghi rõ VĐV đã có bảo hiểm hay ký giấy cam kết; không nhận VĐV thiếu cả hai.⏎- Lưu bản gốc giấy cam kết và danh sách VĐV có bảo hiểm cùng hồ sơ giải. |
 | **An toàn khán giả** | 300 ghế không đủ cho khoảng 500 khán giả (ước tính); xử lý bằng phân luồng, dây line quanh thảm đấu, khu vực đứng và nhân sự Takecare | - Tính sức chứa theo kịch bản đông người: chuẩn bị sẵn khu vực đứng và phân luồng.⏎- Đếm khán giả bằng check-in để có số liệu chính xác.⏎- Giữ khoảng cách an toàn quanh thảm đấu. |
 | **Khiếu nại kết quả** | Công bố điều lệ và Luật thi đấu từ trước; nhận khiếu nại bằng văn bản trong 10 phút sau khi công bố điểm; Trưởng Ban Tổ chức đối chiếu phiếu chấm | Giữ nguyên; lưu phiếu chấm và biên bản khiếu nại cùng hồ sơ giải. |
-| **Phê duyệt và lịch** | Bảo vệ đề án nhiều vòng; lịch chuyển sớm 06 ngày | Nộp đề án sớm; có sẵn phương án ngày dự phòng; thông báo lịch cho các đoàn ngay khi được duyệt. |
+| **Phê duyệt và lịch** | Bảo vệ đề án với hai đơn vị; lịch điều chỉnh ba lần, trùng Đại hội Thể dục Thể thao toàn quốc | Nộp đề án sớm (trước kick-off ít nhất 01 tháng); rà lịch giải cấp quốc gia và lịch thi cuối kỳ; có sẵn phương án ngày dự phòng; thông báo lịch cho các đoàn ngay khi được duyệt. |
 | **Đối tác chuyên môn** | Đơn vị dự kiến không thể đồng hành; thay bằng Đoàn Lân Sư Rồng Tứ Kỳ – Hà Nội | Giữ liên hệ với nhiều đoàn và cố vấn chuyên môn; chốt bằng văn bản sớm. |
 | **Đoàn ở xa đến muộn** | Yêu cầu có mặt trước 60–90 phút, gửi sơ đồ di chuyển, cử người đón | Giữ nguyên; xếp các đoàn ở xa thi lượt sau. |
 

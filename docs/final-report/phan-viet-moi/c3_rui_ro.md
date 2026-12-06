@@ -13,7 +13,7 @@ Rủi ro của dự án được quản lý theo bốn bước: nhận diện r�
 | | Vi phạm bản quyền hoặc sử dụng AI | Cao | Sơ loại, yêu cầu file gốc hoặc quá trình thực hiện | **[CẦN XÁC NHẬN DỮ LIỆU]** |
 | Fanpage, TikTok | Sai sót kiến thức chuyên môn hoặc thông tin giải | Cao | Cố vấn chuyên môn và FCOC kiểm duyệt trước khi đăng; đính chính hoặc gỡ bài khi phát hiện sai | **[CẦN XÁC NHẬN DỮ LIỆU]** |
 | | Video thiếu sức hút ở 3 giây đầu | Cao | Mở đầu bằng câu hỏi gợi tò mò, âm thanh trống hội; phụ đề | Lượt xem đạt khoảng 62% mục tiêu (mục 5.2.1) |
-| Rủi ro ngoài dự tính | Phải bảo vệ đề án nhiều vòng, lịch giải chuyển sớm 06 ngày | – | Không có trong kế hoạch ban đầu | Cập nhật hồ sơ theo từng phòng ban; điều chỉnh tiến độ truyền thông – hậu cần ([[Bảng|Các rủi ro phát sinh tại giải đấu]]) |
-| | Đơn vị bảo trợ chuyên môn dự kiến không thể đồng hành | – | Không có trong kế hoạch ban đầu | Kết nối Đoàn Lân Sư Rồng Tứ Kỳ Hà Nội; bổ sung 02 cố vấn chuyên môn và trọng tài có chứng nhận quốc gia ([[Bảng|Các rủi ro phát sinh tại giải đấu]]) |
+| Rủi ro ngoài dự tính | Bảo vệ đề án với hai đơn vị; lịch giải điều chỉnh ba lần (30–31/10 → 28–29/11 → 21–22/11/2026) do thay đổi chủ trương của Nhà trường, quy định thời hạn bảo vệ đề án và lịch Đại hội Thể dục Thể thao toàn quốc lần thứ X | – | Không có trong kế hoạch ban đầu | Cập nhật hồ sơ theo từng phòng ban; điều chỉnh tiến độ truyền thông – hậu cần ([[Bảng|Các rủi ro phát sinh tại giải đấu]]; mục 4.5.1) |
+| | Đơn vị bảo trợ chuyên môn dự kiến không thể đồng hành | – | Không có trong kế hoạch ban đầu | Kết nối Đoàn Lân Sư Rồng Tứ Kỳ Hà Nội; bổ sung 02 cố vấn chuyên môn và trọng tài có chứng nhận quốc gia ([[Bảng|Các rủi ro phát sinh tại giải đấu]]; mục 4.5.2) |
 
 Hai rủi ro ngoài dự tính đều liên quan đến các bên bên ngoài nhóm (Nhà trường, đối tác chuyên môn). Bài học rút ra được trình bày tại mục 6.3.

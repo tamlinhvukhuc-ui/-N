@@ -26,6 +26,6 @@ Bảng dưới đây đặt từng mục tiêu SMART tại mục 3.2.2 cạnh k�
 - **M – Đo lường được:** lượt xem, lượt tương tác lấy từ Meta Business Suite và TikTok Analytics; số đoàn, vận động viên lấy từ danh sách đăng ký; lời chúc và bài dự thi được thống kê trực tiếp. Chỉ số lượt tiếp cận không đo được do Meta Business Suite không còn cung cấp; số khán giả là ước tính, chưa có số liệu check-in.
 - **A – Khả thi:** mục tiêu về giải đấu được đặt sát với năng lực tổ chức và mạng lưới đối tác. Mục tiêu 1.000.000 lượt xem và 30 bài dự thi đặt cao so với kết quả thực tế; đây là điểm cần cân nhắc khi đặt mục tiêu cho các dự án tương tự.
 - **R – Phù hợp:** giải đấu với 19 đoàn và 245 vận động viên tạo được sân chơi thi đấu cho cộng đồng Lân Sư Rồng phía Bắc, đúng với định hướng "Chạm Tam Linh, Vinh Tâm Sức".
-- **T – Có thời hạn:** các hoạt động diễn ra trong khung 01/10–12/12/2026; riêng lịch giải được chuyển sớm 06 ngày (từ 27–28/11 sang 21–22/11/2026) do yêu cầu phê duyệt của Nhà trường.
+- **T – Có thời hạn:** các hoạt động diễn ra trong khung 01/10–12/12/2026; riêng lịch giải phải điều chỉnh ba lần trước khi chốt ngày 21–22/11/2026 (mục 4.5.1).
 
 > **[CẦN BỔ SUNG]** Hướng dẫn GRA497 yêu cầu ảnh chụp màn hình số liệu (Meta Business Suite, TikTok Analytics) kèm theo bảng này.
