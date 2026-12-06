@@ -12,7 +12,7 @@ Bảng dưới đây đặt từng mục tiêu SMART tại mục 3.2.2 cạnh k�
 | Người theo dõi fanpage | Tăng 1.000 | Khoảng 3.000 (fanpage lập mới cho dự án; số liệu tháng 12/2026) | Vượt | – |
 | Người theo dõi TikTok | Tăng 500 | 1.877 (số liệu tháng 12/2026) | Vượt | Mục 4.2.3 |
 | **Hoạt động** | | | | |
-| Bài dự thi "Tam Linh Khắc Họa" | Tối thiểu 30 bài | 15 bài; ngày 20/10/2026 chuyển sang hoạt động "Tam Linh Kỳ Nguyện" | Đạt 50% | Mục 4.2.2 |
+| Bài dự thi "Tam Linh Khắc Họa" | Tối thiểu 30 bài | 15 bài; ngày 20/10/2026 chuyển sang hoạt động "Tam Linh Kỳ Nguyện" | Đạt 50% | Mục 4.2.2, 4.5.6 |
 | Booth "Tam Linh Kỳ Nguyện" | 2 địa điểm; đủ lời chúc để in cờ cho các đoàn | Sảnh Alpha (26/10) và sảnh Delta (27/10/2026); thu 500 lời chúc | Đạt | Mục 4.3.1 |
 | Người tham gia các hoạt động | 2.000 | Khoảng 2.000 người tham gia các hoạt động offline | Đạt | Mục 2.1.1 |
 | **Giải "Thiên Linh Tranh Vũ"** | | | | |

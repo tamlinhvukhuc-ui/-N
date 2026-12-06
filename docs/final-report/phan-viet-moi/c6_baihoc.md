@@ -36,7 +36,7 @@ Việc bảo vệ đề án với hai đơn vị và điều chỉnh lịch ba l
 
 #### 6.3.2.2 Lê Hải Ngân – Trưởng ban Truyền thông và Thiết kế, Trưởng ban Truyền thông giải
 
-Cuộc thi "Tam Linh Khắc Họa" nhận 15 bài so với mục tiêu 30 bài, dù các bài truyền thông của cuộc thi đạt 40.329 lượt xem. Lượt xem cao chưa chắc dẫn đến tham gia khi hoạt động đòi hỏi kiến thức chuyên sâu, nên cần thử rào cản tham gia trước khi chốt hình thức. Lượt xem đạt khoảng 62% và lượt tương tác đạt 60% mục tiêu; mục tiêu truyền thông số nên được đặt từ số liệu thực tế của kênh sau vài tuần đầu, rồi điều chỉnh theo giai đoạn. Kiểm duyệt nội dung chuyên môn với cố vấn trước khi đăng giúp giữ đúng kiến thức về bộ môn, nhưng cần tính thời gian duyệt vào timeline đăng bài.
+Cuộc thi "Tam Linh Khắc Họa" nhận 15 bài so với mục tiêu 30 bài, dù các bài truyền thông của cuộc thi đạt 40.329 lượt xem. Lượt xem cao chưa chắc dẫn đến tham gia khi hoạt động đòi hỏi kiến thức chuyên sâu, nên cần thử rào cản tham gia trước khi chốt hình thức. Lượt xem đạt khoảng 62% và lượt tương tác đạt 60% mục tiêu; mục tiêu truyền thông số nên được đặt từ số liệu thực tế của kênh sau vài tuần đầu, rồi điều chỉnh theo giai đoạn. Kiểm duyệt nội dung chuyên môn với cố vấn trước khi đăng giúp giữ đúng kiến thức về bộ môn, nhưng cần tính thời gian duyệt vào timeline đăng bài. Với hoạt động mời công chúng sáng tác về bộ môn, cần cung cấp sẵn tư liệu về màu sắc, họa tiết của từng linh vật và có bước duyệt chuyên môn trước khi đăng bình chọn, vì các bài dự thi "Tam Linh Khắc Họa" gửi về còn chi tiết chưa đúng (mục 4.5.6).
 
 #### 6.3.2.3 Ngô Bảo Ngân – Trưởng ban Quan hệ Công chúng, phụ trách nhân sự giải
 

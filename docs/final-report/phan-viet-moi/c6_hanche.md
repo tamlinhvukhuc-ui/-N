@@ -16,6 +16,8 @@ Các hạn chế của dự án được chia thành ba nhóm: hạn chế trong
 
 **Nghi thức tâm linh trong trường học (khách quan).** Đặc thù của bộ môn đòi hỏi nghi thức cúng bái, trong khi giải diễn ra trong khuôn viên trường học (mục 4.5.4).
 
+**Bài dự thi "Tam Linh Khắc Họa" có chi tiết chưa đúng (khách quan).** Do màu sắc, họa tiết của từng linh vật cần thời gian tìm hiểu, các bài dự thi gửi về còn những chi tiết chưa đúng, có nguy cơ gây rủi ro truyền thông nếu đăng tải. Nhóm chuyển sang hoạt động "Tam Linh Kỳ Nguyện"; cờ trao các đoàn được tạo từ lời chúc thu thập được thay cho tác phẩm đạt giải Nhất (mục 4.5.6).
+
 **Tên gọi, nhận diện và vai trò của dự án trong truyền thông giải (khách quan).** Nhà trường xem giải là sự kiện độc lập, nên nhóm phải đổi tên và key visual cho giải, đồng thời xin để dự án vẫn được ghi nhận là đơn vị đồng tổ chức (mục 4.5.5).
 
 **Quá tải khu vực khán giả (chủ quan).** Khu vực khán giả bố trí 300 ghế nhưng lượng người đến theo dõi (ước tính khoảng 500 người) vượt sức chứa, gây quá tải ở một số khung giờ. Kế hoạch ban đầu chỉ dự phòng cho trường hợp khán giả ít hơn kỳ vọng (Bảng 27).
