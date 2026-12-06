@@ -1,180 +1,211 @@
 # Hợp đồng tài trợ giữa Công ty Cổ phần DL Media Group và dự án Tam Linh Vũ Khúc
+# Bố cục theo mẫu hợp đồng nhóm gửi (06/12/2026): Điều I–VIII, gạch đầu dòng, bảng gói ở Điều II.
 # Dùng: python3 src/hop-dong-tai-tro/build.py docs/hop-dong-tai-tro/HOP-DONG-TAI-TRO-DL-MEDIA.docx
 # Quyền lợi hạng Bạc lấy từ docs/drive/HỒ SƠ TÀI TRỢ/NỘI DUNG HỒ SƠ TÀI TRỢ.md (mục 3).
+# Không điền SĐT, email, CCCD, số tài khoản: để trống cho nhóm tự điền trên bản in.
 import sys
 from docx import Document
 from docx.shared import Pt, Cm
 from docx.enum.text import WD_ALIGN_PARAGRAPH as A
+from docx.enum.table import WD_CELL_VERTICAL_ALIGNMENT as V
 from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 
 GIAI='"Thiên Linh Tranh Vũ" Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026'
+TIEN='20.000.000 VNĐ'; CHU='Hai mươi triệu đồng chẵn'
+TRONG='.......................................'
 d=Document()
 s=d.sections[0]; s.page_height=Cm(29.7); s.page_width=Cm(21)
-s.top_margin=Cm(2); s.bottom_margin=Cm(2); s.left_margin=Cm(3); s.right_margin=Cm(2)
-st=d.styles['Normal']; st.font.name='Times New Roman'; st.font.size=Pt(13)
-st.element.rPr.rFonts.set(qn('w:eastAsia'),'Times New Roman')
-st.paragraph_format.line_spacing=1.15; st.paragraph_format.space_after=Pt(4)
+s.top_margin=Cm(2); s.bottom_margin=Cm(2); s.left_margin=Cm(2.2); s.right_margin=Cm(2.2)
+st=d.styles['Normal']; st.font.name='Arial'; st.font.size=Pt(11)
+st.element.rPr.rFonts.set(qn('w:eastAsia'),'Arial')
+st.paragraph_format.line_spacing=1.15; st.paragraph_format.space_after=Pt(3)
 
-def para(parts,align=A.JUSTIFY,after=4,before=0,size=None,cell=None,indent=None):
+def para(parts,align=A.JUSTIFY,after=3,before=0,size=None,cell=None,indent=None,first=None):
     p=(cell.add_paragraph() if cell else d.add_paragraph())
     p.alignment=align; p.paragraph_format.space_after=Pt(after); p.paragraph_format.space_before=Pt(before)
     if indent is not None: p.paragraph_format.left_indent=Cm(indent)
+    if first is not None: p.paragraph_format.first_line_indent=Cm(first)
     if isinstance(parts,str): parts=[(parts,'')]
     for t,f in parts:
         r=p.add_run(t); r.bold='b' in f; r.italic='i' in f; r.underline='u' in f
         if size: r.font.size=Pt(size)
     return p
-def dieu(so,ten): para([(f'ĐIỀU {so}. {ten.upper()}','b')],A.LEFT,4,before=10).paragraph_format.keep_with_next=True
-def nosplit(tb):
-    for r in tb.rows:
-        trPr=r._tr.get_or_add_trPr(); e=OxmlElement('w:cantSplit'); trPr.append(e)
-def muc(t,indent=0): return para(t,indent=indent)
-def gach(t): return para('– '+t if isinstance(t,str) else [('– ','')]+t,indent=0.6)
+def dieu(ten):
+    p=para([(ten,'b')],A.LEFT,4,before=12,size=13); p.paragraph_format.keep_with_next=True
+def tieu(t):
+    p=para([(t,'b')],A.LEFT,3,before=6); p.paragraph_format.keep_with_next=True
+def cham(t,cap=1,cell=None):
+    ind=0.9 if cap==1 else 1.9
+    return para([('●  ' if cap==1 else '○  ','')]+([(t,'')] if isinstance(t,str) else t),A.JUSTIFY,2,cell=cell,indent=ind,first=-0.5)
+def so(n,dam,t): return para([(f'{n}. {dam}: ','b'),(t,'')])
 def borders(tb):
-    tblPr=tb._tbl.tblPr; b=OxmlElement('w:tblBorders')
+    b=OxmlElement('w:tblBorders')
     for k in ('top','left','bottom','right','insideH','insideV'):
         e=OxmlElement('w:'+k); e.set(qn('w:val'),'single'); e.set(qn('w:sz'),'4'); e.set(qn('w:color'),'000000'); b.append(e)
-    tblPr.append(b)
-def table(widths,rows,head=True):
-    tb=d.add_table(rows=0,cols=len(widths)); tb.autofit=False; borders(tb)
-    for i,row in enumerate(rows):
-        cells=tb.add_row().cells
-        for c,w,t in zip(cells,widths,row):
-            c.width=Cm(w); p=c.paragraphs[0]; p.paragraph_format.space_after=Pt(2)
-            p.alignment=A.CENTER if (i==0 and head) or w<1.6 else A.LEFT
-            r=p.add_run(t); r.font.size=Pt(12); r.bold=(i==0 and head)
-    for col,w in zip(tb.columns,widths): col.width=Cm(w)
-    d.add_paragraph().paragraph_format.space_after=Pt(0)
-    return tb
+    tb._tbl.tblPr.append(b)
+def shade(c,color='F2F2F2'):
+    sh=OxmlElement('w:shd'); sh.set(qn('w:val'),'clear'); sh.set(qn('w:color'),'auto'); sh.set(qn('w:fill'),color)
+    c._tc.get_or_add_tcPr().append(sh)
+def ctext(c,parts,align=A.LEFT,shd=False):
+    c._tc.remove(c.paragraphs[0]._p) if c.paragraphs and not c.paragraphs[0].text else None
+    if shd: shade(c)
+    c.vertical_alignment=V.CENTER
+    return para(parts,align,2,cell=c)
+def nosplit(tb):
+    for r in tb.rows: r._tr.get_or_add_trPr().append(OxmlElement('w:cantSplit'))
 
-# ---- Phần đầu
-para([('CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM','b')],A.CENTER,0)
-para([('Độc lập – Tự do – Hạnh phúc','bu')],A.CENTER,14)
-para([('Số: ......./2026/HĐTT/DLM-TLVK','i')],A.CENTER,14,size=12)
-para([('HỢP ĐỒNG TÀI TRỢ','b')],A.CENTER,2,size=16)
-para([('Về việc tài trợ dự án "TAM LINH VŨ KHÚC"','b')],A.CENTER,14)
+# ---- Tiêu đề
+para([('HỢP ĐỒNG TÀI TRỢ DỰ ÁN TỐT NGHIỆP','b')],A.CENTER,4,size=16)
+para([('Số hợp đồng: DLM/Fall2026/HĐTT','i')],A.CENTER,0)
+para([('Ngày ký: ..... /..... /2026','i')],A.CENTER,10)
 
-for t in ['Căn cứ Bộ luật Dân sự số 91/2015/QH13 được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam thông qua ngày 24/11/2015;',
-          'Căn cứ Luật Quảng cáo số 16/2012/QH13 và các văn bản sửa đổi, bổ sung, hướng dẫn thi hành;',
-          'Căn cứ Hồ sơ tài trợ dự án "Tam Linh Vũ Khúc" và nhu cầu, khả năng của hai bên.']:
-    para([(t,'i')],after=2)
-para('Hôm nay, ngày ..... tháng ..... năm 2026, tại ........................................................, chúng tôi gồm:',before=8,after=8)
+# ---- Điều I
+dieu('ĐIỀU I. THÔNG TIN CÁC BÊN')
+tieu('Bên A (Nhà tài trợ): Công ty Cổ phần DL Media Group')
+cham([('Đại diện: ',''),('Nguyễn Văn Lâm','b')]); cham('Chức vụ: Giám đốc')
+cham('Địa chỉ: '+TRONG*2); cham('Mã số thuế: '+TRONG); cham('Hotline: '+TRONG); cham('Email: '+TRONG)
+tieu('Bên B (Bên nhận tài trợ): Dự án "Tam Linh Vũ Khúc"')
+cham([('Họ tên đại diện: ',''),('Nguyễn Minh Trang','b'),(' – Trưởng nhóm dự án','')])
+cham('Nhóm đồ án: Tam Linh Vũ Khúc – nhóm GRA497_G23, Ngành Công nghệ Truyền thông – Bộ môn Truyền thông Đa phương tiện – Trường Đại học FPT cơ sở Hà Nội')
+cham('SĐT: '+TRONG); cham('Email: '+TRONG)
 
-para([('BÊN TÀI TRỢ (BÊN A): CÔNG TY CỔ PHẦN DL MEDIA GROUP','b')],A.LEFT,2)
-for k,v in [('Đại diện','Ông Nguyễn Văn Lâm'),('Chức vụ','Giám đốc'),('Địa chỉ trụ sở','..................................................................................'),
-            ('Mã số thuế','..................................................................................'),('Điện thoại','..................................................................................')]:
-    para([(f'{k}: ',''),(v,'b' if k=='Đại diện' else '')],A.LEFT,1,indent=0.6)
-para([('BÊN NHẬN TÀI TRỢ (BÊN B): DỰ ÁN "TAM LINH VŨ KHÚC"','b')],A.LEFT,2,before=8)
-for k,v in [('Đơn vị thực hiện','Nhóm sinh viên GRA497_G23, Ngành Công nghệ Truyền thông – Bộ môn Truyền thông Đa phương tiện – Trường Đại học FPT cơ sở Hà Nội'),
-            ('Đại diện','Bà Nguyễn Minh Trang'),('Chức vụ','Trưởng nhóm dự án'),('Số CCCD','.................................  Ngày cấp: ................  Nơi cấp: ......................'),
-            ('Điện thoại','..................................................................................'),
-            ('Số tài khoản','..................................................................................'),
-            ('Chủ tài khoản','..................................................................................'),
-            ('Tại ngân hàng','..................................................................................')]:
-    para([(f'{k}: ',''),(v,'b' if k=='Đại diện' else '')],A.LEFT,1,indent=0.6)
-para('Sau khi trao đổi, hai bên thống nhất ký kết Hợp đồng tài trợ (sau đây gọi là "Hợp đồng") với các điều khoản sau:',before=8)
+# ---- Điều II
+dieu('ĐIỀU II. PHẠM VI TÀI TRỢ')
+para('Bên A tài trợ cho Bên B để thực hiện dự án "Tam Linh Vũ Khúc" – chiến dịch truyền thông tôn vinh nghệ thuật Lân Sư Rồng, trong đó có hoạt động trọng tâm là '+GIAI+', diễn ra ngày 21–22/11/2026 tại Trường Đại học FPT Hà Nội, theo hạng tài trợ cụ thể như sau:')
+tieu('1. Hạng tài trợ: NHÀ TÀI TRỢ BẠC')
+W=(3.2,10.0,3.4)
+tb=d.add_table(rows=3,cols=3); tb.autofit=False; borders(tb)
+for col,w in zip(tb.columns,W): col.width=Cm(w)
+for r in tb.rows:
+    for c,w in zip(r.cells,W): c.width=Cm(w)
+h=tb.rows[0].cells
+for c,t in zip(h,('Hạng tài trợ','Hạng mục quyền lợi','Giá trị (VNĐ)')): ctext(c,[(t,'b')],A.CENTER,True)
+r=tb.rows[1].cells
+ctext(r[0],[('NHÀ TÀI TRỢ BẠC','b')],A.CENTER)
+c=r[1]; c._tc.remove(c.paragraphs[0]._p)
+for t in ['Đăng tải các bài truyền thông giới thiệu và tri ân Bên A trên Fanpage chính thức của dự án "Tam Linh Vũ Khúc" (chi tiết tại mục 2 Điều này).',
+          'In logo Bên A trên các ấn phẩm truyền thông của dự án (banner, standee, poster, avatar, cover, backdrop…); logo xuất hiện trong các ấn phẩm, hình ảnh, video truyền thông.',
+          'Đề cập tên Bên A trong thông cáo báo chí gửi tới các phương tiện truyền thông về dự án.',
+          'Phát tờ rơi và đặt standee của Bên A tại địa điểm tổ chức giải đấu.',
+          'Gắn logo Bên A trong email và form đăng ký tham gia giải đấu.',
+          'Hỗ trợ chia sẻ, đánh giá và tương tác tích cực cho Fanpage chính thức của Bên A.',
+          'Thiệp mời danh dự (hàng ghế VIP); MC giới thiệu, xướng tên tại giải; nhận hoa và certificate Nhà tài trợ.',
+          'Xuất hiện trong video tổng kết dự án và sản phẩm hậu kỳ sự kiện.']:
+    p=para([('- '+t,'')],A.LEFT,2,cell=c,size=10)
+ctext(r[2],[(TIEN.replace(' VNĐ',''),'b')],A.CENTER)
+m=tb.rows[2].cells[0].merge(tb.rows[2].cells[1])
+ctext(m,[('TỔNG GIÁ TRỊ TÀI TRỢ','b')],A.CENTER,True); ctext(tb.rows[2].cells[2],[(TIEN,'b')],A.CENTER,True)
+nosplit(tb); para('',after=2)
 
-dieu(1,'Nội dung tài trợ')
-muc('1.1. Bên A đồng ý tài trợ cho Bên B để thực hiện dự án "Tam Linh Vũ Khúc" – chiến dịch truyền thông tôn vinh nghệ thuật Lân Sư Rồng, trong đó có hoạt động trọng tâm là '+GIAI+', diễn ra ngày 21–22/11/2026 tại Trường Đại học FPT Hà Nội.')
-muc([('1.2. Bên A tham gia dự án với danh nghĩa ',''),('Nhà tài trợ Bạc','b'),(' và được hưởng các quyền lợi quy định tại Điều 4 và Phụ lục 01 của Hợp đồng.','')])
-muc('1.3. Hình thức tài trợ: tài trợ bằng tiền, thanh toán bằng hình thức chuyển khoản.')
+tieu('2. Danh mục bài truyền thông về Bên A trên Fanpage dự án (điều kiện thanh toán)')
+W2=(1.4,7.2,3.9,4.1)
+rows=[('STT','Hạng mục bài truyền thông','Thời gian dự kiến','Minh chứng nghiệm thu'),
+      ('1','Bài công bố, giới thiệu Công ty Cổ phần DL Media Group – Nhà tài trợ Bạc của dự án','Trước ngày diễn ra giải đấu','Đường dẫn bài đăng, ảnh chụp màn hình'),
+      ('2','Logo Bên A trên các ấn phẩm truyền thông giải đấu đăng trên Fanpage (poster, avatar, cover, key visual…)','Trong suốt thời gian truyền thông giải đấu','Đường dẫn bài đăng, ảnh chụp màn hình'),
+      ('3','Bài tri ân các đơn vị tài trợ giải đấu, có nhắc tên và logo Bên A','Sau giải đấu (dự kiến 24/11/2026)','Đường dẫn bài đăng, ảnh chụp màn hình')]
+t2=d.add_table(rows=len(rows),cols=4); t2.autofit=False; borders(t2)
+for col,w in zip(t2.columns,W2): col.width=Cm(w)
+for i,(row,cells) in enumerate(zip(rows,t2.rows)):
+    for c,w,t in zip(cells.cells,W2,row):
+        c.width=Cm(w); ctext(c,[(t,'b' if i==0 else '')],A.CENTER if (i==0 or w<1.6) else A.LEFT,i==0)
+nosplit(t2); para('',after=2)
+para('Kênh đăng tải: Fanpage chính thức của dự án "Tam Linh Vũ Khúc" trên Facebook. Hai bên có thể thống nhất bổ sung hạng mục bằng văn bản hoặc tin nhắn xác nhận.')
 
-dieu(2,'Giá trị tài trợ')
-muc([('2.1. Tổng giá trị tài trợ: ',''),('20.000.000 VNĐ','b'),(' (Bằng chữ: ',''),('Hai mươi triệu đồng chẵn','bi'),(').','')])
-muc('2.2. Giá trị trên là giá trị trọn gói cho toàn bộ quyền lợi Nhà tài trợ Bạc nêu tại Hợp đồng. Bên B không yêu cầu Bên A thanh toán thêm bất kỳ khoản chi phí nào khác để thực hiện các quyền lợi này.')
+# ---- Điều III
+dieu('ĐIỀU III. QUYỀN LỢI HAI BÊN')
+tieu('1. Bên A (Nhà tài trợ):')
+for t in ['Được hưởng đầy đủ các quyền lợi của Nhà tài trợ Bạc nêu tại Điều II.',
+          'Tên Bên A được nhắc đến chính thức trong các hoạt động truyền thông trước, trong và sau dự án với tư cách Nhà tài trợ.',
+          'Được xem trước và góp ý nội dung các bài truyền thông về Bên A trước khi đăng tải.',
+          'Được cử người đến giám sát, hỗ trợ và tham gia các hoạt động cùng Ban Tổ chức để bảo đảm tính minh bạch trong triển khai.',
+          'Được nhận báo cáo tổng kết và báo cáo tài chính của dự án sau khi dự án kết thúc.',
+          'Được ưu tiên trở thành đối tác chiến lược cho các mùa giải tiếp theo và các dự án liên kết; nhận hỗ trợ truyền thông từ dự án cho các dự án sau này của Bên A.']: cham(t)
+tieu('2. Bên B (Bên nhận tài trợ):')
+for t in ['Được nhận đầy đủ giá trị tài trợ theo Điều VI sau khi hoàn thành các bài truyền thông về Bên A trên Fanpage dự án và hai bên hoàn tất nghiệm thu.',
+          'Được sử dụng tên, logo của Bên A trên các ấn phẩm và kênh truyền thông của dự án trong phạm vi Hợp đồng.',
+          'Được chủ động sử dụng khoản tài trợ cho các hoạt động phục vụ dự án.']: cham(t)
 
-dieu(3,'Phương thức và điều kiện thanh toán')
-muc('3.1. Bên A thanh toán một (01) lần toàn bộ giá trị tài trợ bằng hình thức chuyển khoản vào tài khoản của Bên B nêu tại phần đầu Hợp đồng.')
-muc([('3.2. Điều kiện thanh toán: ',''),('Bên A chỉ chuyển khoản sau khi Bên B đã hoàn thành việc đăng tải các bài truyền thông về Bên A trên Fanpage chính thức của dự án "Tam Linh Vũ Khúc"','b'),(' theo danh mục tại Phụ lục 01, và hai bên đã ký Biên bản nghiệm thu quy định tại Điều 7.','')])
-muc('3.3. Thời hạn thanh toán: trong vòng 07 (bảy) ngày làm việc kể từ ngày hai bên ký Biên bản nghiệm thu.')
-muc('3.4. Nội dung chuyển khoản: "DL Media Group tai tro du an Tam Linh Vu Khuc – HĐ số ......./2026/HĐTT/DLM-TLVK". Phí chuyển khoản (nếu có) do Bên A chịu.')
+# ---- Điều IV
+dieu('ĐIỀU IV. NGHĨA VỤ CỦA CÁC BÊN')
+tieu('1. Bên A (Nhà tài trợ):')
+so(1,'Cung cấp thông tin','Bên A có trách nhiệm cung cấp logo, thông tin giới thiệu và các tư liệu cần thiết để Bên B thực hiện quyền lợi truyền thông.')
+so(2,'Duyệt nội dung','Phản hồi, góp ý hoặc duyệt bản thảo các bài truyền thông về Bên A trong vòng 02 (hai) ngày làm việc kể từ khi nhận được từ Bên B, theo quy trình tại Điều V.')
+so(3,'Thanh toán','Thanh toán đầy đủ, đúng hạn giá trị tài trợ theo các điều khoản tại Điều VI.')
+tieu('2. Bên B (Bên nhận tài trợ):')
+so(1,'Thực hiện đúng quyền lợi','Bên B có trách nhiệm thực hiện đầy đủ và đúng các hạng mục quyền lợi của Bên A đã cam kết tại Điều II.')
+so(2,'Sử dụng thương hiệu đúng quy định','Sử dụng tên, logo và hình ảnh của Bên A đúng mục đích, đúng tỷ lệ và màu sắc; không tự ý chỉnh sửa logo khi chưa có sự đồng ý của Bên A.')
+so(3,'Bảo đảm nội dung','Nội dung truyền thông tuân thủ quy định của pháp luật, không gây ảnh hưởng tiêu cực đến hình ảnh và uy tín của Bên A.')
+so(4,'Sử dụng tài trợ minh bạch','Sử dụng khoản tài trợ đúng mục đích phục vụ dự án; gửi Bên A báo cáo tổng kết và báo cáo tài chính sau khi dự án kết thúc.')
+so(5,'Phối hợp và cập nhật thông tin','Chủ động cập nhật cho Bên A tiến độ dự án, lịch đăng bài và mọi thay đổi về thời gian, địa điểm tổ chức giải đấu.')
 
-dieu(4,'Quyền lợi của Bên A')
-muc('Với danh nghĩa Nhà tài trợ Bạc, Bên A được hưởng các quyền lợi sau:')
-muc([('4.1. Quyền lợi truyền thông trên Fanpage dự án (điều kiện thanh toán): ','b'),('Bên B đăng tải các bài truyền thông giới thiệu và tri ân Bên A trên Fanpage chính thức của dự án "Tam Linh Vũ Khúc" theo danh mục tại Phụ lục 01.','')])
-muc([('4.2. Quyền lợi quảng bá khác:','b')])
-for t in ['Logo của Bên A được in trên các ấn phẩm truyền thông của dự án (banner, standee, poster, avatar, cover, backdrop…) và xuất hiện trong các ấn phẩm, hình ảnh, video truyền thông của dự án;',
-          'Tên Bên A được đề cập trong thông cáo báo chí gửi tới các phương tiện truyền thông về dự án;',
-          'Bên A được phát tờ rơi và đặt standee của mình tại địa điểm tổ chức giải đấu;',
-          'Logo Bên A được gắn trong email và form đăng ký tham gia giải đấu;',
-          'Bên B hỗ trợ chia sẻ, đánh giá và tương tác tích cực cho Fanpage chính thức của Bên A;',
-          'Bên A nhận được sự hỗ trợ truyền thông từ dự án cho các dự án sau này của Bên A.']: gach(t)
-muc([('4.3. Quyền lợi danh dự:','b')])
-for t in ['Nhận thiệp mời danh dự tham dự giải đấu (hàng ghế VIP);',
-          'Được MC giới thiệu, xướng tên và nhận lời cảm ơn trân trọng từ Ban Tổ chức tại giải đấu;',
-          'Nhận hoa và giấy chứng nhận (certificate) Nhà tài trợ từ Ban Tổ chức;',
-          'Xuất hiện trong video tổng kết dự án và các sản phẩm hậu kỳ sự kiện;',
-          'Được ưu tiên trở thành đối tác chiến lược cho các mùa giải tiếp theo và các dự án liên kết.']: gach(t)
+# ---- Điều V
+dieu('ĐIỀU V. THỜI GIAN VÀ TIẾN ĐỘ CHUNG')
+tieu('1. Thời gian triển khai:')
+cham('Thời gian triển khai được tính từ thời điểm hai bên xác nhận và ký kết Hợp đồng, thực hiện theo kế hoạch đồ án FPTU kỳ Fall 2026.')
+cham('Các quyền lợi truyền thông được triển khai trước, trong và sau '+GIAI+' (ngày 21–22/11/2026), theo mốc thời gian dự kiến tại mục 2 Điều II.')
+tieu('2. Quy trình duyệt nội dung:')
+cham('Trước khi đăng tải, Bên B gửi bản thảo các bài truyền thông về Bên A để Bên A xem trước.')
+cham('Bên A tổng hợp góp ý và gửi cho Bên B theo từng đợt. Nếu hết 02 (hai) ngày làm việc mà Bên A không phản hồi, bản thảo được xem là đã được Bên A đồng ý.')
+tieu('3. Nghiệm thu:')
+cham('Sau khi đăng tải đủ các bài truyền thông theo mục 2 Điều II, Bên B gửi Bên A danh sách đường dẫn bài đăng kèm ảnh chụp màn hình làm minh chứng.')
+cham('Cụ thể:')
+cham('Bên A có thời hạn 03 (ba) ngày làm việc kể từ khi nhận minh chứng để xác nhận nghiệm thu hoặc yêu cầu Bên B bổ sung, chỉnh sửa (nếu có).',2)
+cham('Nếu hết thời hạn 03 (ba) ngày làm việc mà Bên A không phản hồi, các hạng mục được mặc định xem là đã nghiệm thu hoàn tất.',2)
+tieu('4. Xử lý phát sinh:')
+cham('Trường hợp thời gian, địa điểm tổ chức giải đấu thay đổi hoặc phát sinh vấn đề ngoài kế hoạch, hai bên có trách nhiệm chủ động thông báo, trao đổi và thống nhất phương án điều chỉnh phù hợp. Các quyền lợi của Bên A vẫn được bảo đảm theo thời gian mới.')
 
-dieu(5,'Quyền và nghĩa vụ của Bên A')
-for t in ['5.1. Cung cấp cho Bên B logo, thông tin giới thiệu và các tư liệu cần thiết để Bên B thực hiện quyền lợi truyền thông.',
-          '5.2. Phản hồi, góp ý hoặc duyệt nội dung các bài truyền thông về Bên A trong vòng 02 (hai) ngày làm việc kể từ khi nhận được bản thảo từ Bên B.',
-          '5.3. Thanh toán đầy đủ, đúng hạn giá trị tài trợ theo Điều 2 và Điều 3.',
-          '5.4. Được cử người đến giám sát, hỗ trợ và tham gia các hoạt động cùng Ban Tổ chức để bảo đảm tính minh bạch trong triển khai.',
-          '5.5. Được yêu cầu Bên B chỉnh sửa nội dung truyền thông nếu thông tin về Bên A chưa chính xác.']: muc(t)
+# ---- Điều VI
+dieu('ĐIỀU VI. GIÁ TRỊ TÀI TRỢ VÀ THANH TOÁN')
+para([('1. Giá trị tài trợ: ','b'),('Theo Điều II.','')])
+para([('2. Hình thức thanh toán: ','b'),('Chuyển khoản.','')])
+tieu('3. Thông tin thanh toán (Tài khoản nhận tài trợ của Bên B):')
+cham('Chủ tài khoản: '+TRONG); cham('Số tài khoản: '+TRONG); cham('Ngân hàng: '+TRONG)
+tieu('4. Phương thức và tiến độ thanh toán:')
+para([('- Tổng giá trị tài trợ: ',''),(TIEN,'b'),(f' (Bằng chữ: {CHU}). Bên A thanh toán cho Bên B ','' ),('01 (một) lần','b'),(', cụ thể như sau:','')])
+cham([('Giá trị thanh toán: ',''),('100% giá trị tài trợ, tương đương '+TIEN,'b'),(f' (Bằng chữ: {CHU}).','')])
+cham([('Thời điểm thanh toán: ',''),('Sau khi Bên B hoàn thành các bài truyền thông về Bên A trên Fanpage chính thức của dự án','b'),(' theo mục 2 Điều II và hai bên hoàn tất nghiệm thu theo mục 3 Điều V.','')])
+cham('Thời hạn thanh toán: Trong vòng 07 (bảy) ngày làm việc kể từ ngày hoàn tất nghiệm thu.')
+cham('Bên A gửi biên lai hoặc xác nhận giao dịch cho Bên B sau khi chuyển khoản để hai bên đối chiếu.')
+tieu('5. Quy định thực hiện:')
+cham('Bên A chỉ thực hiện chuyển khoản khi đồng thời đáp ứng các điều kiện sau:')
+for t in ['Bên B đã đăng tải đầy đủ các bài truyền thông về Bên A trên Fanpage dự án theo mục 2 Điều II;',
+          'Bên B đã gửi đầy đủ đường dẫn và ảnh chụp màn hình làm minh chứng;',
+          'Hai bên đã hoàn tất nghiệm thu theo mục 3 Điều V.']: cham(t,2)
+cham('Trường hợp Bên B chưa hoàn thành hoặc hoàn thành chưa đầy đủ các bài truyền thông, Bên A có quyền tạm hoãn thanh toán cho đến khi Bên B hoàn thành, mà không bị xem là vi phạm Hợp đồng.')
+cham('Trường hợp Bên A chậm thanh toán quá thời hạn trên mà không có lý do chính đáng, Bên B có quyền gửi văn bản đề nghị Bên A thực hiện nghĩa vụ thanh toán.')
 
-dieu(6,'Quyền và nghĩa vụ của Bên B')
-for t in ['6.1. Thực hiện đầy đủ, đúng nội dung các quyền lợi của Bên A nêu tại Điều 4 và Phụ lục 01.',
-          '6.2. Gửi bản thảo các bài truyền thông về Bên A để Bên A xem trước khi đăng; sử dụng logo, tên và hình ảnh của Bên A đúng mục đích, không tự ý chỉnh sửa logo.',
-          '6.3. Bảo đảm nội dung truyền thông tuân thủ quy định của pháp luật, không gây ảnh hưởng tiêu cực đến hình ảnh của Bên A.',
-          '6.4. Sử dụng khoản tài trợ đúng mục đích phục vụ dự án; gửi Bên A báo cáo tổng kết và báo cáo tài chính của dự án sau khi dự án kết thúc.',
-          '6.5. Được nhận đầy đủ giá trị tài trợ theo Điều 2 sau khi hoàn thành các bài truyền thông về Bên A trên Fanpage dự án và ký Biên bản nghiệm thu.']: muc(t)
+# ---- Điều VII
+dieu('ĐIỀU VII. DUY TRÌ VÀ CHỈNH SỬA NỘI DUNG TRUYỀN THÔNG')
+tieu('1. Duy trì bài đăng:')
+cham('Các bài truyền thông về Bên A được giữ nguyên trên Fanpage dự án sau khi đăng tải, không bị gỡ bỏ khi chưa có sự đồng ý của Bên A.')
+tieu('2. Chỉnh sửa thông tin:')
+cham('Trường hợp thông tin về Bên A trong bài đăng chưa chính xác (tên, logo, nội dung giới thiệu…), Bên B có trách nhiệm chỉnh sửa trong vòng 01 (một) ngày làm việc kể từ khi nhận được yêu cầu của Bên A.')
+tieu('3. Yêu cầu phát sinh:')
+cham('Các yêu cầu truyền thông bổ sung ngoài phạm vi Điều II sẽ được hai bên trao đổi và thống nhất riêng bằng văn bản.')
 
-dieu(7,'Nghiệm thu')
-for t in ['7.1. Sau khi đăng tải đủ các bài truyền thông theo Phụ lục 01, Bên B gửi Bên A danh sách đường dẫn (link) bài đăng kèm ảnh chụp màn hình làm minh chứng.',
-          '7.2. Trong vòng 03 (ba) ngày làm việc kể từ khi nhận được minh chứng, Bên A kiểm tra và cùng Bên B ký Biên bản nghiệm thu. Nếu có nội dung chưa đạt, Bên A thông báo để Bên B bổ sung, chỉnh sửa trước khi nghiệm thu.',
-          '7.3. Biên bản nghiệm thu là căn cứ để Bên A thực hiện thanh toán theo Điều 3.']: muc(t)
+# ---- Điều VIII
+dieu('ĐIỀU VIII. ĐIỀU KHOẢN CHUNG')
+for t in ['Hai bên cam kết thực hiện đúng các điều khoản trong Hợp đồng.',
+          'Hợp đồng có hiệu lực từ ngày ký đến khi hai bên hoàn thành toàn bộ nghĩa vụ.',
+          'Hợp đồng được lập thành 02 bản, mỗi bên giữ 01 bản có giá trị như nhau.',
+          'Mọi sửa đổi, bổ sung Hợp đồng phải được hai bên thống nhất bằng văn bản.',
+          'Mọi tranh chấp phát sinh được ưu tiên giải quyết bằng thương lượng, công bằng, thiện chí hòa giải. Trường hợp không thương lượng được, một trong hai bên có quyền đưa tranh chấp ra Tòa án nhân dân có thẩm quyền.',
+          'Mọi thông tin, dữ liệu của hai bên được giữ kín, không chia sẻ cho bên thứ ba ngoài phạm vi thực hiện Hợp đồng.']: cham(t)
+tieu('Điều khoản bất khả kháng:')
+para('Trong trường hợp xảy ra các sự việc bất khả kháng nằm ngoài khả năng kiểm soát hợp lý của một trong hai bên, bao gồm nhưng không giới hạn ở các trường hợp sau:')
+for t in ['Thiên tai (bão, lũ lụt, động đất, hỏa hoạn, dịch bệnh nghiêm trọng…).',
+          'Quyết định của cơ quan nhà nước có thẩm quyền hoặc của Nhà trường làm thay đổi, tạm hoãn hoặc hủy giải đấu.',
+          'Sự cố kỹ thuật nghiêm trọng (lỗi hệ thống, gián đoạn nền tảng, mất quyền truy cập Fanpage…).',
+          'Các sự kiện khác không thể dự đoán và không thể khắc phục dù đã áp dụng mọi biện pháp hợp lý.']: cham(t)
+para('Thì bên bị ảnh hưởng phải thông báo cho bên còn lại trong thời gian sớm nhất có thể qua thông tin liên hệ. Trong trường hợp này, hai bên sẽ cùng thỏa thuận phương án xử lý phù hợp, bao gồm nhưng không giới hạn ở: gia hạn thời gian thực hiện, điều chỉnh tiến độ, điều chỉnh quyền lợi hoặc tạm dừng Hợp đồng mà không bên nào bị xem là vi phạm nghĩa vụ hợp đồng.')
 
-dieu(8,'Thay đổi và trường hợp bất khả kháng')
-for t in ['8.1. Trường hợp thời gian, địa điểm tổ chức giải đấu thay đổi, Bên B có trách nhiệm thông báo bằng văn bản hoặc tin nhắn cho Bên A trong thời gian sớm nhất. Các quyền lợi của Bên A vẫn được bảo đảm theo thời gian mới.',
-          '8.2. Trường hợp bất khả kháng theo quy định của pháp luật khiến một bên không thể thực hiện nghĩa vụ, bên đó phải thông báo cho bên kia và hai bên cùng thương lượng phương án xử lý. Bên gặp sự kiện bất khả kháng không phải chịu trách nhiệm về việc không thực hiện được nghĩa vụ trong thời gian xảy ra sự kiện đó.']: muc(t)
-
-dieu(9,'Vi phạm và chấm dứt Hợp đồng')
-for t in ['9.1. Nếu Bên B không hoàn thành các bài truyền thông về Bên A trên Fanpage dự án theo Phụ lục 01, Bên A có quyền tạm hoãn thanh toán cho đến khi Bên B hoàn thành, hoặc hai bên thỏa thuận điều chỉnh giá trị tài trợ tương ứng.',
-          '9.2. Nếu Bên A chậm thanh toán quá thời hạn tại Điều 3.3 mà không có lý do chính đáng, Bên B có quyền gửi văn bản đề nghị Bên A thực hiện nghĩa vụ thanh toán.',
-          '9.3. Hợp đồng chấm dứt khi hai bên đã hoàn thành nghĩa vụ, hoặc theo thỏa thuận chấm dứt bằng văn bản của hai bên.']: muc(t)
-
-dieu(10,'Giải quyết tranh chấp')
-muc('Mọi tranh chấp phát sinh trong quá trình thực hiện Hợp đồng sẽ được hai bên giải quyết trên tinh thần thương lượng, hợp tác. Trường hợp không thương lượng được, một trong hai bên có quyền đưa tranh chấp ra Tòa án nhân dân có thẩm quyền để giải quyết theo quy định của pháp luật.')
-
-dieu(11,'Điều khoản chung')
-for t in ['11.1. Hợp đồng có hiệu lực kể từ ngày ký đến khi hai bên hoàn thành toàn bộ nghĩa vụ.',
-          '11.2. Mọi sửa đổi, bổ sung Hợp đồng phải được hai bên thống nhất bằng văn bản (phụ lục hợp đồng). Phụ lục 01 là bộ phận không tách rời của Hợp đồng.',
-          '11.3. Hợp đồng gồm 11 điều và 01 phụ lục, được lập thành 02 (hai) bản có giá trị pháp lý như nhau, mỗi bên giữ 01 (một) bản.']: muc(t)
-
-d.add_paragraph().paragraph_format.space_after=Pt(4)
+# ---- Chữ ký
+p=para([('ĐẠI DIỆN HAI BÊN','b')],A.CENTER,6,before=14); p.paragraph_format.keep_with_next=True
 tb=d.add_table(rows=1,cols=2); tb.autofit=False
-for col in tb.columns: col.width=Cm(8)
-for c in tb.rows[0].cells: c.width=Cm(8)
-for c,(ben,cv,ten) in zip(tb.rows[0].cells,[('ĐẠI DIỆN BÊN A','GIÁM ĐỐC','Nguyễn Văn Lâm'),('ĐẠI DIỆN BÊN B','TRƯỞNG NHÓM DỰ ÁN','Nguyễn Minh Trang')]):
-    c._tc.remove(c.paragraphs[0]._p)
-    para([(ben,'b')],A.CENTER,0,cell=c); para([(cv,'b')],A.CENTER,0,cell=c)
-    para([('(Ký, ghi rõ họ tên' + (' và đóng dấu)' if ben.endswith('A') else ')'),'i')],A.CENTER,70,size=11,cell=c)
-    para([(ten,'b')],A.CENTER,0,cell=c)
-
-nosplit(tb)
-# ---- Phụ lục
-d.add_page_break()
-para([('PHỤ LỤC 01','b')],A.CENTER,2,size=14)
-para([('DANH MỤC BÀI TRUYỀN THÔNG VỀ BÊN A TRÊN FANPAGE DỰ ÁN','b')],A.CENTER,2)
-para([('(Kèm theo Hợp đồng tài trợ số ......./2026/HĐTT/DLM-TLVK)','i')],A.CENTER,10,size=12)
-muc('Kênh đăng tải: Fanpage chính thức của dự án "Tam Linh Vũ Khúc" trên Facebook.')
-table([1.2,5.6,4.0,5.2],[
-    ['STT','Hạng mục bài truyền thông','Thời gian dự kiến','Minh chứng nghiệm thu'],
-    ['1','Bài công bố, giới thiệu Công ty Cổ phần DL Media Group – Nhà tài trợ Bạc của dự án','Trước ngày diễn ra giải đấu','Đường dẫn bài đăng, ảnh chụp màn hình'],
-    ['2','Logo Bên A xuất hiện trên các ấn phẩm truyền thông giải đấu đăng trên Fanpage (poster, avatar, cover, key visual…)','Trong suốt thời gian truyền thông giải đấu','Đường dẫn bài đăng, ảnh chụp màn hình'],
-    ['3','Bài tri ân các đơn vị tài trợ giải đấu, có nhắc tên và logo Bên A','Sau giải đấu (dự kiến 24/11/2026)','Đường dẫn bài đăng, ảnh chụp màn hình'],
-    ['4','Hạng mục khác (nếu hai bên thống nhất bổ sung)','........................','........................'],
-])
-muc('Ghi chú: Bên A được xem trước và góp ý nội dung từng bài theo Điều 5.2. Sau khi Bên B hoàn thành các hạng mục trên và hai bên ký Biên bản nghiệm thu, Bên A thực hiện chuyển khoản 20.000.000 VNĐ (Hai mươi triệu đồng chẵn) theo Điều 3.')
-
-d.add_paragraph().paragraph_format.space_after=Pt(4)
-tb=d.add_table(rows=1,cols=2); tb.autofit=False
-for col in tb.columns: col.width=Cm(8)
-for c,ben in zip(tb.rows[0].cells,['ĐẠI DIỆN BÊN A','ĐẠI DIỆN BÊN B']):
-    c.width=Cm(8); c._tc.remove(c.paragraphs[0]._p)
-    para([(ben,'b')],A.CENTER,0,cell=c); para([('(Ký, ghi rõ họ tên)','i')],A.CENTER,60,size=11,cell=c)
-    para([('Nguyễn Văn Lâm' if ben.endswith('A') else 'Nguyễn Minh Trang','b')],A.CENTER,0,cell=c)
+for col in tb.columns: col.width=Cm(8.3)
+for c,(ben,ten,ghi) in zip(tb.rows[0].cells,[('ĐẠI DIỆN BÊN A','Nguyễn Văn Lâm','(Ký, ghi rõ họ tên và đóng dấu)'),('ĐẠI DIỆN BÊN B','Nguyễn Minh Trang','(Ký và ghi rõ họ tên)')]):
+    c.width=Cm(8.3); c._tc.remove(c.paragraphs[0]._p)
+    para([(ben,'b')],A.CENTER,0,cell=c); para([(ghi,'i')],A.CENTER,64,size=10,cell=c); para([(ten,'b')],A.CENTER,0,cell=c)
 nosplit(tb)
 d.save(sys.argv[1])
