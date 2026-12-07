@@ -310,6 +310,69 @@ for p in body.iter(W('p')):
 json.dump({'mapping': mapping, 'unmapped': unmapped,
            'captions': [(k, l) for k, l, _ in captions]}, open(mapout, 'w'), ensure_ascii=False, indent=1)
 
+# ---------- 6b. Chương VI: đề mục chỉ đến cấp 3, cấp 4 chuyển thành gạch đầu dòng ----------
+lvl4_re = re.compile(r'^\s*6\.\d+\.\d+\.\d+\.?\s+')
+indent_els = []
+def make_bullet(p, ilvl, num_id='9'):
+    ppr = p.find(W('pPr'))
+    if ppr is None:
+        ppr = OxmlElement('w:pPr'); p.insert(0, ppr)
+    for x in ppr.findall(W('pStyle')) + ppr.findall(W('numPr')):
+        ppr.remove(x)
+    numpr = OxmlElement('w:numPr')
+    il = OxmlElement('w:ilvl'); il.set(W('val'), str(ilvl)); numpr.append(il)
+    ni = OxmlElement('w:numId'); ni.set(W('val'), num_id); numpr.append(ni)
+    ppr.insert(0, numpr)
+def bold_run(text, bold=True):
+    r = OxmlElement('w:r')
+    if bold:
+        rpr = OxmlElement('w:rPr'); rpr.append(OxmlElement('w:b')); r.append(rpr)
+    t = OxmlElement('w:t'); t.text = text; t.set(qn('xml:space'), 'preserve'); r.append(t)
+    return r
+in6 = False
+in_item = False
+for el in list(body.iterchildren()):
+    if el.tag == W('tbl'):
+        continue
+    if el.tag != W('p'):
+        continue
+    st, t = pstyle(el), ptext(el).strip()
+    if st == 'Heading1':
+        if t.startswith('CHƯƠNG VI'):
+            in6 = True; continue
+        if in6:
+            break
+    if not in6:
+        continue
+    if st in ('Heading2', 'Heading3'):
+        in_item = False
+        continue
+    if lvl4_re.match(t):
+        rest = lvl4_re.sub('', t)
+        for ch in list(el):
+            if ch.tag != W('pPr'):
+                el.remove(ch)
+        if st == 'Heading4':
+            el.append(bold_run(rest))
+        else:
+            m = re.match(r'^(.+?\.)\s+(.*)$', rest)
+            if m:
+                el.append(bold_run(m.group(1))); el.append(bold_run(' ' + m.group(2), bold=False))
+            else:
+                el.append(bold_run(rest, bold=False))
+        make_bullet(el, 0)
+        in_item = True
+        continue
+    if in_item:
+        ppr = el.find(W('pPr'))
+        if ppr is not None and ppr.find(W('numPr')) is not None:
+            il = ppr.find(W('numPr')).find(W('ilvl'))
+            if il is None:
+                il = OxmlElement('w:ilvl'); ppr.find(W('numPr')).insert(0, il)
+            il.set(W('val'), '1')
+        elif t:
+            indent_els.append(el)
+
 # ---------- 7. Kiểu chữ ----------
 styles = d.styles
 from docx.enum.style import WD_STYLE_TYPE
@@ -481,6 +544,16 @@ for p in list(body.iterchildren()):
         continue
     set_para(p)
 
+# đoạn văn nằm dưới một gạch đầu dòng ở Chương VI: thụt lề theo chữ của gạch đầu dòng
+for el in indent_els:
+    ppr = el.find(W('pPr'))
+    if ppr is None:
+        ppr = OxmlElement('w:pPr'); el.insert(0, ppr)
+    ind = ppr.find(W('ind'))
+    if ind is None:
+        ind = OxmlElement('w:ind'); ppr.append(ind)
+    ind.set(W('left'), '720'); ind.set(W('firstLine'), '0')
+
 # bảng: độ rộng theo trang
 for tbl in body.iter(W('tbl')):
     tblpr = tbl.find(W('tblPr'))
@@ -645,5 +718,22 @@ for kind, val in (('begin', None), ('instr', ' PAGE '), ('separate', None), ('t'
     r.append(x); fp._p.append(r)
 fp.style = styles['Normal']
 # bỏ header/footer cũ ở các phần khác (đã gộp 1 section)
+# sắp lại thứ tự phần tử trong w:pPr theo schema (Word kén thứ tự)
+PPR_ORDER = ['pStyle', 'keepNext', 'keepLines', 'pageBreakBefore', 'framePr', 'widowControl', 'numPr',
+             'suppressLineNumbers', 'pBdr', 'shd', 'tabs', 'suppressAutoHyphens', 'kinsoku', 'wordWrap',
+             'overflowPunct', 'topLinePunct', 'autoSpaceDE', 'autoSpaceDN', 'bidi', 'adjustRightInd',
+             'snapToGrid', 'spacing', 'ind', 'contextualSpacing', 'mirrorIndents', 'suppressOverlap', 'jc',
+             'textDirection', 'textAlignment', 'textboxTightWrap', 'outlineLvl', 'divId', 'cnfStyle', 'rPr',
+             'sectPr', 'pPrChange']
+rank = {W(n): i for i, n in enumerate(PPR_ORDER)}
+for root in [d.element] + [d.styles.element]:
+    for ppr in root.iter(W('pPr')):
+        kids = list(ppr)
+        srt = sorted(kids, key=lambda k: rank.get(k.tag, 99))
+        if srt != kids:
+            for k in kids:
+                ppr.remove(k)
+            for k in srt:
+                ppr.append(k)
 d.save(out)
 print('captions', counters, 'unmapped', len(unmapped))
