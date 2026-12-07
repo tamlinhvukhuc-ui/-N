@@ -162,26 +162,54 @@ Chương 1–3 là phần lập kế hoạch: mục đích, mục tiêu và KPI 
 
 Nếu muốn có bảng thống kê đầy đủ từng câu Q1–Q22 (bảng "Thống kê mô tả kết quả khảo sát định lượng (n = 225)"), bản trong repo có sẵn tại `docs/final-report/phan-viet-moi/c2_thongke.md`. Tao dán được nếu mày cần.
 
-### 2.4 Đoạn thêm "Nghiên cứu sơ cấp – phỏng vấn sâu" (đặt sau Bảng 7, trước 2.5)
+### 2.4 Đoạn thêm "Nghiên cứu sơ cấp – phỏng vấn sâu" (bản nháp, chưa đưa vào bản chung)
 
-> #### Nghiên cứu sơ cấp – phỏng vấn sâu Ban chuyên môn FCOC
+Viết từ 4 bản gỡ băng trong thư mục phỏng vấn trên Drive (FPT University 7, 8, 9, 10; ghi ngày 01/06/2026).
+
+**Vị trí:** trong 2.4.2, ngay sau Bảng 7, trước 2.5. Đoạn "Tổng hợp lại, khảo sát cho thấy…" chuyển xuống cuối phần phỏng vấn, thay bằng đoạn "Tổng hợp nghiên cứu sơ cấp" bên dưới. Thứ tự 2.4.2: Nghiên cứu thứ cấp → Khảo sát định lượng (phương pháp, biểu đồ, Bảng 7) → Phỏng vấn sâu → Tổng hợp nghiên cứu sơ cấp.
+
+> **Nghiên cứu sơ cấp – phỏng vấn sâu Ban chuyên môn FCOC**
 >
-> Ngày 26/5/2026, nhóm phỏng vấn sâu bán cấu trúc (10–15 phút/cuộc) bốn thành viên FPTU Cóc Gia Đường Club (FCOC): anh Nguyễn Sỹ Long (Trưởng ban chuyên môn), anh Nguyễn Thế Đức (Phó chủ nhiệm), thành viên Tuấn Phong và một thành viên chưa ghi tên trong bản ghi. Bộ hướng dẫn phỏng vấn gồm 6 nhóm chủ đề; bản ghi âm và bản gỡ băng tại Phụ lục B. Người được phỏng vấn được thông báo mục đích và quyền rút lui; dữ liệu chỉ phục vụ mục đích học thuật và ấn phẩm của dự án.
+> Để hiểu đối tượng chính từ góc nhìn người trong nghề, ngày 01/06/2026 nhóm phỏng vấn sâu bán cấu trúc bốn thành viên Ban chuyên môn FPTU Cóc Gia Đường Club (FCOC), CLB Lân Sư Rồng duy nhất tại Trường Đại học FPT Hà Nội. Mỗi cuộc phỏng vấn kéo dài khoảng 3–8 phút, được ghi âm và gỡ băng (Phụ lục B). Câu hỏi xoay quanh năm chủ đề: cơ duyên đến với bộ môn; khổ luyện và chấn thương; khoảnh khắc tự hào khi biểu diễn; cách thế hệ trẻ đón nhận bộ môn; kỳ vọng về một giải đấu dành cho sinh viên. Người được phỏng vấn được thông báo mục đích của dự án ở đầu mỗi cuộc phỏng vấn.
 >
-> *Bảng [số]. Mã hóa kết quả phỏng vấn sâu Ban chuyên môn FCOC theo nhóm chủ đề*
+> *Bảng [số]. Danh sách người được phỏng vấn*
 >
-> | Nhóm chủ đề | Nội dung ghi nhận | Được dùng trong dự án |
+> | Người được phỏng vấn | Vai trò tại FCOC | Thời gian gắn bó với bộ môn |
 > |---|---|---|
-> | Cơ duyên với bộ môn | Đến với bộ môn qua buổi truyền thông của CLB, lớp võ hoặc sự kiện của trường; CLB là "mái nhà thứ hai" | Tuyến bài câu chuyện vận động viên |
-> | Thế hệ trẻ và định kiến xã hội | Gen Z có thể lực tốt nhưng một bộ phận tham gia vì sở thích nhất thời; FCOC là CLB Lân Sư Rồng duy nhất tại trường, ít thành viên hơn các CLB võ khác | Insight persona cộng đồng Lân Sư Rồng (mục 2.4.1) |
-> | Chuyên môn kỹ thuật | Đầu lân nặng khoảng 5 kg; "hình pháp", "tam bái" là thử thách với người mới; động tác khó nhất là vật bốc và bay búng; múa rồng cần cả đội đồng bộ | "Tam Linh Khí Fact", chuỗi POV |
-> | Khổ luyện và hậu trường | Chấn thương khó tránh, nặng nhất là trẹo chân; "rất hạnh phúc" khi nhấc được đầu lân; CLB thưa thành viên, việc huấn luyện dựa vào sự kèm cặp của thầy và đàn anh | Phim tài liệu "Tam Linh Bách Luyện" |
-> | Truyền thống và hiện đại | Người trẻ đón nhận bộ môn qua hình ảnh, video trên mạng xã hội; điều quan trọng là "mang được giá trị bản sắc của Lân Sư Rồng cho xã hội" | Chọn fanpage, TikTok làm kênh chính |
-> | Tầm nhìn | Mong có một giải đấu ngay tại trường để khẳng định vị thế của bộ môn và của CLB | "Thiên Linh Tranh Vũ" Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026 |
+> | Nguyễn Sỹ Long | Trưởng ban Chuyên môn | 2 năm tại CLB, từ năm nhất |
+> | Nguyễn Thế Đức | Phó Chủ nhiệm, sinh viên K19 | Từ lớp 11 (đội lân ở quê), vào CLB từ năm nhất |
+> | Tuấn Phong | Thành viên Ban chuyên môn | 2 năm tại CLB |
+> | Một thành viên (bản gỡ băng không ghi tên) | Thành viên Ban chuyên môn | Vào CLB qua lớp võ của trường |
 >
-> Kết quả phỏng vấn khớp với khảo sát ở một điểm: người làm nghề muốn được nhìn nhận như vận động viên, trong khi người trẻ chưa từng thấy họ ở vai trò đó. Đây là căn cứ cho thông điệp "Chạm Tam Linh, Vinh Tâm Sức".
+> *Bảng [số]. Kết quả phỏng vấn sâu theo nhóm chủ đề*
+>
+> | Chủ đề | Ghi nhận chính | Ý nghĩa với dự án |
+> |---|---|---|
+> | Cơ duyên đến với bộ môn | Cả bốn người đến với bộ môn qua một lần tiếp xúc trực tiếp: buổi giới thiệu CLB có tiếng trống và con lân (anh Long), lớp võ do thầy dẫn dắt, đội lân ở quê (anh Đức), một sự kiện của trường (anh Phong) | Điểm chạm trực tiếp là cửa vào bộ môn; khớp với khảo sát (Q8, Q19) |
+> | Kỹ thuật và khổ luyện | Đầu lân nặng khoảng 5 kg, người mới phải tập thể lực trước khi học "hình pháp", "tam bái". Múa lân cần hai người ăn ý; động tác khó nhất là vật bốc (lên một chân, hai chân, lên đầu) và bay búng. Múa rồng ít tốn thể lực hơn nhưng cả đội phải đồng bộ, dễ gãy nhịp | Chất liệu cho "Tam Linh Khí Fact" và phim tài liệu |
+> | Chấn thương | Chấn thương được coi là chuyện bình thường của một bộ môn "vừa là nghệ thuật vừa là thể thao"; nặng nhất anh Long từng gặp là trẹo chân khi diễn động tác khó, sau đó coi là bài học để phòng tránh | Mạch nội dung về sự hy sinh phía sau màn trình diễn |
+> | Niềm tự hào khi biểu diễn | Tiếng vỗ tay của khán giả, nhất là lần diễn đầu tiên và các buổi diễn Trung Thu; được đi diễn ngoài trường, ở hội làng | Người làm nghề cần được ghi nhận; căn cứ cho vế "Vinh Tâm Sức" của thông điệp |
+> | Thế hệ trẻ | Gen Z, Gen Alpha tiếp cận bộ môn qua hình ảnh, video trên mạng xã hội và đón nhận tích cực; có thể lực tốt nhưng phần lớn tham gia vì sở thích, muốn trải nghiệm, chưa gắn bó lâu như thế hệ trước | Chọn fanpage và TikTok làm kênh chính; nội dung cần giữ chân người mới |
+> | Thực trạng CLB | FCOC là CLB duy nhất ở trường tập Lân Sư Rồng, ít người hơn các CLB võ; hiện thưa thành viên, việc huấn luyện "khá yếu so với hồi xưa", dựa vào sự kèm cặp của thầy và đàn anh; với thành viên, CLB là "mái nhà thứ hai" | Insight cho persona cộng đồng Lân Sư Rồng (mục 2.4.1); mạch nội dung về người truyền nghề |
+> | Kỳ vọng về giải đấu | CLB và thầy mong có một giải ngay tại trường để khẳng định vị thế của bộ môn và CLB trong trường, khu vực Hà Nội; thành viên từng thi đấu ở Vĩnh Phúc và muốn CLB vươn tới các giải lớn hơn | Căn cứ tổ chức "Thiên Linh Tranh Vũ" Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026 |
+>
+> Một số ý kiến tiêu biểu (trích, đã lược bỏ từ đệm):
+>
+> - "Đây vừa là một môn nghệ thuật nhưng cũng vừa là một bộ môn thể thao, cho nên chấn thương là điều hết sức bình thường." (anh Nguyễn Sỹ Long)
+> - "Cái đầu lân khoảng năm cân, khi bọn em nhấc lên thì rất khó, cho đến khi tập thể lực… làm được thì em cảm thấy rất hạnh phúc." (thành viên Ban chuyên môn)
+> - "Hãy tiếp tục giữ lửa cho truyền thống của Việt Nam, cũng như Lân Sư Rồng nói riêng." (anh Tuấn Phong)
+>
+> Hạn chế: mẫu phỏng vấn nhỏ (4 người, cùng một CLB) và thời lượng ngắn, nên kết quả dùng để định hướng nội dung, không đại diện cho toàn bộ cộng đồng Lân Sư Rồng phía Bắc.
+>
+> **Tổng hợp nghiên cứu sơ cấp** (thay đoạn "Tổng hợp lại, khảo sát cho thấy…")
+>
+> Hai nguồn sơ cấp cho kết quả khớp nhau ở hai điểm. Thứ nhất, cả người trẻ và người trong nghề đều đến với bộ môn qua tiếp xúc trực tiếp: 42,7% người trả lời khảo sát cho rằng bộ môn chưa có nhiều hoạt động trải nghiệm, trong khi bốn thành viên FCOC đều bắt đầu từ một buổi giới thiệu, lớp võ hay sự kiện cụ thể. Thứ hai, người làm nghề tự hào khi được khán giả ghi nhận, nhưng phần khổ luyện phía sau ít được biết đến; người trả lời khảo sát cũng mong được thấy "nỗ lực thầm lặng", "cái đẹp sau cánh gà". Người trẻ không quay lưng với Lân Sư Rồng; điều còn thiếu là điểm chạm ngoài mùa lễ hội, ở định dạng quen thuộc (video ngắn, phim tài liệu ngắn, trải nghiệm trực tiếp), và câu chuyện về con người phía sau màn trình diễn. Đây là căn cứ cho thông điệp "Chạm Tam Linh, Vinh Tâm Sức" và các phát hiện chính tại mục 2.5.
 
-**[CẦN XÁC NHẬN DỮ LIỆU]** Phụ lục B đang ghi ngày phỏng vấn 26/5/2026 nhưng bản gỡ băng ghi 01/06/2026 → nhóm chốt một ngày.
+**Cần nhóm chốt trước khi đưa vào:**
+- Ngày phỏng vấn: bản gỡ băng ghi 01/06/2026, Phụ lục B ghi 26/5/2026.
+- Tên thành viên thứ tư (file FPT University 9).
+- Tên CLB trong bản gỡ băng bị nhận dạng sai ("Bộ Cốc Ra đường", "ép cọc"); trong báo cáo thống nhất là FPTU Cóc Gia Đường Club.
+- Bản gỡ băng của anh Đức trên Drive bị cắt giữa chừng; phần trên dựa vào bản tóm tắt đi kèm, nên nghe lại file ghi âm nếu cần trích nguyên văn.
 
 ### 2.5 NHÁP bảng PAS – **chưa đưa vào báo cáo**
 
