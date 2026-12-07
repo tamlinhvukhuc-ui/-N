@@ -38,7 +38,7 @@ Có hai cách sửa. Nhóm chọn một rồi sửa đồng bộ cả bài.
   - 6.3.2.2.
 - **Cách 2 – giữ 718.185:** trả Bảng 5.1 và 5.2 về số cũ (Facebook 342.154, TikTok 376.031, tương tác TikTok 14.362). Cách này phải sửa ngược lại phần nhóm vừa cập nhật.
 
-Các dòng có số này đều được đánh dấu **[SỐ TỔNG]** trong file. Bảng dưới đây ghi theo Cách 1.
+Các dòng có số này đều được đánh dấu **[SỐ TỔNG]** trong tài liệu này. Bảng dưới đây ghi theo Cách 1.
 
 ---
 
@@ -75,10 +75,10 @@ Các dòng có số này đều được đánh dấu **[SỐ TỔNG]** trong fi
 | 1.1 và 1.2, chú thích ảnh | `Ảnh 1: Giải Nam Sư Quốc tế…`, `Ảnh 2,3: Bộ môn Lân Sư Rồng` | Phải đánh số chung với hình | `Hình 1. Giải Nam Sư Quốc tế – Tranh Cúp Liên đoàn Lân Sư Rồng TP.HCM` và `Hình 2. Bộ môn Lân Sư Rồng` (2 ảnh gộp thành 1 hình hoặc tách Hình 2, Hình 3) |
 | 1.3.1, dưới `- Mục tiêu`, dòng Hashtag | `đã được sử dụng trong hơn 150 bài đăng trên mạng xã hội` | Đây là kết quả, không phải mục tiêu | `Hashtag: #TamLinhVuKhuc và #ThienLinhTranhVu2026; mục tiêu 150 nội dung do người dùng tạo (UGC).` |
 | 1.3.1, dòng Offline | `Khoảng 1500 người … với 15 đoàn thi đấu.` | **Mới sai.** Số không khớp KPI (2.000 người) và không khớp thực tế (19 đoàn) | `Tương tác trực tiếp (offline): 2.000 người tham gia các hoạt động của dự án, gồm booth trải nghiệm và "Thiên Linh Tranh Vũ" Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026 với 15–20 đoàn thi đấu.` |
-| 1.3.1, dòng Truyền thông | `Chiến dịch đã góp phần tôn vinh … tiếp cận khoảng \[số\] người dùng, tạo ra 718.185 lượt xem (tính đến ngày 24/11/2026), 25.483 lượt tương tác…` | Ghi kết quả; còn chỗ `[số]` | `Truyền thông (toàn chiến dịch, 3 tháng): 500.000 lượt tiếp cận, 1.000.000 lượt xem, hơn 50.000 lượt tương tác; fanpage đạt 2.500 người theo dõi, TikTok đạt 1.000 người theo dõi. Chi tiết tại mục 3.2.2.` |
-| 1.3.3, Giai đoạn 3 | `Tổ chức THIÊN LINH TRANH VŨ \| Giải Lân Sư Rồng … lần thứ I năm 2026` | Sai dạng tên giải | `Tổ chức "Thiên Linh Tranh Vũ" Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026` |
+| 1.3.1, dòng Truyền thông | `Chiến dịch đã góp phần tôn vinh … tiếp cận khoảng [số] người dùng, tạo ra 718.185 lượt xem (tính đến ngày 24/11/2026), 25.483 lượt tương tác…` | Ghi kết quả; còn chỗ `[số]` | `Truyền thông (toàn chiến dịch, 3 tháng): 500.000 lượt tiếp cận, 1.000.000 lượt xem, hơn 50.000 lượt tương tác; fanpage đạt 2.500 người theo dõi, TikTok đạt 1.000 người theo dõi. Chi tiết tại mục 3.2.2.` |
+| 1.3.3, Giai đoạn 3 | `Tổ chức THIÊN LINH TRANH VŨ` | Sai dạng tên giải | `Tổ chức "Thiên Linh Tranh Vũ" Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026` |
 | 1.4.2 | `Công ty cổ phần DL Media` | Tên chưa đủ; chương 2, 4, 6 ghi khác | `Công ty Cổ phần DL Media Group` |
-| 1.5, đoạn 2 | `giải đấu "THIÊN LINH TRANH VŨ \| Giải Lân` | Sai dạng tên giải | `"Thiên Linh Tranh Vũ" Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026` |
+| 1.5, đoạn 2 | `giải đấu "THIÊN LINH TRANH VŨ` | Sai dạng tên giải | `"Thiên Linh Tranh Vũ" Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026` |
 | 1.6, ô Trần Xuân Triển | `Phó ban Truyền thông (Trưởng ban Media) giải Thiên Linh Tranh Vũ` | Tên giải viết tắt | `…giải "Thiên Linh Tranh Vũ" Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026` (hoặc chỉ ghi `tại giải`, vì tên đầy đủ đã có ở trên) |
 
 ---
@@ -108,11 +108,11 @@ Các dòng có số này đều được đánh dấu **[SỐ TỔNG]** trong fi
 | 2.4.2, ngay sau câu trên | `[image]` dính liền đoạn phương pháp | Ảnh chưa tách khỏi đoạn; 19 biểu đồ khảo sát chưa có chú thích | Tách ảnh xuống dòng riêng. Ghi chú thích dưới từng biểu đồ (danh sách 19 chú thích ở mục 7.2 file lần 2). |
 | 2.4.2, **Bảng 7** | Cả bảng | **Vẫn dùng số cũ** | Sửa theo bảng ở mục 2.4 bên dưới |
 | 2.4.2, phỏng vấn sâu | `Ngày 26/5/2026, nhóm phỏng vấn sâu bán cấu trúc (10–15 phút/cuộc) mười bốn thành viên FPTU Cóc Gia Đường Club (FCOC):` (cả đoạn) | Đây là bản nháp cũ (chưa được duyệt) và đang sai: số người là 4, không phải "mười bốn"; ngày ghi âm là 01/06/2026; mỗi cuộc khoảng 3–8 phút; chưa có tên người được phỏng vấn; "6 nhóm chủ đề" và "quyền rút lui" chưa kiểm chứng | Thay bằng bản nháp mới ở mục 2.4 file lần 2 (bản này cũng có trong Claude Doc "Bản sửa FINAL REPORT – lần 2"). Cần chốt trước: ngày phỏng vấn (01/06 hay 26/5) và tên người thứ tư. |
-| 2.4.2, bảng phỏng vấn | `Bảng \[số\]. Mã hóa kết quả phỏng vấn sâu` | Bảng chưa đánh số | Đánh số tiếp theo Bảng 7 (`Bảng 8`). Đánh số lại các bảng sau. |
+| 2.4.2, bảng phỏng vấn | `Bảng [số]. Mã hóa kết quả phỏng vấn sâu` | Bảng chưa đánh số | Đánh số tiếp theo Bảng 7 (`Bảng 8`). Đánh số lại các bảng sau. |
 | 2.5 SWOT | `Giải Thiên Linh Tranh Vũ` | Tên giải viết tắt | Ghi tên đầy đủ (chỉ cần ở lần nhắc đầu tiên trong mục) |
 | 2.5 SWOT, ô Thách thức | `gặp bất ổn trong nội bộ` | Nội dung nhạy cảm | `chưa thể đứng ra bảo trợ với tư cách đơn vị` |
 | 2.5 SWOT, ô Điểm yếu | `đã phải đổi format` (Khắc Họa) | Đây là kết quả thực tế; chương 2 là kế hoạch | `hình thức cuộc thi thiết kế đòi hỏi kỹ năng và hiểu biết chuyên môn, có thể khó thu hút đủ bài dự thi` |
-| 2.5, bảng PAS | `Bảng \[số\]. Phát hiện chính theo mô hình PAS` | Bảng chưa đánh số | Đánh số bảng tiếp theo |
+| 2.5, bảng PAS | `Bảng [số]. Phát hiện chính theo mô hình PAS` | Bảng chưa đánh số | Đánh số bảng tiếp theo |
 
 ### 2.4 Bảng 7 – số đúng (theo biểu đồ Google Form, n = 225)
 
@@ -172,7 +172,7 @@ Các dòng có số này đều được đánh dấu **[SỐ TỔNG]** trong fi
 | Hàng | Tìm | Sửa thành (theo Bảng 5.1–5.5) |
 |---|---|---|
 | Fanpage | `273.800 lượt xem (trên 89 bài đến 24/11) và 8.139 lượt tương tác` ; `26.471 lượt xem` | `349.100 lượt xem và 11.121 lượt tương tác (tính đến 07/12/2026)` ; `26.497 lượt xem` |
-| TikTok **[SỐ TỔNG]** | `347.963 lượt xem (chiếm \>55% tổng lượt xem số toàn chiến dịch 718.185), 11.251 lượt thích, 1.919 lượt chia sẻ, vượt mốc 500 followers (01/11)` | `383.590 lượt xem (khoảng 52% tổng 732.690 lượt xem), 12.419 lượt thích, 2.039 lượt chia sẻ, 1.900 người theo dõi` |
+| TikTok **[SỐ TỔNG]** | `347.963 lượt xem (chiếm >55% tổng lượt xem số toàn chiến dịch 718.185), 11.251 lượt thích, 1.919 lượt chia sẻ, vượt mốc 500 followers (01/11)` | `383.590 lượt xem (khoảng 52% tổng 732.690 lượt xem), 12.419 lượt thích, 2.039 lượt chia sẻ, 1.900 người theo dõi` |
 | Tam Linh Khí Fact | `5 bài chính (04–09/10) và các tập mở rộng` | `8 tập trên TikTok và Facebook (04/10 – 02/11/2026), đạt 167.819 lượt xem` (giữ phần `32.143 lượt xem/ngày` nếu số này đúng) |
 | Phim tài liệu | `công chiếu 04/11 đạt 16.305 lượt xem, 1.215 tương tác` | `công chiếu 04/11 đạt 17.306 lượt xem, 1.447 tương tác` |
 | Khắc Họa và Kỳ Nguyện | `Chuỗi bài cuộc thi đạt 40.329 lượt xem trên Facebook` | `40.434 lượt xem trên Facebook (43.616 lượt xem tính cả TikTok)` |
@@ -216,30 +216,30 @@ Các dòng có số này đều được đánh dấu **[SỐ TỔNG]** trong fi
 | 5.1.1, đoạn mở | `112 bài đăng trên fanpage Tam Linh Vũ Khúc (19/09 – 04/12/2026)` | Bài đầu tiên đăng ngày 20/09 (theo 4.2.2, 6.1.1.2 và Tóm tắt) | `(20/09 – 04/12/2026)` |
 | Bảng 5.1 | `Lượt xem trung bình mỗi bài … 3.055` | 349.100 / 112 = 3.117. Số 3.055 tính từ tổng cũ. | `3.117` |
 | Bảng 5.2 | Bảng chưa có chú thích ở trên (chú thích `Bảng 5.2…` nằm dưới hai hình) | Kiểm tra lại: chú thích phải nằm ngay trên bảng | Chuyển `Bảng 5.2. Kết quả kênh TikTok "Tam Linh Vũ Khúc"` xuống ngay trên bảng |
-| Bảng 5.2 | `Lượt xem hồ sơ \| 5000` | Số thiếu dấu chấm phân cách | `5.000` |
-| Bảng 5.2 | `Video trên 3.000 lượt xem \| Trên 3.000` | Cột KPI ghi lặp lại tên chỉ số | Ghi KPI theo kế hoạch ở 3.2.2 (số video cần đạt), hoặc `[CẦN XÁC NHẬN DỮ LIỆU]` |
+| Bảng 5.2 | `Lượt xem hồ sơ  /  5000` | Số thiếu dấu chấm phân cách | `5.000` |
+| Bảng 5.2 | `Video trên 3.000 lượt xem  /  Trên 3.000` | Cột KPI ghi lặp lại tên chỉ số | Ghi KPI theo kế hoạch ở 3.2.2 (số video cần đạt), hoặc `[CẦN XÁC NHẬN DỮ LIỆU]` |
 | Bảng 5.8, dòng Đơn vị bảo trợ | `6 đơn vị bảo trợ truyền thông (FCOC, Nhơn Nghĩa Đường, Tứ Câu Đà Nẵng, Tứ Kỳ Hà Nội, Giải Trí Văn Hóa, YOUTH+)` | Lời cảm ơn và 6.1.1.1 ghi 09 đơn vị. FCOC là đơn vị đồng hành, không phải bảo trợ truyền thông. | `9 đơn vị bảo trợ truyền thông (7 đoàn, CLB Lân Sư Rồng và 2 trang Giải trí Văn Hóa, Youth+)`. Kiểm tra lại danh sách theo Lời cảm ơn. |
 | Bảng 5.8, dòng Truyền miệng | `4 CLB (Nunchaku, Psychology, Street Workout, Võ thuật Điện ảnh)` | Mục 4.3.4 ghi "các lớp Vovinam" | Chốt một bản cho cả hai chỗ |
-| **Bảng 5.9** **[SỐ TỔNG]** | `Lượt tiếp cận (đo bằng lượt xem) \| 500.000 \| 718.185 \| Vượt (144%)` | Mâu thuẫn với Bảng 80, mục 6.2.3 và 6.3.1.5, các chỗ đó đều ghi lượt tiếp cận **không đo được** | `Lượt tiếp cận \| 500.000 \| Không đo được (Meta Business Suite không còn cung cấp) \| –` |
-| Bảng 5.9 **[SỐ TỔNG]** | `718.185 (Facebook 349.100; TikTok 376.031) \| 72%` | Cộng không ra tổng | `732.690 (Facebook 349.100; TikTok 383.590) \| 73%` |
-| Bảng 5.9 **[SỐ TỔNG]** | `25.483 (Facebook 11.121; TikTok 14.362) \| 51%` | Số TikTok lệch với Bảng 5.2 (14.714) | `25.835 (Facebook 11.121; TikTok 14.714) \| 52%` |
+| **Bảng 5.9** **[SỐ TỔNG]** | `Lượt tiếp cận (đo bằng lượt xem)  /  500.000  /  718.185  /  Vượt (144%)` | Mâu thuẫn với Bảng 80, mục 6.2.3 và 6.3.1.5, các chỗ đó đều ghi lượt tiếp cận **không đo được** | `Lượt tiếp cận  /  500.000  /  Không đo được (Meta Business Suite không còn cung cấp)  /  –` |
+| Bảng 5.9 **[SỐ TỔNG]** | `718.185 (Facebook 349.100; TikTok 376.031)  /  72%` | Cộng không ra tổng | `732.690 (Facebook 349.100; TikTok 383.590)  /  73%` |
+| Bảng 5.9 **[SỐ TỔNG]** | `25.483 (Facebook 11.121; TikTok 14.362)  /  51%` | Số TikTok lệch với Bảng 5.2 (14.714) | `25.835 (Facebook 11.121; TikTok 14.714)  /  52%` |
 | Nhận xét chung dưới Bảng 5.9 **[SỐ TỔNG]** | `lần lượt đạt 72% và 51%` | Sửa theo Bảng 5.9 | `lần lượt đạt 73% và 52%` |
 | 5.1.2, Bảng 5.11, dòng Bình luận | `253 bình luận trên TikTok` | Bảng 5.2 ghi 256 | `256 bình luận trên TikTok` |
 | 5.1.2, Bảng 5.11, dòng Chia sẻ | `2.010 lượt trên TikTok` | Bảng 5.2 ghi 2.039 | `2.039 lượt trên TikTok` |
-| 5.1.2, mục Cố vấn | `*\[Trích nhận xét của cố vấn chuyên môn…\]*` | Placeholder chưa điền | Điền trích dẫn thật, hoặc xóa dòng. Không tự viết trích dẫn. |
-| 5.1.2, mục Các đoàn | `*\[Trích phản hồi của lãnh đội, huấn luyện viên…\]*` | Như trên | Như trên |
+| 5.1.2, mục Cố vấn | `*[Trích nhận xét của cố vấn chuyên môn…]*` | Placeholder chưa điền | Điền trích dẫn thật, hoặc xóa dòng. Không tự viết trích dẫn. |
+| 5.1.2, mục Các đoàn | `*[Trích phản hồi của lãnh đội, huấn luyện viên…]*` | Như trên | Như trên |
 | 5.1.2, Nhận xét cuối | `***Nhận xét:****` (cả đoạn in nghiêng) | Lỗi định dạng | `**Nhận xét:**` in đậm, phần còn lại để chữ thường, giống các đoạn Nhận xét khác |
-| Toàn chương | 23 dòng `\[Chèn ảnh\]` | Chưa chèn ảnh | Chèn ảnh thật. Bỏ những dòng không có ảnh, cùng chú thích Hình 5.x đi kèm. |
-| 5.2.1, **Bảng 80** **[SỐ TỔNG]** | `718.185 \| Đạt khoảng 62%` | Sai tỷ lệ | `732.690 \| Đạt khoảng 73%` |
-| Bảng 80 **[SỐ TỔNG]** | `25.483 \| Đạt 60%` | Sai tỷ lệ | `25.835 \| Đạt khoảng 52%` |
+| Toàn chương | 23 dòng `[Chèn ảnh]` | Chưa chèn ảnh | Chèn ảnh thật. Bỏ những dòng không có ảnh, cùng chú thích Hình 5.x đi kèm. |
+| 5.2.1, **Bảng 80** **[SỐ TỔNG]** | `718.185  /  Đạt khoảng 62%` | Sai tỷ lệ | `732.690  /  Đạt khoảng 73%` |
+| Bảng 80 **[SỐ TỔNG]** | `25.483  /  Đạt 60%` | Sai tỷ lệ | `25.835  /  Đạt khoảng 52%` |
 | Bảng 80 | `Hơn 210 (số chính xác đang được nhóm tổng hợp)` | Câu ghi chú nội bộ | `Hơn 210` |
-| Bảng 80 | `2500 \| 2900 \| Vượt (145%)` | Sai tỷ lệ (2.900 / 2.500 = 116%); số thiếu dấu chấm | `2.500 \| 2.900 \| Vượt (116%)` |
-| Bảng 80 | Thiếu dòng TikTok | Bảng 5.2 có KPI 1.000 người theo dõi | Thêm dòng: `Người theo dõi TikTok \| 1.000 \| 1.900 \| Vượt (190%) \| Mục 5.1.1` |
+| Bảng 80 | `2500  /  2900  /  Vượt (145%)` | Sai tỷ lệ (2.900 / 2.500 = 116%); số thiếu dấu chấm | `2.500  /  2.900  /  Vượt (116%)` |
+| Bảng 80 | Thiếu dòng TikTok | Bảng 5.2 có KPI 1.000 người theo dõi | Thêm dòng: `Người theo dõi TikTok  /  1.000  /  1.900  /  Vượt (190%)  /  Mục 5.1.1` |
 | Bảng 80, cột Nguồn | `Mục 2.1.1` (6 chỗ) | Sai mục: số liệu nằm ở 5.1.1 | `Mục 5.1.1` |
 | Bảng 80, chú thích | `Bảng 80. Đối chiếu…` | Chương 5 đánh số `Bảng 5.x`, các chương khác đánh số liên tục. Bảng này lại dùng kiểu khác. | Chọn một kiểu đánh số cho cả báo cáo (để làm khi soát danh mục) |
 | 5.2.1, đoạn SMART dòng S **[SỐ TỔNG]** | `lượt xem đạt khoảng 72%, lượt tương tác đạt khoảng 51%` | Sửa theo Bảng 5.9 | `73%` / `52%` |
 | 5.2.1, dòng M | `TikTok Analytics` | Chỗ khác trong chương ghi "TikTok Studio" | `TikTok Studio` |
-| 5.2.1, sau đoạn SMART | `**\[CẦN BỔ SUNG\]** Hướng dẫn GRA497 yêu cầu ảnh chụp màn hình` | Còn nhãn chờ bổ sung | Chèn ảnh chụp số liệu rồi xóa nhãn |
+| 5.2.1, sau đoạn SMART | `**[CẦN BỔ SUNG]** Hướng dẫn GRA497 yêu cầu ảnh chụp màn hình` | Còn nhãn chờ bổ sung | Chèn ảnh chụp số liệu rồi xóa nhãn |
 | 5.2.2, Bảng 5.12, Thông tin **[SỐ TỔNG]** | `tổng chiến dịch: 718.185 lượt xem` | Sửa theo tổng mới | `732.690` |
 | 5.2.2, Bảng 5.12, Thái độ **[SỐ TỔNG]** | `25.483 lượt tương tác; 2.379 lượt chia sẻ` | Sửa theo tổng mới | `25.835 lượt tương tác; 2.408 lượt chia sẻ` |
 | 5.2.2, tiêu đề Tầng Thái độ | `**` + xuống dòng + `Tầng Thái độ: công chúng cảm nhận thế nào**` | Lỗi định dạng in đậm | Xóa dấu `**` và dòng trống, đặt tiêu đề trên một dòng |
@@ -274,6 +274,6 @@ Các dòng có số này đều được đánh dấu **[SỐ TỔNG]** trong fi
 
 ---
 
-## Còn để sau (khi mày bảo)
+## Còn để sau (khi nhóm yêu cầu)
 - Mục lục, danh mục hình, danh mục bảng và đánh số lại toàn bộ bảng/hình. Hiện đang lẫn ba kiểu: `Bảng 2–79`, `Bảng 5.x` và `Bảng 80`.
 - Phụ lục A, B. Phụ lục A đang trỏ tới "Bảng 10 (mục 2.4.2)" trong khi bảng khảo sát là Bảng 7. Phụ lục B đang trỏ tới "mục 2.1.4".
