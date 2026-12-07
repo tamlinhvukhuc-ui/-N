@@ -61,7 +61,7 @@ SPEC=[
 ('h1','CHƯƠNG IV. SẢN XUẤT VÀ TRIỂN KHAI'),
 ('sec','C6'),
 ('h2','4.1','Tiến độ triển khai thực tế'),('sec','6.1'),
-('h2','4.2','Phạm vi công việc'),
+('h2','4.2','Phạm vi công việc'),('md','c4_phamvi'),
 ('h3','4.2.1','Quy trình sản xuất hoạt động offline'),('sec','5.4'),('sub','5.4.1'),('md','c4_raci'),('sub','5.4.2'),
 ('h3','4.2.2','Quy trình sản xuất hoạt động online'),('sec','5.5'),('sub','5.5.1'),('sub','5.5.2'),('sub','5.5.3'),('sub','5.5.4'),('sub','5.5.5'),
 ('h3','4.2.3','Quy trình sản xuất các hoạt động truyền thông khác'),('sec','5.6'),('sub','5.6.1'),('sub','5.6.2'),('sub','5.6.3'),('sub','5.6.4'),('sub','5.6.5'),
