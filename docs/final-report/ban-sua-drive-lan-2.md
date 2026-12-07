@@ -22,6 +22,8 @@ Cách dùng: Ctrl+F đoạn trong `…`, thay bằng đoạn ở khung "Thay b�
 
 ## 1. Chương 1 – viết lại theo giọng báo cáo (comment "làm văn à")
 
+Chương 1–3 là phần lập kế hoạch (mục đích, mục tiêu, KPI). Các chỗ sửa ở chương 1–3 chỉ đổi giọng văn và bỏ từ cấm, không đưa kết quả thực tế vào; kết quả để ở Tóm tắt và Chương 4–6.
+
 ### 1.1 Giới thiệu dự án – thay **toàn bộ** từ `Mỗi dịp Trung Thu hay Tết đến` đến hết đoạn `Báo cáo này không chỉ ghi lại những nỗ lực`
 
 > **Thay bằng:**
@@ -58,13 +60,13 @@ Sau khi thay xong, **resolve comment của cô Mai Anh** (hoặc trả lời "Đ
 
 ### 1.3.1 Thông tin dự án
 
+Chương 1–3 là phần lập kế hoạch: mục đích, mục tiêu và KPI đặt ra trước chiến dịch, nên không đưa kết quả thực tế vào. Các dòng dưới `- Mục tiêu` đang ghi kết quả ("đã được sử dụng", "đã tham gia", "718.185 lượt xem") → viết lại theo KPI ở mục 3.2.2 (dòng "Toàn chiến dịch (3 tháng)"). Giữ tiêu đề `- Mục tiêu`.
+
 | Tìm | Thay bằng |
 |---|---|
-| `- Mục tiêu` (dòng ngay trên `Hashtag:`) | `- Kết quả chính` (các dòng dưới là kết quả, không phải mục tiêu) |
-| `Các hashtag #TamLinhVuKhuc và #ThienLinhTranhVu2026 đã được sử dụng trong hơn 150 bài đăng trên mạng xã hội.` | `Các hashtag #TamLinhVuKhuc và #ThienLinhTranhVu2026 được sử dụng trong hơn 210 bài đăng trên mạng xã hội.` (chốt theo Bảng 5.8) |
-| `Khoảng 2000 người đã tham gia` | `Khoảng 2.000 người đã tham gia` |
-| `và giải Thiên Linh Tranh Vũ với 19 đoàn thi đấu.` | `và "Thiên Linh Tranh Vũ" Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026 với 19 đoàn thi đấu.` |
-| Cả dòng `Kết quả truyền thông: Chiến dịch đã góp phần tôn vinh người làm nghề…` | `Kết quả truyền thông: chiến dịch đạt 718.185 lượt xem và 25.483 lượt tương tác trên fanpage và TikTok, với hơn 210 nội dung do người dùng tạo (UGC); không sử dụng quảng cáo trả phí. Chi tiết tại mục 5.1.1.` (xóa luôn vế "tiếp cận khoảng [số] người dùng" và ngày "24/11/2026") |
+| Dòng `Hashtag: … đã được sử dụng trong hơn 150 bài đăng trên mạng xã hội.` | `Hashtag: #TamLinhVuKhuc và #ThienLinhTranhVu2026; mục tiêu 150 nội dung do người dùng tạo (UGC).` |
+| Dòng `Tương tác trực tiếp (offline): Khoảng 2000 người đã tham gia… với 19 đoàn thi đấu.` | `Tương tác trực tiếp (offline): 2.000 người tham gia các hoạt động của dự án, gồm booth trải nghiệm và "Thiên Linh Tranh Vũ" Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026.` |
+| Dòng `Kết quả truyền thông: Chiến dịch đã góp phần tôn vinh… (UGC).` | `Mục tiêu truyền thông (toàn chiến dịch, 3 tháng): 500.000 lượt tiếp cận, 1.000.000 lượt xem và hơn 50.000 lượt tương tác trên fanpage và TikTok; fanpage đạt 2.500 người theo dõi, TikTok đạt 1.000 người theo dõi. Chi tiết tại mục 3.2.2.` |
 
 ### 1.3.2 Tầm nhìn, Sứ mệnh
 
@@ -323,10 +325,10 @@ Hiện **Bảng 5.9 ghi `718.185 (Facebook 349.100; TikTok 376.031)` – cộng 
 
 | Vị trí | Tìm | Sửa |
 |---|---|---|
-| 1.3.1 | `718.185 lượt xem (tính đến ngày 24/11/2026)` | Xem 1.3.1 ở mục 1 (bỏ ngày 24/11) |
+| 1.3.1 | `718.185 lượt xem (tính đến ngày 24/11/2026)` | Đây là phần mục tiêu: viết lại theo KPI, bỏ kết quả (xem 1.3.1 ở mục 1) |
 | 3.2.2, Hình 3 / bảng mục tiêu | Fanpage `2.500 người theo dõi`; TikTok `1000 người theo dõi` | Bảng 30 ghi `Tăng 1.000 người theo dõi`, bảng kế hoạch TikTok ghi `Tăng 500 người theo dõi` → thống nhất (gợi ý: tổng 2.500 fanpage, 1.000 TikTok) |
-| 3.3.3, Bảng 15 | `(tổng 89 bài trên fanpage từ 25/9 đến 24/11/2026)` | `(tổng 112 bài trên fanpage từ 20/09 đến 04/12/2026)` |
-| 3.7, Bảng 54 | `Lượt xem đạt khoảng 62% mục tiêu (mục 5.2.1)` | `Lượt xem đạt khoảng 72% mục tiêu (mục 5.2.1)` |
+| 3.3.3, Bảng 15 | `(tổng 89 bài trên fanpage từ 25/9 đến 24/11/2026)` | Chương 3 là kế hoạch: bỏ vế số bài thực tế này (số thực tế 112 bài, 20/09–04/12/2026 đã có ở chương 4, 5) |
+| 3.7, Bảng 54 | `Lượt xem đạt khoảng 62% mục tiêu (mục 5.2.1)` | Chương 3 là kế hoạch: bỏ con số kết quả, chỉ ghi `Đã xảy ra (mục 5.2.1)`; nếu giữ số thì 62% → 72% |
 | 4.2.2 Kênh TikTok | `Tính đến ngày 22/11/2026, kênh TikTok đạt 347.963 lượt xem … chiếm hơn một nửa tổng lượt xem … (718.185 lượt)` | 347.963/718.185 = 48%, **không phải "hơn một nửa"**. Đổi thành `Tính đến ngày 02/12/2026, kênh TikTok đạt 376.031 lượt xem, chiếm khoảng 52% tổng lượt xem của dự án (718.185 lượt)` |
 | 4.3.4, dòng Fanpage | `đạt 273.800 lượt xem (trên 89 bài đến 24/11) và 8.139 lượt tương tác` | `đạt 342.154 lượt xem và 11.121 lượt tương tác` |
 | 4.3.4, dòng Fanpage | `(26.471` hoặc `26.471 lượt xem` | `26.497` (khớp Bảng 5.1) |
