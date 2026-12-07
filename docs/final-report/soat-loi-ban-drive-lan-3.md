@@ -1,6 +1,6 @@
 # Soát lỗi FINAL REPORT – bản Drive lần 3 (chỉ phần tiếng Việt)
 
-Soát ngày 07/12/2026 trên tab tiếng Việt của Google Doc FINAL REPORT. Không mở các tab tiếng Anh. Mục lục, danh mục hình/bảng và phụ lục để soát cuối.
+Soát ngày 07/12/2026 trên tab tiếng Việt (đối chiếu lại với bản Drive sửa lúc 22:30 cùng ngày) của Google Doc FINAL REPORT. Không mở các tab tiếng Anh. Mục lục, danh mục hình/bảng và phụ lục để soát cuối.
 
 Cách dùng: mở Doc, Ctrl+F đoạn trong cột **Tìm**, rồi sửa theo cột **Sửa thành**. Chương 1–3 là phần kế hoạch (mục đích, mục tiêu, KPI), nên không đưa kết quả thực tế vào đó. Kết quả chỉ nằm ở Tóm tắt và chương 4–6.
 
@@ -150,7 +150,7 @@ Các dòng có số này đều được đánh dấu **[SỐ TỔNG]** trong t�
 ## CHƯƠNG 4
 
 ### Phần đã sửa
-- Chú thích Hình 16–48;
+- Chú thích Hình 16–48 (đã có dấu cách trước chữ "Hình");
 - Từ cấm trong Bảng 64 và Bảng 70;
 - Chú thích Bảng 78.
 
@@ -159,7 +159,6 @@ Các dòng có số này đều được đánh dấu **[SỐ TỔNG]** trong t�
 | Vị trí | Tìm | Lỗi | Sửa thành |
 |---|---|---|---|
 | Toàn chương | Các dòng `[ảnh …](https://drive…)` | Chèn link Drive, chưa chèn ảnh thật | Insert ảnh vào Doc, giữ chú thích bên dưới |
-| Chú thích ảnh 7, 8, 11, 26, 27, 31, 32, 35, 36/37, 46, 51–53 | `…)Hình` | Không có dấu cách hoặc xuống dòng trước chữ "Hình" | Xuống dòng trước chữ `Hình` |
 | Ảnh 28 | `(Hình 33. Poster` | Thừa dấu `(` | `Hình 33. Poster` |
 | Nhóm Hình 42 | Ảnh 42 nằm ở đầu nhóm Hình 42 | Ảnh 42 bị lặp (đã nằm trong Hình 41); còn sót dấu `**` | Xóa ảnh lặp và các dấu `**` |
 | 4.1, Bảng 55 | `Bảng 55. Danh sách đầu việc giải Thiên Linh Tranh Vũ` | Tên giải viết tắt | `Bảng 55. Danh sách đầu việc "Thiên Linh Tranh Vũ" Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026`. Sửa tương tự cho Bảng 56 và Hình 18, 19, 20. |
