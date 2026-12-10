@@ -91,3 +91,17 @@ Cần Trang xác nhận:
 6. **Ảnh cho cột POSTER / THUMBNAIL.** Bài 1, 5, 6, 7 dẫn tới Hình 46 và 47. Các bài còn lại ghi [CẦN BỔ SUNG ảnh] vì ảnh trong bản Drive chỉ là liên kết, chưa nhúng.
 7. **Thứ tự ngày.** Thông báo đổi format đăng ngày 20/10, nhưng bảng góp ý ghi ThS. Hoàng Mai Anh góp ý "thay đổi format" ngày 21/10. Bản nháp không gắn quyết định 20/10 với buổi góp ý này.
 8. **Khoản "Hỗ trợ bài thi Tam Linh Khắc Họa" 1.000.000 đồng** trong chi phí thực tế chưa rõ là quà cảm ơn tác giả hay khoản khác, nên bản nháp chưa nhắc tới.
+
+## Bổ sung 10/12/2026: chi phí booth “Tam Linh Kỳ Nguyện” trong mục 4.5.5
+
+Bảng 89 "Chi phí triển khai booth “Tam Linh Kỳ Nguyện”" nằm sau phần chi phí giải đấu, trước chi phí hai kênh trực tuyến. Bảng được chèn bằng `src/final-report/chuong4-outline/add455_booth.py` (chạy sau `add452_khachoa.py`) và dùng cùng khung với bảng chi phí phim. Các bảng phía sau dời số từ 89–92 thành 90–93.
+
+Số liệu lấy từ ba bảng của FINAL REPORT, cộng lại khớp nhau:
+- Bảng tổng dự trù dự án: khoản booth 4.736.262 đồng, gồm bình nước, in ấn và vận chuyển, ghim, giấy note, bút, bánh kẹo.
+- Bảng tổng chi phí toàn dự án: cờ “Kỳ Nguyện” 3.135.000 đồng, ghi thành dòng riêng.
+- Bảng dự trù hoạt động hỗ trợ: tổng 7.871.262 đồng, gồm cả in cờ.
+
+Cần Trang xác nhận:
+- Cột VAT ghi 0% theo cách các bảng chi phí Khí Fact và phim đang ghi; nguồn không nói rõ khoản nào đã gồm thuế.
+- Mục "Bình nước" (891.000 đồng) lấy đúng theo bảng tổng dự trù; bảng dự trù hoạt động hỗ trợ chỉ ghi "Bình (1 chiếc)".
+- Cuộc thi "Tam Linh Khắc Họa" vẫn chưa có bảng chi phí riêng. Bảng tổng chỉ có dòng "Hỗ trợ bài thi" 1.000.000 đồng, chưa rõ khoản này dùng vào việc gì.
