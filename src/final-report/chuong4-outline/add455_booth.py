@@ -88,33 +88,29 @@ def vnd(n):
     return '{:,}'.format(n).replace(',', '.') + ' VNĐ'
 
 
-ITEMS = [  # hạng mục, mô tả, số lượng, đơn giá
-    ('Chi phí mặt bằng', 'Sảnh Alpha (26/10/2026) và sảnh Delta (27/10/2026), nhà trường hỗ trợ mặt bằng', '2 buổi', 0),
-    ('Chi phí bàn ghế, khung backdrop', 'Mượn từ cơ sở vật chất của nhà trường', '0', 0),
-    ('Chi phí in ấn ấn phẩm booth', 'Poster, standee và ấn phẩm truyền thông offline tại booth (gồm vận chuyển)', '1', 2746262),
-    ('Chi phí vật dụng booth', 'Bình nước', '1', 891000),
-    ('Chi phí văn phòng phẩm', 'Giấy note viết lời chúc', '1 gói', 252000),
-    ('', 'Bút', '10 chiếc', 7000),
-    ('', 'Ghim', '10 hộp', 31200),
-    ('Chi phí quà tặng', 'Bánh kẹo tặng người tham gia viết lời chúc', '1', 465000),
-    ('Chi phí nhân sự trực booth', 'Thành viên nhóm và Ban Tổ chức trực booth, giới thiệu dự án và giải (nhóm tự thực hiện)', '0', 0),
+ITEMS = [  # hạng mục, mô tả, số lượng, đơn giá (cùng cách ghi với bảng chi phí Khí Fact và phim)
+    ('Chi phí địa điểm #1: Sảnh Alpha', 'Mặt bằng đặt booth ngày 26/10/2026 (nhà trường hỗ trợ)', 0, 0),
+    ('Chi phí địa điểm #2: Sảnh Delta', 'Mặt bằng đặt booth ngày 27/10/2026 (nhà trường hỗ trợ)', 0, 0),
+    ('Chi phí bàn ghế, khung backdrop', 'Bàn, ghế và khung backdrop tại booth (mượn từ cơ sở vật chất của nhà trường)', 0, 0),
+    ('Chi phí in ấn ấn phẩm booth', 'Poster, standee và ấn phẩm truyền thông offline tại booth (gồm vận chuyển)', 1, 2746262),
+    ('Chi phí vật dụng booth', 'Bình nước phục vụ booth', 1, 891000),
+    ('Chi phí giấy note', 'Giấy note để người tham gia viết lời chúc (01 gói)', 1, 252000),
+    ('Chi phí bút', 'Bút để người tham gia viết lời chúc (10 chiếc)', 10, 7000),
+    ('Chi phí ghim', 'Ghim (10 hộp)', 10, 31200),
+    ('Chi phí quà tặng', 'Bánh kẹo tặng người tham gia viết lời chúc', 1, 465000),
+    ('Chi phí nhân sự trực booth', 'Thành viên nhóm và Ban Tổ chức trực booth, giới thiệu dự án và giải (nhóm tự thực hiện)', 0, 0),
+    ('Chi phí in cờ “Tam Linh Kỳ Nguyện”', 'In cờ hai mặt: mặt trước in logo các đoàn, mặt sau in 500 lời chúc thu tại booth; trao cho 19 đoàn tại lễ khai mạc giải (22/11/2026)', 1, 3135000),
 ]
-qty = lambda s: int(re.match(r'\d+', s).group())
 
 t = copy.deepcopy(T_TBL)
 for r in t.findall(W('tr'))[1:]:
     t.remove(r)
-booth = 0
+total = 0
 for h, m, q, g in ITEMS:
-    tt = qty(q) * g
-    booth += tt
-    t.append(mkrow(DATA, [h, m, q, vnd(g), '0%', vnd(tt)]))
-assert booth == 4736262, booth
-t.append(mkrow(TOTAL, ['Cộng chi phí booth', '', '', '', '', vnd(booth)], bold=True))
-FLAG = 3135000
-t.append(mkrow(DATA, ['Chi phí in cờ “Tam Linh Kỳ Nguyện”', 'In cờ hai mặt: mặt trước in logo các đoàn, mặt sau in 500 lời chúc thu tại booth; trao cho 19 đoàn tại lễ khai mạc giải (22/11/2026)', '1', vnd(FLAG), '0%', vnd(FLAG)]))
-assert booth + FLAG == 7871262
-t.append(mkrow(TOTAL, ['Tổng chi phí hoạt động “Tam Linh Kỳ Nguyện”', '', '', '', '', vnd(booth + FLAG)], bold=True))
+    total += q * g
+    t.append(mkrow(DATA, [h, m, str(q), vnd(g), '0%', vnd(q * g)]))
+assert total == 7871262, total
+t.append(mkrow(TOTAL, ['Tổng chi phí triển khai booth: Tam Linh Kỳ Nguyện', '', '', '', '', vnd(total)]))
 
 lbl = copy.deepcopy(T_LBL)
 for tn in lbl.iter(W('t')):

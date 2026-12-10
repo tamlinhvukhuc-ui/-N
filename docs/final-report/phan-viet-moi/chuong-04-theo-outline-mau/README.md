@@ -94,7 +94,7 @@ Cần Trang xác nhận:
 
 ## Bổ sung 10/12/2026: chi phí booth “Tam Linh Kỳ Nguyện” trong mục 4.5.5
 
-Bảng 89 "Chi phí triển khai booth “Tam Linh Kỳ Nguyện”" nằm sau phần chi phí giải đấu, trước chi phí hai kênh trực tuyến. Bảng được chèn bằng `src/final-report/chuong4-outline/add455_booth.py` (chạy sau `add452_khachoa.py`) và dùng cùng khung với bảng chi phí phim. Các bảng phía sau dời số từ 89–92 thành 90–93.
+Bảng 89 "Chi phí triển khai booth “Tam Linh Kỳ Nguyện”" nằm sau phần chi phí giải đấu, trước chi phí hai kênh trực tuyến. Bảng được chèn bằng `src/final-report/chuong4-outline/add455_booth.py` (chạy sau `add452_khachoa.py`) và dùng cùng khung với bảng chi phí phim. Các cột là Hạng mục / Mô tả chi tiết / Số lượng / Đơn giá / VAT / Thành tiền, ghi theo cùng cách với bảng chi phí Khí Fact và bảng chi phí phim: cột Số lượng chỉ ghi số, đơn vị để trong Mô tả, mỗi khoản một dòng, có một dòng tổng ở cuối. Tổng là 7.871.262 đồng, gồm cả in cờ. Các bảng phía sau dời số từ 89–92 thành 90–93.
 
 Số liệu lấy từ ba bảng của FINAL REPORT, cộng lại khớp nhau:
 - Bảng tổng dự trù dự án: khoản booth 4.736.262 đồng, gồm bình nước, in ấn và vận chuyển, ghim, giấy note, bút, bánh kẹo.
