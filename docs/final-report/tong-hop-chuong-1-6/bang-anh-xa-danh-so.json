@@ -1,0 +1,1119 @@
+{
+ "map": {
+  "Hình 1": "1.1",
+  "Hình 2": "1.2",
+  "Hình 3": "2.1",
+  "Bảng 1": "2.1",
+  "Bảng 2": "2.2",
+  "Bảng 3": "2.3",
+  "Bảng 4": "2.4",
+  "Bảng 5": "2.5",
+  "Bảng 6": "2.6",
+  "Bảng 7": "2.7",
+  "Bảng 8": "2.8",
+  "Hình 4": "3.1",
+  "Hình 5": "3.2",
+  "Hình 6": "3.3",
+  "Bảng 9": "3.1",
+  "Bảng 10": "3.2",
+  "Bảng 11": "3.3",
+  "Bảng 12": "3.4",
+  "Bảng 13": "3.5",
+  "Bảng 14": "3.6",
+  "Bảng 15": "3.7",
+  "Hình 7": "3.4",
+  "Hình 8": "3.5",
+  "Hình 9": "3.6",
+  "Hình 10": "3.7",
+  "Hình 11": "3.8",
+  "Hình 12": "3.9",
+  "Hình 13": "3.10",
+  "Hình 14": "3.11",
+  "Hình 15": "3.12",
+  "Hình 16": "3.13",
+  "Bảng 16": "3.8",
+  "Hình 17": "3.14",
+  "Bảng 17": "3.9",
+  "Hình 18": "3.15",
+  "Bảng 18": "3.10",
+  "Bảng 19": "3.11",
+  "Bảng 20": "3.12",
+  "Bảng 21": "3.13",
+  "Bảng 22": "3.14",
+  "Bảng 23": "3.15",
+  "Bảng 24": "3.16",
+  "Bảng 25": "3.17",
+  "Bảng 26": "3.18",
+  "Bảng 27": "3.19",
+  "Bảng 28": "3.20",
+  "Bảng 29": "3.21",
+  "Bảng 30": "3.22",
+  "Bảng 31": "3.23",
+  "Bảng 32": "3.24",
+  "Bảng 33": "3.25",
+  "Bảng 34": "3.26",
+  "Bảng 35": "3.27",
+  "Bảng 36": "3.28",
+  "Bảng 37": "3.29",
+  "Bảng 38": "3.30",
+  "Bảng 39": "3.31",
+  "Bảng 40": "3.32",
+  "Bảng 41": "3.33",
+  "Bảng 42": "3.34",
+  "Bảng 43": "3.35",
+  "Bảng 44": "3.36",
+  "Bảng 45": "3.37",
+  "Bảng 46": "3.38",
+  "Bảng 47": "3.39",
+  "Bảng 48": "3.40",
+  "Bảng 49": "4.1",
+  "Bảng 50": "4.2",
+  "Bảng 51": "4.3",
+  "Bảng 52": "4.4",
+  "Bảng 53": "4.5",
+  "Hình 19": "4.1",
+  "Hình 20": "4.2",
+  "Bảng 54": "4.6",
+  "Bảng 55": "4.7",
+  "Hình 21": "4.3",
+  "Hình 22": "4.4",
+  "Hình 23": "4.5",
+  "Hình 24": "4.6",
+  "Hình 25": "4.7",
+  "Hình 26": "4.8",
+  "Hình 27": "4.9",
+  "Hình 28": "4.10",
+  "Hình 29": "4.11",
+  "Hình 30": "4.12",
+  "Hình 31": "4.13",
+  "Bảng 56": "4.8",
+  "Bảng 57": "4.9",
+  "Bảng 58": "4.10",
+  "Bảng 59": "4.11",
+  "Hình 32": "4.14",
+  "Hình 33": "4.15",
+  "Hình 34": "4.16",
+  "Hình 35": "4.17",
+  "Bảng 60": "4.12",
+  "Bảng 61": "4.13",
+  "Hình 36": "4.18",
+  "Hình 37": "4.19",
+  "Bảng 62": "4.14",
+  "Bảng 63": "4.15",
+  "Bảng 64": "4.16",
+  "Bảng 65": "4.17",
+  "Hình 38": "4.20",
+  "Hình 39": "4.21",
+  "Bảng 66": "4.18",
+  "Bảng 67": "4.19",
+  "Bảng 68": "4.20",
+  "Bảng 69": "4.21",
+  "Bảng 70": "4.22",
+  "Bảng 71": "4.23",
+  "Hình 40": "4.22",
+  "Bảng 72": "4.24",
+  "Hình 41": "4.23",
+  "Hình 42": "4.24",
+  "Hình 43": "4.25",
+  "Hình 44": "4.26",
+  "Bảng 73": "4.25",
+  "Hình 45": "4.27",
+  "Hình 46": "4.28",
+  "Hình 47": "4.29",
+  "Hình 48": "4.30",
+  "Hình 49": "4.31",
+  "Hình 50": "4.32",
+  "Hình 51": "4.33",
+  "Hình 52": "5.1",
+  "Bảng 74": "5.1",
+  "Hình 53": "5.2",
+  "Hình 54": "5.3",
+  "Bảng 75": "5.2",
+  "Hình 55": "5.4",
+  "Bảng 76": "5.3",
+  "Hình 56": "5.5",
+  "Hình 57": "5.6",
+  "Hình 58": "5.7",
+  "Bảng 77": "5.4",
+  "Hình 59": "5.8",
+  "Bảng 78": "5.5",
+  "Hình 60": "5.9",
+  "Hình 61": "5.10",
+  "Bảng 79": "5.6",
+  "Bảng 80": "5.7",
+  "Hình 62": "5.11",
+  "Hình 63": "5.12",
+  "Bảng 81": "5.8",
+  "Bảng 82": "5.9",
+  "Bảng 83": "5.10",
+  "Hình 64": "5.13",
+  "Hình 65": "5.14",
+  "Hình 66": "5.15",
+  "Hình 67": "5.16",
+  "Hình 68": "5.17",
+  "Hình 69": "5.18",
+  "Hình 70": "5.19",
+  "Bảng 84": "5.11",
+  "Bảng 85": "5.12",
+  "Bảng 86": "5.13",
+  "Hình 71": "5.20",
+  "Hình 72": "5.21",
+  "Bảng 87": "5.14"
+ },
+ "caps": [
+  [
+   "Hình",
+   "1.1",
+   "Hình 1",
+   "Hình 1. Giải Nam Sư Quốc tế – Tranh Cúp Liên đoàn Lân Sư Rồng TP.HCM"
+  ],
+  [
+   "Hình",
+   "1.2",
+   "Hình 2",
+   "Hình 2. Bộ môn Lân Sư Rồng"
+  ],
+  [
+   "Hình",
+   "2.1",
+   "Hình 3",
+   "Hình 3. Quá trình phát triển và sự đổi mới của nghệ thuật Lân Sư Rồng"
+  ],
+  [
+   "Bảng",
+   "2.1",
+   "Bảng 1",
+   "Bảng 1. Phân tích đối tượng mục tiêu chính"
+  ],
+  [
+   "Bảng",
+   "2.2",
+   "Bảng 2",
+   "Bảng 2. Phân tích đối tượng tiềm năng"
+  ],
+  [
+   "Bảng",
+   "2.3",
+   "Bảng 3",
+   "Bảng 3. Persona 1 – Nghệ nhân chế tác"
+  ],
+  [
+   "Bảng",
+   "2.4",
+   "Bảng 4",
+   "Bảng 4. Persona 2 – Huấn luyện viên, cố vấn chuyên môn"
+  ],
+  [
+   "Bảng",
+   "2.5",
+   "Bảng 5",
+   "Bảng 5. Đối tượng mục tiêu"
+  ],
+  [
+   "Bảng",
+   "2.6",
+   "Bảng 6",
+   "Bảng 6. Kết quả khảo sát định lượng theo nhóm câu hỏi"
+  ],
+  [
+   "Bảng",
+   "2.7",
+   "Bảng 7",
+   "Bảng 7. Mã hóa kết quả phỏng vấn sâu Ban chuyên môn FCOC theo nhóm chủ đề"
+  ],
+  [
+   "Bảng",
+   "2.8",
+   "Bảng 8",
+   "Bảng 8. Phát hiện chính theo mô hình PAS"
+  ],
+  [
+   "Hình",
+   "3.1",
+   "Hình 4",
+   "Hình 4. Mục đích ngắn hạn"
+  ],
+  [
+   "Hình",
+   "3.2",
+   "Hình 5",
+   "Hình 5. Mục đích dài hạn"
+  ],
+  [
+   "Hình",
+   "3.3",
+   "Hình 6",
+   "Hình 6. Mục tiêu định tính"
+  ],
+  [
+   "Bảng",
+   "3.1",
+   "Bảng 9",
+   "Bảng 9. Mục tiêu định lượng"
+  ],
+  [
+   "Bảng",
+   "3.2",
+   "Bảng 10",
+   "Bảng 10. Hướng dẫn nội dung bài đăng Facebook (Facebook Post Content Guidelines)"
+  ],
+  [
+   "Bảng",
+   "3.3",
+   "Bảng 11",
+   "Bảng 11. Hướng dẫn nội dung TikTok (TikTok Guidelines)"
+  ],
+  [
+   "Bảng",
+   "3.4",
+   "Bảng 12",
+   "Bảng 12. Hướng dẫn người dẫn video (VJ Guidelines)"
+  ],
+  [
+   "Bảng",
+   "3.5",
+   "Bảng 13",
+   "Bảng 13. Content pillar Facebook"
+  ],
+  [
+   "Bảng",
+   "3.6",
+   "Bảng 14",
+   "Bảng 14. Content pillar TikTok"
+  ],
+  [
+   "Bảng",
+   "3.7",
+   "Bảng 15",
+   "Bảng 15. Bảng màu sử dụng trong sản xuất ấn phẩm"
+  ],
+  [
+   "Hình",
+   "3.4",
+   "Hình 7",
+   "Hình 7. Logo Tam Linh Vũ Khúc"
+  ],
+  [
+   "Hình",
+   "3.5",
+   "Hình 8",
+   "Hình 8. Typography Tam Linh Khắc Họa"
+  ],
+  [
+   "Hình",
+   "3.6",
+   "Hình 9",
+   "Hình 9. Typography Tam Linh Bách Luyện"
+  ],
+  [
+   "Hình",
+   "3.7",
+   "Hình 10",
+   "Hình 10. Avatar fanpage Tam Linh Vũ Khúc"
+  ],
+  [
+   "Hình",
+   "3.8",
+   "Hình 11",
+   "Hình 11. Frame avatar Tam Linh Vũ Khúc"
+  ],
+  [
+   "Hình",
+   "3.9",
+   "Hình 12",
+   "Hình 12. Frame avatar Thiên Linh Tranh Vũ"
+  ],
+  [
+   "Hình",
+   "3.10",
+   "Hình 13",
+   "Hình 13. Key Visual bản dọc"
+  ],
+  [
+   "Hình",
+   "3.11",
+   "Hình 14",
+   "Hình 14. Key Visual bản ngang"
+  ],
+  [
+   "Hình",
+   "3.12",
+   "Hình 15",
+   "Hình 15. Key Visual Thiên Linh Tranh Vũ"
+  ],
+  [
+   "Hình",
+   "3.13",
+   "Hình 16",
+   "Hình 16. Key Visual bản ngang Thiên Linh Tranh Vũ"
+  ],
+  [
+   "Bảng",
+   "3.8",
+   "Bảng 16",
+   "Bảng 16. Định dạng video của dự án"
+  ],
+  [
+   "Hình",
+   "3.14",
+   "Hình 17",
+   "Hình 17. Liên kết biểu tượng (Symbolic Association)"
+  ],
+  [
+   "Bảng",
+   "3.9",
+   "Bảng 17",
+   "Bảng 17. Chiến lược nội dung"
+  ],
+  [
+   "Hình",
+   "3.15",
+   "Hình 18",
+   "Hình 18. Kênh truyền thông (Media Channels)"
+  ],
+  [
+   "Bảng",
+   "3.10",
+   "Bảng 18",
+   "Bảng 18. Chiến thuật truyền thông (Communication Tactics)"
+  ],
+  [
+   "Bảng",
+   "3.11",
+   "Bảng 19",
+   "Bảng 19. Tổng quan giải “Thiên Linh Tranh Vũ”"
+  ],
+  [
+   "Bảng",
+   "3.12",
+   "Bảng 20",
+   "Bảng 20. Kế hoạch triển khai giải “Thiên Linh Tranh Vũ”"
+  ],
+  [
+   "Bảng",
+   "3.13",
+   "Bảng 21",
+   "Bảng 21. Tiến trình ngày thi đấu giải “Thiên Linh Tranh Vũ”"
+  ],
+  [
+   "Bảng",
+   "3.14",
+   "Bảng 22",
+   "Bảng 22. Quản lý rủi ro và phương án xử lý giải “Thiên Linh Tranh Vũ”"
+  ],
+  [
+   "Bảng",
+   "3.15",
+   "Bảng 23",
+   "Bảng 23. Dự trù kinh phí giải “Thiên Linh Tranh Vũ”"
+  ],
+  [
+   "Bảng",
+   "3.16",
+   "Bảng 24",
+   "Bảng 24. Dự trù kinh phí và quản lý rủi ro hoạt động hỗ trợ"
+  ],
+  [
+   "Bảng",
+   "3.17",
+   "Bảng 25",
+   "Bảng 25. Kế hoạch fanpage “Tam Linh Vũ Khúc”"
+  ],
+  [
+   "Bảng",
+   "3.18",
+   "Bảng 26",
+   "Bảng 26. Quản lý rủi ro fanpage “Tam Linh Vũ Khúc”"
+  ],
+  [
+   "Bảng",
+   "3.19",
+   "Bảng 27",
+   "Bảng 27. Kế hoạch sản xuất chuỗi “Tam Linh Khí Fact”"
+  ],
+  [
+   "Bảng",
+   "3.20",
+   "Bảng 28",
+   "Bảng 28. Kế hoạch sản xuất phim tài liệu “Tam Linh Bách Luyện”"
+  ],
+  [
+   "Bảng",
+   "3.21",
+   "Bảng 29",
+   "Bảng 29. Tổng quan cuộc thi “Tam Linh Khắc Họa”"
+  ],
+  [
+   "Bảng",
+   "3.22",
+   "Bảng 30",
+   "Bảng 30. Thể lệ cuộc thi “Tam Linh Khắc Họa”"
+  ],
+  [
+   "Bảng",
+   "3.23",
+   "Bảng 31",
+   "Bảng 31. Kế hoạch triển khai cuộc thi “Tam Linh Khắc Họa”"
+  ],
+  [
+   "Bảng",
+   "3.24",
+   "Bảng 32",
+   "Bảng 32. Quản lý rủi ro cuộc thi “Tam Linh Khắc Họa”"
+  ],
+  [
+   "Bảng",
+   "3.25",
+   "Bảng 33",
+   "Bảng 33. Dự trù kinh phí cuộc thi “Tam Linh Khắc Họa”"
+  ],
+  [
+   "Bảng",
+   "3.26",
+   "Bảng 34",
+   "Bảng 34. Kế hoạch TikTok “Tam Linh Vũ Khúc”"
+  ],
+  [
+   "Bảng",
+   "3.27",
+   "Bảng 35",
+   "Bảng 35. Quản lý rủi ro TikTok “Tam Linh Vũ Khúc”"
+  ],
+  [
+   "Bảng",
+   "3.28",
+   "Bảng 36",
+   "Bảng 36. Dự trù kinh phí hoạt động truyền thông online"
+  ],
+  [
+   "Bảng",
+   "3.29",
+   "Bảng 37",
+   "Bảng 37. Kế hoạch UGC"
+  ],
+  [
+   "Bảng",
+   "3.30",
+   "Bảng 38",
+   "Bảng 38. Kế hoạch WOM"
+  ],
+  [
+   "Bảng",
+   "3.31",
+   "Bảng 39",
+   "Bảng 39. Kế hoạch KOL"
+  ],
+  [
+   "Bảng",
+   "3.32",
+   "Bảng 40",
+   "Bảng 40. Kế hoạch Earned Media"
+  ],
+  [
+   "Bảng",
+   "3.33",
+   "Bảng 41",
+   "Bảng 41. Kế hoạch Paid Media"
+  ],
+  [
+   "Bảng",
+   "3.34",
+   "Bảng 42",
+   "Bảng 42. Kế hoạch bảo trợ truyền thông"
+  ],
+  [
+   "Bảng",
+   "3.35",
+   "Bảng 43",
+   "Bảng 43. Dự trù kinh phí hoạt động truyền thông khác"
+  ],
+  [
+   "Bảng",
+   "3.36",
+   "Bảng 44",
+   "Bảng 44. Tổng dự trù kinh phí dự án"
+  ],
+  [
+   "Bảng",
+   "3.37",
+   "Bảng 45",
+   "Bảng 45. Nhân sự dự án"
+  ],
+  [
+   "Bảng",
+   "3.38",
+   "Bảng 46",
+   "Bảng 46. Kế hoạch triển khai (Deployment Plan)"
+  ],
+  [
+   "Bảng",
+   "3.39",
+   "Bảng 47",
+   "Bảng 47. Kế hoạch giai đoạn khép lại chiến dịch"
+  ],
+  [
+   "Bảng",
+   "3.40",
+   "Bảng 48",
+   "Bảng 48. Tổng hợp rủi ro chính của dự án và kết quả xử lý"
+  ],
+  [
+   "Bảng",
+   "4.1",
+   "Bảng 49",
+   "Bảng 49. Danh sách đầu việc giải Thiên Linh Tranh Vũ"
+  ],
+  [
+   "Bảng",
+   "4.2",
+   "Bảng 50",
+   "Bảng 50. Phân công nhân sự giải Thiên Linh Tranh Vũ"
+  ],
+  [
+   "Bảng",
+   "4.3",
+   "Bảng 51",
+   "Bảng 51. Phân vai các bên khi tổ chức giải “Thiên Linh Tranh Vũ” theo mô hình RACI"
+  ],
+  [
+   "Bảng",
+   "4.4",
+   "Bảng 52",
+   "Bảng 52. Danh sách đầu việc truyền thông đầu giờ tại các lớp Vovinam"
+  ],
+  [
+   "Bảng",
+   "4.5",
+   "Bảng 53",
+   "Bảng 53. Phân công nhân sự truyền thông đầu giờ tại các lớp Vovinam"
+  ],
+  [
+   "Hình",
+   "4.1",
+   "Hình 19",
+   "Hình 19. Cờ Tam Linh Kỳ Nguyện mặt trước"
+  ],
+  [
+   "Hình",
+   "4.2",
+   "Hình 20",
+   "Hình 20. Cờ Tam Linh Kỳ Nguyện mặt sau"
+  ],
+  [
+   "Bảng",
+   "4.6",
+   "Bảng 54",
+   "Bảng 54. Danh sách đầu việc booth Tam Linh Kỳ Nguyện"
+  ],
+  [
+   "Bảng",
+   "4.7",
+   "Bảng 55",
+   "Bảng 55. Phân công nhân sự booth Tam Linh Kỳ Nguyện"
+  ],
+  [
+   "Hình",
+   "4.3",
+   "Hình 21",
+   "Hình 21. Backdrop sân khấu \"Thiên Linh Tranh Vũ\" Giải Lân Sư Rồng Trường Đại học FPT Hà Nộ"
+  ],
+  [
+   "Hình",
+   "4.4",
+   "Hình 22",
+   "Hình 22. Backdrop check-in tại giải"
+  ],
+  [
+   "Hình",
+   "4.5",
+   "Hình 23",
+   "Hình 23. Màn TV sử dụng tại giải"
+  ],
+  [
+   "Hình",
+   "4.6",
+   "Hình 24",
+   "Hình 24. Cờ lưu niệm"
+  ],
+  [
+   "Hình",
+   "4.7",
+   "Hình 25",
+   "Hình 25. Cờ giải thưởng"
+  ],
+  [
+   "Hình",
+   "4.8",
+   "Hình 26",
+   "Hình 26. Cúp"
+  ],
+  [
+   "Hình",
+   "4.9",
+   "Hình 27",
+   "Hình 27. Huy chương"
+  ],
+  [
+   "Hình",
+   "4.10",
+   "Hình 28",
+   "Hình 28. Dây huy chương"
+  ],
+  [
+   "Hình",
+   "4.11",
+   "Hình 29",
+   "Hình 29. Certificate"
+  ],
+  [
+   "Hình",
+   "4.12",
+   "Hình 30",
+   "Hình 30. Bảng tên đội"
+  ],
+  [
+   "Hình",
+   "4.13",
+   "Hình 31",
+   "Hình 31. Thẻ tên (nametag) đại biểu"
+  ],
+  [
+   "Bảng",
+   "4.8",
+   "Bảng 56",
+   "Bảng 56. Danh sách đầu việc ấn phẩm và màn hình tại sân đấu"
+  ],
+  [
+   "Bảng",
+   "4.9",
+   "Bảng 57",
+   "Bảng 57. Phân công nhân sự ấn phẩm và màn hình tại sân đấu"
+  ],
+  [
+   "Bảng",
+   "4.10",
+   "Bảng 58",
+   "Bảng 58. Danh sách đầu việc nội dung fanpage"
+  ],
+  [
+   "Bảng",
+   "4.11",
+   "Bảng 59",
+   "Bảng 59. Danh sách đầu việc thiết kế fanpage"
+  ],
+  [
+   "Hình",
+   "4.14",
+   "Hình 32",
+   "Hình 32. Một số cảnh trong phim tài liệu \"Tam Linh Bách Luyện\""
+  ],
+  [
+   "Hình",
+   "4.15",
+   "Hình 33",
+   "Hình 33. Hậu trường buổi quay tại sân tập Đoàn Lân Sư Rồng Tứ Kỳ – Hà Nội (20/10/2026)"
+  ],
+  [
+   "Hình",
+   "4.16",
+   "Hình 34",
+   "Hình 34. Poster dọc phim tài liệu \"Tam Linh Bách Luyện\""
+  ],
+  [
+   "Hình",
+   "4.17",
+   "Hình 35",
+   "Hình 35. Thumbnail phim tài liệu \"Tam Linh Bách Luyện\""
+  ],
+  [
+   "Bảng",
+   "4.12",
+   "Bảng 60",
+   "Bảng 60. Danh sách đầu việc phim tài liệu “Tam Linh Bách Luyện”"
+  ],
+  [
+   "Bảng",
+   "4.13",
+   "Bảng 61",
+   "Bảng 61. Phân công nhân sự phim tài liệu “Tam Linh Bách Luyện”"
+  ],
+  [
+   "Hình",
+   "4.18",
+   "Hình 36",
+   "Hình 36. Poster cuộc thi thiết kế cờ \"Tam Linh Khắc Họa\""
+  ],
+  [
+   "Hình",
+   "4.19",
+   "Hình 37",
+   "Hình 37. Poster giới thiệu Ban Giám khảo cuộc thi \"Tam Linh Khắc Họa\""
+  ],
+  [
+   "Bảng",
+   "4.14",
+   "Bảng 62",
+   "Bảng 62. Danh sách đầu việc cuộc thi Tam Linh Khắc Họa"
+  ],
+  [
+   "Bảng",
+   "4.15",
+   "Bảng 63",
+   "Bảng 63. Phân công nhân sự cuộc thi Tam Linh Khắc Họa"
+  ],
+  [
+   "Bảng",
+   "4.16",
+   "Bảng 64",
+   "Bảng 64. Danh sách nội dung kênh TikTok theo content pillar"
+  ],
+  [
+   "Bảng",
+   "4.17",
+   "Bảng 65",
+   "Bảng 65. Danh sách đầu việc thiết kế kênh TikTok"
+  ],
+  [
+   "Hình",
+   "4.20",
+   "Hình 38",
+   "Hình 38. Các bài đợt đầu của chuỗi \"Tam Linh Khí Fact\" trên kênh TikTok"
+  ],
+  [
+   "Hình",
+   "4.21",
+   "Hình 39",
+   "Hình 39. Các video được ghim trên kênh TikTok, gồm hai tập của chuỗi \"Tam Linh Khí Fact\""
+  ],
+  [
+   "Bảng",
+   "4.18",
+   "Bảng 66",
+   "Bảng 66. Danh sách đầu việc chuỗi “Tam Linh Khí Fact”"
+  ],
+  [
+   "Bảng",
+   "4.19",
+   "Bảng 67",
+   "Bảng 67. Phân công nhân sự chuỗi “Tam Linh Khí Fact”"
+  ],
+  [
+   "Bảng",
+   "4.20",
+   "Bảng 68",
+   "Bảng 68. Danh sách đầu việc nội dung do người dùng tạo (UGC)"
+  ],
+  [
+   "Bảng",
+   "4.21",
+   "Bảng 69",
+   "Bảng 69. Danh sách đầu việc truyền miệng (WOM)"
+  ],
+  [
+   "Bảng",
+   "4.22",
+   "Bảng 70",
+   "Bảng 70. Danh sách đầu việc người có ảnh hưởng (KOLs)"
+  ],
+  [
+   "Bảng",
+   "4.23",
+   "Bảng 71",
+   "Bảng 71. Danh sách đầu việc truyền thông lan truyền (Earned Media)"
+  ],
+  [
+   "Hình",
+   "4.22",
+   "Hình 40",
+   "Hình 40. Ảnh chụp kết thúc giải đấu"
+  ],
+  [
+   "Bảng",
+   "4.24",
+   "Bảng 72",
+   "Bảng 72. Agenda ngày thi đấu \"Thiên Linh Tranh Vũ\" Giải Lân Sư Rồng Trường Đại học FPT Hà "
+  ],
+  [
+   "Hình",
+   "4.23",
+   "Hình 41",
+   "Hình 41. Poster \"Thiên Linh Tranh Vũ\" Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng L"
+  ],
+  [
+   "Hình",
+   "4.24",
+   "Hình 42",
+   "Hình 42. Không gian tổ chức tại tòa Omega Hub, Trường Đại học FPT Hà Nội trong ngày thi đấ"
+  ],
+  [
+   "Hình",
+   "4.25",
+   "Hình 43",
+   "Hình 43. Khoảnh khắc check-in, giao lưu và không khí khán đài tại giải"
+  ],
+  [
+   "Hình",
+   "4.26",
+   "Hình 44",
+   "Hình 44. Một số hình ảnh nổi bật tại giải"
+  ],
+  [
+   "Bảng",
+   "4.25",
+   "Bảng 73",
+   "Bảng 73. Các rủi ro phát sinh tại giải đấu “Thiên Linh Tranh Vũ”"
+  ],
+  [
+   "Hình",
+   "4.27",
+   "Hình 45",
+   "Hình 45. Hoạt động truyền thông trực tiếp tại booth và hệ thống ấn phẩm trưng bày (OOH/POS"
+  ],
+  [
+   "Hình",
+   "4.28",
+   "Hình 46",
+   "Hình 46. Thư mời các đoàn đăng trên TikTok"
+  ],
+  [
+   "Hình",
+   "4.29",
+   "Hình 47",
+   "Hình 47. Video do khán giả và vận động viên đăng trên TikTok tại giải"
+  ],
+  [
+   "Hình",
+   "4.30",
+   "Hình 48",
+   "Hình 48. Lượt sử dụng, đăng lại nội dung từ các đoàn Lân Sư Rồng"
+  ],
+  [
+   "Hình",
+   "4.31",
+   "Hình 49",
+   "Hình 49. Truyền miệng cá nhân (Personal WOM)"
+  ],
+  [
+   "Hình",
+   "4.32",
+   "Hình 50",
+   "Hình 50. Truyền miệng hội nhóm trực tuyến (Online Group WOM)"
+  ],
+  [
+   "Hình",
+   "4.33",
+   "Hình 51",
+   "Hình 51. Truyền miệng trực tiếp (Offline WOM)"
+  ],
+  [
+   "Hình",
+   "5.1",
+   "Hình 52",
+   "Hình 52. Tổng quan số liệu fanpage Tam Linh Vũ Khúc trên Meta Business Suite (19/09 – 07/1"
+  ],
+  [
+   "Bảng",
+   "5.1",
+   "Bảng 74",
+   "Bảng 74. Kết quả fanpage Facebook \"Tam Linh Vũ Khúc\""
+  ],
+  [
+   "Hình",
+   "5.2",
+   "Hình 53",
+   "Hình 53. Tổng quan số liệu kênh TikTok Tam Linh Vũ Khúc trên TikTok Studio"
+  ],
+  [
+   "Hình",
+   "5.3",
+   "Hình 54",
+   "Hình 54. Các video có lượt xem cao nhất trên kênh TikTok Tam Linh Vũ Khúc"
+  ],
+  [
+   "Bảng",
+   "5.2",
+   "Bảng 75",
+   "Bảng 75. Kết quả kênh TikTok \"Tam Linh Vũ Khúc\""
+  ],
+  [
+   "Hình",
+   "5.4",
+   "Hình 55",
+   "Hình 55. Số liệu hai video \"Đầu Lân hay đuôi Lân\" và \"Ai điều khiển linh hồn của Lân\" trên"
+  ],
+  [
+   "Bảng",
+   "5.3",
+   "Bảng 76",
+   "Bảng 76. Kết quả chuỗi video \"Tam Linh Khí Fact\""
+  ],
+  [
+   "Hình",
+   "5.5",
+   "Hình 56",
+   "Hình 56. Số liệu bài công bố Ban giám khảo cuộc thi Tam Linh Khắc Họa (15/10/2026)"
+  ],
+  [
+   "Hình",
+   "5.6",
+   "Hình 57",
+   "Hình 57. Booth Tam Linh Kỳ Nguyện tại sảnh Alpha (26/10) và sảnh Delta (27/10/2026)"
+  ],
+  [
+   "Hình",
+   "5.7",
+   "Hình 58",
+   "Hình 58. Cờ Tam Linh Kỳ Nguyện được trao cho các đoàn tại lễ khai mạc giải (22/11/2026)"
+  ],
+  [
+   "Bảng",
+   "5.4",
+   "Bảng 77",
+   "Bảng 77. Kết quả \"Tam Linh Khắc Họa\" và \"Tam Linh Kỳ Nguyện\""
+  ],
+  [
+   "Hình",
+   "5.8",
+   "Hình 59",
+   "Hình 59. Số liệu bài công chiếu phim tài liệu Tam Linh Bách Luyện trên Meta Business Suite"
+  ],
+  [
+   "Bảng",
+   "5.5",
+   "Bảng 78",
+   "Bảng 78. Kết quả phim tài liệu \"Tam Linh Bách Luyện\""
+  ],
+  [
+   "Hình",
+   "5.9",
+   "Hình 60",
+   "Hình 60. Toàn cảnh sàn đấu Omega Hub ngày thi đấu 22/11/2026"
+  ],
+  [
+   "Hình",
+   "5.10",
+   "Hình 61",
+   "Hình 61. Số liệu bài kick-off giải (09/11) và bài công bố kết quả nội dung Lân Địa Bửu (23"
+  ],
+  [
+   "Bảng",
+   "5.6",
+   "Bảng 79",
+   "Bảng 79. Kết quả giải \"Thiên Linh Tranh Vũ\""
+  ],
+  [
+   "Bảng",
+   "5.7",
+   "Bảng 80",
+   "Bảng 80. Số liệu Facebook của giải \"Thiên Linh Tranh Vũ\" theo từng chặng"
+  ],
+  [
+   "Hình",
+   "5.11",
+   "Hình 62",
+   "Hình 62. Video các đoàn tự giới thiệu và ảnh ghép \"Khi hùng âm Tam Linh vang dội\" do các đ"
+  ],
+  [
+   "Hình",
+   "5.12",
+   "Hình 63",
+   "Hình 63. Bài đăng của đại sứ truyền thông và đơn vị bảo trợ truyền thông"
+  ],
+  [
+   "Bảng",
+   "5.8",
+   "Bảng 81",
+   "Bảng 81. Kết quả UGC, WOM, KOL và Earned Media"
+  ],
+  [
+   "Bảng",
+   "5.9",
+   "Bảng 82",
+   "Bảng 82. Kết quả tổng thể so với mục tiêu"
+  ],
+  [
+   "Bảng",
+   "5.10",
+   "Bảng 83",
+   "Bảng 83. Góp ý của giảng viên hướng dẫn và kết quả tiếp thu"
+  ],
+  [
+   "Hình",
+   "5.13",
+   "Hình 64",
+   "Hình 64. Hội đồng trọng tài và cố vấn chuyên môn tại giải Thiên Linh Tranh Vũ"
+  ],
+  [
+   "Hình",
+   "5.14",
+   "Hình 65",
+   "Hình 65. Phỏng vấn vận động viên FPTU Cóc Gia Đường Club trước thềm giải đấu"
+  ],
+  [
+   "Hình",
+   "5.15",
+   "Hình 66",
+   "Hình 66. Video tự giới thiệu của các đoàn tham gia giải Thiên Linh Tranh Vũ"
+  ],
+  [
+   "Hình",
+   "5.16",
+   "Hình 67",
+   "Hình 67. Sinh viên viết lời chúc tại booth Tam Linh Kỳ Nguyện"
+  ],
+  [
+   "Hình",
+   "5.17",
+   "Hình 68",
+   "Hình 68. Khán giả theo dõi trận đấu tại Omega Hub ngày 22/11/2026"
+  ],
+  [
+   "Hình",
+   "5.18",
+   "Hình 69",
+   "Hình 69. Một số bình luận của người xem trên fanpage và kênh TikTok Tam Linh Vũ Khúc"
+  ],
+  [
+   "Hình",
+   "5.19",
+   "Hình 70",
+   "Hình 70. Biểu đồ kết quả khảo sát nhận thức và mức độ đánh giá của khán giả sau chiến dịch"
+  ],
+  [
+   "Bảng",
+   "5.11",
+   "Bảng 84",
+   "Bảng 84. Các chỉ báo phản hồi của khán giả"
+  ],
+  [
+   "Bảng",
+   "5.12",
+   "Bảng 85",
+   "Bảng 85. Đối chiếu kết quả với mục tiêu SMART"
+  ],
+  [
+   "Bảng",
+   "5.13",
+   "Bảng 86",
+   "Bảng 86. Tóm tắt tác động theo ba tầng"
+  ],
+  [
+   "Hình",
+   "5.20",
+   "Hình 71",
+   "Hình 71. Một số bình luận tích cực của người xem trên fanpage và kênh TikTok Tam Linh Vũ K"
+  ],
+  [
+   "Hình",
+   "5.21",
+   "Hình 72",
+   "Hình 72. Sinh viên viết lời chúc tại booth Tam Linh Kỳ Nguyện và khán giả tại sàn đấu Omeg"
+  ],
+  [
+   "Bảng",
+   "5.14",
+   "Bảng 87",
+   "Bảng 87. Các hành vi tham gia của công chúng"
+  ]
+ ]
+}
