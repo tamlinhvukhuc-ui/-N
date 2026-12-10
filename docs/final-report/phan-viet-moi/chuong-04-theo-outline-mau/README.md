@@ -60,3 +60,34 @@ Hình và Bảng được đánh lại liên tục, bắt đầu từ số đầ
     - Invited Guests → Khách mời
     - Offline/Online Communication Activities → Hoạt động truyền thông offline/online
 12. **Ảnh.** Ảnh trong Chương IV ở bản Drive là liên kết tới file Drive (chip), không phải ảnh nhúng, nên bản nháp giữ nguyên dạng đó. Ảnh nhúng chỉ có ở phần Key Visual chép từ Chương III.
+
+## Bổ sung 10/12/2026: cuộc thi “Tam Linh Khắc Họa” trong mục 4.5.2
+
+Khối mới nằm trong 4.5.2, sau chuỗi “Tam Linh Khí Fact” và trước phim “Tam Linh Bách Luyện”. Khối được chèn vào bản nháp bằng `src/final-report/chuong4-outline/add452_khachoa.py` (chạy sau `build4.py`). Cách trình bày theo mục 4.5.3.x của Hương Truyền Khói Nối: đoạn dẫn (vai trò, cách triển khai, cách đánh giá hiệu quả), rồi các bảng.
+
+| Thành phần | Nội dung |
+|---|---|
+| Đoạn dẫn | Vai trò trong GĐ1; cách vận hành online (fanpage là kênh chính, TikTok là kênh vệ tinh); ba tiêu chí đánh giá; kênh phân phối |
+| Bảng 81 | 9 bài đăng từ 09/10 đến 25/10 (cùng khung với bảng bài đăng của chuỗi Khí Fact) |
+| Bảng 82 | Tiến trình cuộc thi: kế hoạch ban đầu và thực tế triển khai |
+| Đoạn "Kết quả triển khai" | Lượt xem, tương tác, số bài dự thi; chi tiết đánh giá ở Chương V |
+| Bảng 83 | Điều chỉnh thực tế (Vấn đề / Điều chỉnh thực tế), như bảng "Practical adjustments" của mẫu |
+| Bảng 84 | Rủi ro thực tế và cách xử lý (STT / Rủi ro / Ảnh hưởng / Cách xử lý / Bài học) |
+
+Các bảng phía sau được đánh lại số, từ Bảng 81–88 thành Bảng 85–92. Thân bài không có câu nào dẫn tới các số này.
+
+Nguồn dữ liệu:
+- Caption các bài cuộc thi trong `docs/drive/TRUYỀN THÔNG/CAPTION FANPAGE.md`.
+- Bảng 29–33 (kế hoạch cuộc thi) và Bảng 48 (tổng hợp rủi ro) của FINAL REPORT.
+- Mục 4.5.1 cũ, Bảng 77 của Chương V, mục 6.2.
+- Bảng góp ý của giảng viên hướng dẫn.
+
+Cần Trang xác nhận:
+1. **[CẦN XÁC NHẬN DỮ LIỆU] Lượt xem Facebook của các bài cuộc thi.** Mục 4.4.2 ghi 40.329, Chương V ghi 40.434 (tổng 43.616 khi tính cả TikTok). Bài công bố Ban Giám khảo ghi 26.471 ở Chương IV và 26.497 ở Chương V.
+2. **[CẦN BỔ SUNG] Số bài vi phạm bản quyền hoặc AI.** Bảng 48 chỉ ghi "đã sơ loại, thông báo vi phạm", không có số bài.
+3. **[CẦN BỔ SUNG] Phản hồi của thí sinh sau thông báo đổi format (nếu có).** Rủi ro số 4 hiện chỉ nêu ảnh hưởng có thể xảy ra.
+4. **Mục tiêu 1.000 lời chúc.** Bài thông báo 20/10 và bài 25/10 công bố 1.000 lời chúc, thực tế thu được 500. Chương V đánh giá "Đạt" theo tiêu chí "đủ cho toàn bộ các đoàn". Bản nháp đưa điểm này vào bảng rủi ro (số 5). Nếu không muốn nêu, xóa dòng đó.
+5. **Định dạng bài 14/10, 20/10, 25/10.** Caption không ghi rõ là ảnh hay video, nên bản nháp ghi chung là "Bài đăng". Ba video TikTok được xác định theo bảng content pillar TikTok: meme, cơ cấu giải thưởng, gia hạn.
+6. **Ảnh cho cột POSTER / THUMBNAIL.** Bài 1, 5, 6, 7 dẫn tới Hình 46 và 47. Các bài còn lại ghi [CẦN BỔ SUNG ảnh] vì ảnh trong bản Drive chỉ là liên kết, chưa nhúng.
+7. **Thứ tự ngày.** Thông báo đổi format đăng ngày 20/10, nhưng bảng góp ý ghi ThS. Hoàng Mai Anh góp ý "thay đổi format" ngày 21/10. Bản nháp không gắn quyết định 20/10 với buổi góp ý này.
+8. **Khoản "Hỗ trợ bài thi Tam Linh Khắc Họa" 1.000.000 đồng** trong chi phí thực tế chưa rõ là quà cảm ơn tác giả hay khoản khác, nên bản nháp chưa nhắc tới.
