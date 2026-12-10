@@ -99,6 +99,7 @@
 | C5 | Chương IV (Bảng 4.x có tiêu đề "Timeline", 7 chỗ) | Từ tiếng Anh còn lại trong bảng | Đổi thành "Tiến độ" hoặc "Thời gian" | Thấp |
 | C6 | Nhiều mục (Objectives, Goals, Big Idea, Key Message…) | Tên tiếng Anh đặt trong ngoặc đơn, không thống nhất có hay không | Thống nhất: giữ bản song ngữ hoặc bỏ | Thấp |
 | C7 | Chương IV và V, các bảng và hình | 34 đoạn tên file ảnh (B5.7) và 1 đoạn trong Bảng 5.13 (B5.8) làm bảng lệch bố cục | Xử lý cùng B5.7 và B5.8 | Cao |
+| C8 | Cuối bản tổng hợp (sau mục 6.4.4) | Bản tổng hợp chỉ gồm Chương I–VI, **không có mục "TÀI LIỆU THAM KHẢO" và các Phụ lục** (phạm vi theo yêu cầu "chương 1–6") | Nếu cần đủ báo cáo, bổ sung phần tài liệu tham khảo và phụ lục vào bản tổng hợp rồi dựng lại | Trung bình |
 
 ---
 
