@@ -270,11 +270,28 @@ def is_chap_head(el):
     return len(t) < 120 and bool(re.match(r'^CHƯƠNG\s+([IVX]+|\d+)\.', t))
 
 
+NUM_HEAD = re.compile(r'^(\d+(?:\.\d+)+)\s+(?=\S)')
+
+
+def num_level(el):
+    """Cấp tiêu đề theo số mục (2.5.2.3 -> 4), chỉ với đoạn ngắn bắt đầu bằng chữ hoa."""
+    if el.tag != W('p'):
+        return None
+    t = S(el).strip()
+    m = NUM_HEAD.match(t)
+    if not m or len(t) > 120 or t[-1] in '.,;:' or not t[m.end():m.end() + 1].isupper():
+        return None
+    return min(m.group(1).count('.') + 1, 4)
+
+
 def classify(p):
     s = style(p)
     t = txt(p)
     if is_chap_head(p):
         return 'H1'
+    nl = num_level(p)
+    if nl:
+        return 'H%d' % nl
     if s == 'Heading1':
         return 'H1'
     if s == 'Heading2':
@@ -496,6 +513,48 @@ def build(src, out, meta_out, pages, pdf_txt=None):
             replace_in_para(el, r'CHƯƠNG\s+6\.', lambda mm: 'CHƯƠNG VI.')
             HITS['ch6'] += 1
 
+    # ----- đưa mục 4.4 (tiền sản xuất) vào chương III (chiến thuật), đánh số lại -----
+    def sidx(prefix):
+        hits = [i for i, el in enumerate(chapters)
+                if el.tag == W('p') and style(el) == 'Heading2' and S(el).strip().startswith(prefix)]
+        if len(hits) != 1:
+            raise SystemExit('mốc mục không rõ: %s (%d)' % (prefix, len(hits)))
+        return hits[0]
+
+    i44, i45, i35 = sidx('4.4 Tiền sản xuất'), sidx('4.5 Triển khai'), sidx('3.5 Tiến độ')
+    assert i35 < i44 < i45, 'thứ tự mục không đúng'
+    block = chapters[i44 + 1:i45]          # đoạn dẫn + 4.4.1–4.4.3 (bỏ tiêu đề 4.4)
+    chapters = chapters[:i44] + chapters[i45:]
+    # tiêu đề tiếng Anh mồ côi trong nguồn (không có nội dung đi kèm, trùng số 6.4.1)
+    chapters = [el for el in chapters
+                if not (el.tag == W('p') and S(el).startswith('6.4.1 For FPTU'))]
+    chapters = chapters[:i35] + block + chapters[i35:]
+    SUB_NEW = {'1': ('3.4.3', 'Hoạt động offline'),
+               '2': ('3.4.4', 'Hoạt động online'),
+               '3': ('3.4.5', 'Hoạt động truyền thông khác')}
+    for el in block:
+        if el.tag == W('p') and style(el) == 'Heading3':
+            m = re.match(r'^[•\s]*4\.4\.([123])\s', S(el))
+            if m:
+                num, title = SUB_NEW[m.group(1)]
+                replace_in_para(el, r'^.*$', lambda mm, n=num, t=title: '%s %s' % (n, t))
+                HITS['sub44'] = HITS.get('sub44', 0) + 1
+
+    def sec_new(old):
+        """Số mục cũ -> số mục mới sau khi chuyển mục 4.4 và đánh số lại chương IV."""
+        fixed = {'4.4.1': '3.4.3', '4.4.2': '3.4.4', '4.4.3': '3.4.5', '4.4': '3.4'}
+        return fixed[old] if old in fixed else '4.4' + old[3:]   # 4.5(.x) -> 4.4(.x)
+
+    SEC_REF = r'((?:mục|Mục)\s+)(4\.4\.[123]|4\.4|4\.5(?:\.\d+)*)(?!\d)'
+    SEC_HEAD = r'^([•\s]*)(4\.5(?:\.\d+)*)(?=\s)'
+    for el in chapters:
+        for p_ in para_list(el):
+            if re.search(SEC_REF, txt(p_)):
+                replace_in_para(p_, SEC_REF, lambda mm: mm.group(1) + sec_new(mm.group(2)))
+                HITS['secref'] = HITS.get('secref', 0) + 1
+        if el.tag == W('p') and style(el) in ('Heading2', 'Heading3') and re.match(SEC_HEAD, txt(el)):
+            replace_in_para(el, SEC_HEAD, lambda mm: mm.group(1) + sec_new(mm.group(2)))
+
     # ----- chú thích Bảng/Hình theo chương -----
     chap = 0
     counter = {}
@@ -573,8 +632,10 @@ def build(src, out, meta_out, pages, pdf_txt=None):
     for el in chapters:
         if is_chap_head(el):
             HEADS.append((1, S(el).replace('CHƯƠNG 6.', 'CHƯƠNG VI.')))
-        elif el.tag == W('p') and style(el) in ('Heading1', 'Heading2'):
-            HEADS.append((1 if style(el) == 'Heading1' else 2, S(el)))
+        elif el.tag == W('p') and (num_level(el) or style(el) in ('Heading1', 'Heading2')):
+            lvl = num_level(el) or (1 if style(el) == 'Heading1' else 2)
+            if lvl <= 2:
+                HEADS.append((lvl, S(el)))
     HEADS.append((1, 'TÀI LIỆU THAM KHẢO'))
     for el in appendix:
         if el.tag == W('p') and style(el) in ('Heading1', 'Heading2'):
