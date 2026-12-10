@@ -1,0 +1,1478 @@
+{
+ "heads": [
+  {
+   "key": "h0",
+   "lvl": 1,
+   "text": "APPROVAL SHEET"
+  },
+  {
+   "key": "h1",
+   "lvl": 1,
+   "text": "TÓM TẮT DỰ ÁN (EXECUTIVE SUMMARY)"
+  },
+  {
+   "key": "h2",
+   "lvl": 2,
+   "text": "Tổng quan dự án theo 5W1H"
+  },
+  {
+   "key": "h3",
+   "lvl": 2,
+   "text": "Kết quả nổi bật"
+  },
+  {
+   "key": "h4",
+   "lvl": 1,
+   "text": "LỜI CẢM ƠN"
+  },
+  {
+   "key": "h5",
+   "lvl": 1,
+   "text": "DANH MỤC TỪ VIẾT TẮT"
+  },
+  {
+   "key": "h6",
+   "lvl": 1,
+   "text": "CHƯƠNG I. GIỚI THIỆU DỰ ÁN"
+  },
+  {
+   "key": "h7",
+   "lvl": 2,
+   "text": "1.1 TÊN DỰ ÁN"
+  },
+  {
+   "key": "h8",
+   "lvl": 2,
+   "text": "1.2 BỐI CẢNH"
+  },
+  {
+   "key": "h9",
+   "lvl": 2,
+   "text": "1.3 XÁC ĐỊNH VẤN ĐỀ"
+  },
+  {
+   "key": "h10",
+   "lvl": 2,
+   "text": "1.4 LÝ DO LỰA CHỌN ĐỀ TÀI"
+  },
+  {
+   "key": "h11",
+   "lvl": 2,
+   "text": "1.5 PHẠM VI DỰ ÁN"
+  },
+  {
+   "key": "h12",
+   "lvl": 2,
+   "text": "1.6 PHƯƠNG PHÁP NGHIÊN CỨU"
+  },
+  {
+   "key": "h13",
+   "lvl": 2,
+   "text": "1.7 VAI TRÒ TRONG CHIẾN DỊCH"
+  },
+  {
+   "key": "h14",
+   "lvl": 2,
+   "text": "1.8 CẤU TRÚC ĐỒ ÁN TỐT NGHIỆP"
+  },
+  {
+   "key": "h15",
+   "lvl": 1,
+   "text": "CHƯƠNG II. NGHIÊN CỨU VÀ PHÂN TÍCH"
+  },
+  {
+   "key": "h16",
+   "lvl": 2,
+   "text": "2.1 ĐỊNH NGHĨA VÀ LÝ THUYẾT"
+  },
+  {
+   "key": "h17",
+   "lvl": 2,
+   "text": "2.2 PHÂN TÍCH TÌNH HÌNH"
+  },
+  {
+   "key": "h18",
+   "lvl": 2,
+   "text": "2.3 CÁC DỰ ÁN TRUYỀN CẢM HỨNG"
+  },
+  {
+   "key": "h19",
+   "lvl": 2,
+   "text": "2.4 VỀ DỰ ÁN TAM LINH VŨ KHÚC"
+  },
+  {
+   "key": "h20",
+   "lvl": 2,
+   "text": "2.5 HÌNH THỨC VÀ NỀN TẢNG TRUYỀN THÔNG"
+  },
+  {
+   "key": "h21",
+   "lvl": 2,
+   "text": "2.6 CÔNG CHÚNG MỤC TIÊU"
+  },
+  {
+   "key": "h22",
+   "lvl": 2,
+   "text": "2.7 PHÂN TÍCH SWOT CỦA TAM LINH VŨ KHÚC"
+  },
+  {
+   "key": "h23",
+   "lvl": 2,
+   "text": "2.8 TỔNG KẾT"
+  },
+  {
+   "key": "h24",
+   "lvl": 1,
+   "text": "CHƯƠNG III. PHÁT TRIỂN VÀ LẬP KẾ HOẠCH"
+  },
+  {
+   "key": "h25",
+   "lvl": 2,
+   "text": "3.1 Tổng quan kế hoạch tổng thể"
+  },
+  {
+   "key": "h26",
+   "lvl": 2,
+   "text": "3.2 Mục đích và mục tiêu"
+  },
+  {
+   "key": "h27",
+   "lvl": 2,
+   "text": "3.3 Chiến lược"
+  },
+  {
+   "key": "h28",
+   "lvl": 2,
+   "text": "3.4 Chiến thuật"
+  },
+  {
+   "key": "h29",
+   "lvl": 2,
+   "text": "3.5 Tiến độ và các mốc chính"
+  },
+  {
+   "key": "h30",
+   "lvl": 2,
+   "text": "3.6 Ngân sách và phân bổ nguồn lực"
+  },
+  {
+   "key": "h31",
+   "lvl": 2,
+   "text": "3.7 Phân bổ tài trợ và phối hợp các bên liên quan"
+  },
+  {
+   "key": "h32",
+   "lvl": 2,
+   "text": "3.8 Quản lý rủi ro"
+  },
+  {
+   "key": "h33",
+   "lvl": 2,
+   "text": "Kết luận Chương III"
+  },
+  {
+   "key": "h34",
+   "lvl": 1,
+   "text": "CHƯƠNG IV. SẢN XUẤT VÀ TRIỂN KHAI"
+  },
+  {
+   "key": "h35",
+   "lvl": 2,
+   "text": "4.1 Tổng quan kế hoạch triển khai"
+  },
+  {
+   "key": "h36",
+   "lvl": 2,
+   "text": "4.2 Phạm vi triển khai thực tế"
+  },
+  {
+   "key": "h37",
+   "lvl": 2,
+   "text": "4.3 Bộ nhận diện dự án"
+  },
+  {
+   "key": "h38",
+   "lvl": 2,
+   "text": "4.4 Tiền sản xuất"
+  },
+  {
+   "key": "h39",
+   "lvl": 2,
+   "text": "4.5 Triển khai dự án"
+  },
+  {
+   "key": "h40",
+   "lvl": 1,
+   "text": "CHƯƠNG V. ĐÁNH GIÁ"
+  },
+  {
+   "key": "h41",
+   "lvl": 1,
+   "text": "5.1 Kết quả đạt được"
+  },
+  {
+   "key": "h42",
+   "lvl": 2,
+   "text": "5.2 Phân tích kết quả"
+  },
+  {
+   "key": "h43",
+   "lvl": 1,
+   "text": "CHƯƠNG VI. KẾT LUẬN"
+  },
+  {
+   "key": "h44",
+   "lvl": 1,
+   "text": "TÀI LIỆU THAM KHẢO"
+  },
+  {
+   "key": "h45",
+   "lvl": 1,
+   "text": "PHỤ LỤC"
+  },
+  {
+   "key": "h46",
+   "lvl": 2,
+   "text": "Phụ lục A. Bảng hỏi khảo sát “Khảo sát giới trẻ về bộ môn nghệ thuật Lân Sư Rồng”"
+  },
+  {
+   "key": "h47",
+   "lvl": 2,
+   "text": "Phụ lục B. Bộ hướng dẫn phỏng vấn sâu và bản gỡ băng phỏng vấn Ban chuyên môn FCOC"
+  },
+  {
+   "key": "h48",
+   "lvl": 2,
+   "text": "Phụ lục C. Đề án, văn bản phê duyệt và điều lệ “Thiên Linh Tranh Vũ” Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026"
+  },
+  {
+   "key": "h49",
+   "lvl": 2,
+   "text": "Phụ lục D. Hồ sơ tài trợ, báo cáo quá trình xin tài trợ và hợp đồng tài trợ"
+  },
+  {
+   "key": "h50",
+   "lvl": 2,
+   "text": "Phụ lục E. Thông cáo báo chí và kế hoạch làm việc với đối tác truyền thông"
+  },
+  {
+   "key": "h51",
+   "lvl": 2,
+   "text": "Phụ lục F. Kịch bản MC"
+  },
+  {
+   "key": "h52",
+   "lvl": 2,
+   "text": "Phụ lục G. Checklist địa điểm và thiết bị"
+  },
+  {
+   "key": "h53",
+   "lvl": 2,
+   "text": "Phụ lục H. Callsheet và kịch bản sản xuất"
+  },
+  {
+   "key": "h54",
+   "lvl": 2,
+   "text": "Phụ lục I. Lịch đăng bài chi tiết từng kênh (content calendar)"
+  },
+  {
+   "key": "h55",
+   "lvl": 2,
+   "text": "Phụ lục J. Sản phẩm truyền thông"
+  },
+  {
+   "key": "h56",
+   "lvl": 2,
+   "text": "Phụ lục K. Tuyên bố sử dụng AI và Nhật ký sử dụng AI (AI Use Log)"
+  }
+ ],
+ "caps": [
+  {
+   "key": "c0",
+   "kind": "Hình",
+   "old": "1",
+   "new": "1.1",
+   "text": "Hình 1.1. Giải Nam Sư Quốc tế – Tranh Cúp Liên đoàn Lân Sư Rồng TP.HCM"
+  },
+  {
+   "key": "c1",
+   "kind": "Bảng",
+   "old": "2",
+   "new": "1.1",
+   "text": "Bảng 1.1. Vai trò và nhiệm vụ của các thành viên nhóm"
+  },
+  {
+   "key": "c2",
+   "kind": "Hình",
+   "old": "2",
+   "new": "2.1",
+   "text": "Hình 2.1. Quá trình phát triển và sự đổi mới của nghệ thuật Lân Sư Rồng"
+  },
+  {
+   "key": "c3",
+   "kind": "Bảng",
+   "old": "4",
+   "new": "2.1",
+   "text": "Bảng 2.1. Các dự án tham khảo trên thế giới"
+  },
+  {
+   "key": "c4",
+   "kind": "Bảng",
+   "old": "5",
+   "new": "2.2",
+   "text": "Bảng 2.2. Các dự án tham khảo tại Việt Nam"
+  },
+  {
+   "key": "c5",
+   "kind": "Bảng",
+   "old": "6",
+   "new": "2.3",
+   "text": "Bảng 2.3. Dự án tham khảo trong hệ thống Trường Đại học FPT"
+  },
+  {
+   "key": "c6",
+   "kind": "Bảng",
+   "old": "7",
+   "new": "2.4",
+   "text": "Bảng 2.4. Mã hóa kết quả phỏng vấn sâu Ban chuyên môn FCOC theo nhóm chủ đề"
+  },
+  {
+   "key": "c7",
+   "kind": "Hình",
+   "old": "3",
+   "new": "2.2",
+   "text": "Hình 2.2. Câu 1 – Nhóm độ tuổi của người trả lời"
+  },
+  {
+   "key": "c8",
+   "kind": "Hình",
+   "old": "4",
+   "new": "2.3",
+   "text": "Hình 2.3. Câu 2 – Nghề nghiệp hiện tại"
+  },
+  {
+   "key": "c9",
+   "kind": "Hình",
+   "old": "5",
+   "new": "2.4",
+   "text": "Hình 2.4. Câu 3 – Nền tảng mạng xã hội sử dụng nhiều nhất"
+  },
+  {
+   "key": "c10",
+   "kind": "Hình",
+   "old": "6",
+   "new": "2.5",
+   "text": "Hình 2.5. Câu 4 – Kênh tiếp cận nội dung giải trí, văn hóa"
+  },
+  {
+   "key": "c11",
+   "kind": "Hình",
+   "old": "7",
+   "new": "2.6",
+   "text": "Hình 2.6. Câu 5 – Liên tưởng khi nhắc đến Lân Sư Rồng"
+  },
+  {
+   "key": "c12",
+   "kind": "Hình",
+   "old": "8",
+   "new": "2.7",
+   "text": "Hình 2.7. Câu 6 – Kinh nghiệm xem biểu diễn Lân Sư Rồng"
+  },
+  {
+   "key": "c13",
+   "kind": "Hình",
+   "old": "9",
+   "new": "2.8",
+   "text": "Hình 2.8. Câu 7 – Mức độ quan tâm của giới trẻ đối với Lân Sư Rồng"
+  },
+  {
+   "key": "c14",
+   "kind": "Hình",
+   "old": "10",
+   "new": "2.9",
+   "text": "Hình 2.9. Câu 8 – Lý do Lân Sư Rồng chưa gần gũi với giới trẻ"
+  },
+  {
+   "key": "c15",
+   "kind": "Hình",
+   "old": "11",
+   "new": "2.10",
+   "text": "Hình 2.10. Câu 9 – Hình ảnh phù hợp nhất với Lân Sư Rồng"
+  },
+  {
+   "key": "c16",
+   "kind": "Hình",
+   "old": "12",
+   "new": "2.11",
+   "text": "Hình 2.11. Câu 10 – Dạng nội dung người trả lời hứng thú nhất"
+  },
+  {
+   "key": "c17",
+   "kind": "Hình",
+   "old": "13",
+   "new": "2.12",
+   "text": "Hình 2.12. Câu 11 – Màu sắc mong muốn của một dự án truyền thông về Lân Sư Rồng"
+  },
+  {
+   "key": "c18",
+   "kind": "Hình",
+   "old": "14",
+   "new": "2.13",
+   "text": "Hình 2.13. Câu 12 – Mức độ hứng thú với workshop làm đầu lân"
+  },
+  {
+   "key": "c19",
+   "kind": "Hình",
+   "old": "15",
+   "new": "2.14",
+   "text": "Hình 2.14. Câu 13 – Mức độ sẵn sàng tham gia giải đấu, sự kiện Lân Sư Rồng"
+  },
+  {
+   "key": "c20",
+   "kind": "Hình",
+   "old": "16",
+   "new": "2.15",
+   "text": "Hình 2.15. Câu 14 – Đánh giá ý tưởng kết hợp Lân Sư Rồng với concert, game AR, TikTok filter, comic"
+  },
+  {
+   "key": "c21",
+   "kind": "Hình",
+   "old": "17",
+   "new": "2.16",
+   "text": "Hình 2.16. Câu 18 – Nhận định về văn hóa truyền thống hiện nay"
+  },
+  {
+   "key": "c22",
+   "kind": "Hình",
+   "old": "18",
+   "new": "2.17",
+   "text": "Hình 2.17. Câu 19 – Yếu tố giúp kết nối với văn hóa truyền thống"
+  },
+  {
+   "key": "c23",
+   "kind": "Hình",
+   "old": "19",
+   "new": "2.18",
+   "text": "Hình 2.18. Câu 20 – Mô tả Lân Sư Rồng bằng ba từ (câu hỏi mở)"
+  },
+  {
+   "key": "c24",
+   "kind": "Hình",
+   "old": "20",
+   "new": "2.19",
+   "text": "Hình 2.19. Câu 21 – Mong muốn đối với một dự án truyền thông về Lân Sư Rồng (câu hỏi mở)"
+  },
+  {
+   "key": "c25",
+   "kind": "Hình",
+   "old": "21",
+   "new": "2.20",
+   "text": "Hình 2.20. Câu 22 – Cách để Lân Sư Rồng gần gũi hơn với thế hệ trẻ (câu hỏi mở)"
+  },
+  {
+   "key": "c26",
+   "kind": "Bảng",
+   "old": "8",
+   "new": "2.5",
+   "text": "Bảng 2.5. Kết quả khảo sát định lượng theo nhóm câu hỏi"
+  },
+  {
+   "key": "c27",
+   "kind": "Bảng",
+   "old": "9",
+   "new": "2.6",
+   "text": "Bảng 2.6. Phân tích đối tượng mục tiêu chính"
+  },
+  {
+   "key": "c28",
+   "kind": "Bảng",
+   "old": "10",
+   "new": "2.7",
+   "text": "Bảng 2.7. Phân tích đối tượng thứ cấp"
+  },
+  {
+   "key": "c29",
+   "kind": "Bảng",
+   "old": "11",
+   "new": "2.8",
+   "text": "Bảng 2.8. Phát hiện chính theo mô hình PAS"
+  },
+  {
+   "key": "c30",
+   "kind": "Bảng",
+   "old": "9",
+   "new": "3.1",
+   "text": "Bảng 3.1. Tổng quan kế hoạch tổng thể chiến dịch “Tam Linh Vũ Khúc”"
+  },
+  {
+   "key": "c31",
+   "kind": "Bảng",
+   "old": "10",
+   "new": "3.2",
+   "text": "Bảng 3.2. Mục tiêu định lượng của chiến dịch"
+  },
+  {
+   "key": "c32",
+   "kind": "Bảng",
+   "old": "11",
+   "new": "3.3",
+   "text": "Bảng 3.3. Hệ thống kênh truyền thông tích hợp của chiến dịch"
+  },
+  {
+   "key": "c33",
+   "kind": "Bảng",
+   "old": "13",
+   "new": "3.4",
+   "text": "Bảng 3.4. Vai trò chiến lược của từng giai đoạn nội dung theo mô hình AIDA"
+  },
+  {
+   "key": "c34",
+   "kind": "Bảng",
+   "old": "14",
+   "new": "3.5",
+   "text": "Bảng 3.5. Các phương thức nội dung xuyên suốt chiến dịch"
+  },
+  {
+   "key": "c35",
+   "kind": "Bảng",
+   "old": "26",
+   "new": "3.6",
+   "text": "Bảng 3.6. Vai trò của các kênh lan tỏa và đồng hành"
+  },
+  {
+   "key": "c36",
+   "kind": "Bảng",
+   "old": "27",
+   "new": "3.7",
+   "text": "Bảng 3.7. Kế hoạch UGC"
+  },
+  {
+   "key": "c37",
+   "kind": "Bảng",
+   "old": "30",
+   "new": "3.8",
+   "text": "Bảng 3.8. Trụ cột nội dung và mục tiêu chiến thuật theo giai đoạn"
+  },
+  {
+   "key": "c38",
+   "kind": "Bảng",
+   "old": "31",
+   "new": "3.9",
+   "text": "Bảng 3.9. Hướng dẫn người dẫn video (VJ Guidelines)"
+  },
+  {
+   "key": "c39",
+   "kind": "Bảng",
+   "old": "32",
+   "new": "3.10",
+   "text": "Bảng 3.10. Chiến thuật kết nối hai chiều online – offline"
+  },
+  {
+   "key": "c40",
+   "kind": "Bảng",
+   "old": "33",
+   "new": "3.11",
+   "text": "Bảng 3.11. Định dạng video của dự án"
+  },
+  {
+   "key": "c41",
+   "kind": "Bảng",
+   "old": "34",
+   "new": "3.12",
+   "text": "Bảng 3.12. Tiến độ tổng thể và các mốc chính của chiến dịch"
+  },
+  {
+   "key": "c42",
+   "kind": "Bảng",
+   "old": "35",
+   "new": "3.13",
+   "text": "Bảng 3.13. Kế hoạch sản xuất chuỗi “Tam Linh Khí Fact”"
+  },
+  {
+   "key": "c43",
+   "kind": "Bảng",
+   "old": "36",
+   "new": "3.14",
+   "text": "Bảng 3.14. Tổng quan cuộc thi “Tam Linh Khắc Họa”"
+  },
+  {
+   "key": "c44",
+   "kind": "Bảng",
+   "old": "39",
+   "new": "3.15",
+   "text": "Bảng 3.15. Kế hoạch sản xuất phim tài liệu “Tam Linh Bách Luyện”"
+  },
+  {
+   "key": "c45",
+   "kind": "Bảng",
+   "old": "40",
+   "new": "3.16",
+   "text": "Bảng 3.16. Tổng quan “Thiên Linh Tranh Vũ” Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026"
+  },
+  {
+   "key": "c46",
+   "kind": "Bảng",
+   "old": "44",
+   "new": "3.17",
+   "text": "Bảng 3.17. Cơ cấu ngân sách dự kiến của dự án"
+  },
+  {
+   "key": "c47",
+   "kind": "Bảng",
+   "old": "51",
+   "new": "3.18",
+   "text": "Bảng 3.18. Phân bổ nhà tài trợ và đối tác theo hoạt động"
+  },
+  {
+   "key": "c48",
+   "kind": "Bảng",
+   "old": "52",
+   "new": "3.19",
+   "text": "Bảng 3.19. Danh sách đơn vị, cá nhân đồng hành và vai trò trong dự án"
+  },
+  {
+   "key": "c49",
+   "kind": "Bảng",
+   "old": "53",
+   "new": "3.20",
+   "text": "Bảng 3.20. Quản lý rủi ro và phương án xử lý “Thiên Linh Tranh Vũ” Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026"
+  },
+  {
+   "key": "c50",
+   "kind": "Bảng",
+   "old": "54",
+   "new": "3.21",
+   "text": "Bảng 3.21. Quản lý rủi ro hoạt động hỗ trợ"
+  },
+  {
+   "key": "c51",
+   "kind": "Bảng",
+   "old": "55",
+   "new": "3.22",
+   "text": "Bảng 3.22. Quản lý rủi ro cuộc thi “Tam Linh Khắc Họa”"
+  },
+  {
+   "key": "c52",
+   "kind": "Bảng",
+   "old": "56",
+   "new": "3.23",
+   "text": "Bảng 3.23. Quản lý rủi ro fanpage “Tam Linh Vũ Khúc”"
+  },
+  {
+   "key": "c53",
+   "kind": "Bảng",
+   "old": "57",
+   "new": "3.24",
+   "text": "Bảng 3.24. Quản lý rủi ro TikTok “Tam Linh Vũ Khúc”"
+  },
+  {
+   "key": "c54",
+   "kind": "Bảng",
+   "old": "58",
+   "new": "3.25",
+   "text": "Bảng 3.25. Tổng hợp rủi ro chính của dự án và kết quả xử lý"
+  },
+  {
+   "key": "c55",
+   "kind": "Bảng",
+   "old": "49",
+   "new": "4.1",
+   "text": "Bảng 4.1. Tiến độ triển khai thực tế các hoạt động của dự án"
+  },
+  {
+   "key": "c56",
+   "kind": "Bảng",
+   "old": "50",
+   "new": "4.2",
+   "text": "Bảng 4.2. Bảng màu sử dụng trong sản xuất ấn phẩm"
+  },
+  {
+   "key": "c57",
+   "kind": "Hình",
+   "old": "19",
+   "new": "4.1",
+   "text": "Hình 4.1. Logo Tam Linh Vũ Khúc"
+  },
+  {
+   "key": "c58",
+   "kind": "Hình",
+   "old": "20",
+   "new": "4.2",
+   "text": "Hình 4.2. Typography Tam Linh Khắc Họa"
+  },
+  {
+   "key": "c59",
+   "kind": "Hình",
+   "old": "21",
+   "new": "4.3",
+   "text": "Hình 4.3. Typography Tam Linh Bách Luyện"
+  },
+  {
+   "key": "c60",
+   "kind": "Hình",
+   "old": "22",
+   "new": "4.4",
+   "text": "Hình 4.4. Avatar fanpage Tam Linh Vũ Khúc"
+  },
+  {
+   "key": "c61",
+   "kind": "Hình",
+   "old": "23",
+   "new": "4.5",
+   "text": "Hình 4.5. Frame avatar Tam Linh Vũ Khúc"
+  },
+  {
+   "key": "c62",
+   "kind": "Hình",
+   "old": "24",
+   "new": "4.6",
+   "text": "Hình 4.6. Frame avatar “Thiên Linh Tranh Vũ” Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026"
+  },
+  {
+   "key": "c63",
+   "kind": "Hình",
+   "old": "25",
+   "new": "4.7",
+   "text": "Hình 4.7. Key Visual bản dọc"
+  },
+  {
+   "key": "c64",
+   "kind": "Hình",
+   "old": "26",
+   "new": "4.8",
+   "text": "Hình 4.8. Key Visual bản ngang"
+  },
+  {
+   "key": "c65",
+   "kind": "Hình",
+   "old": "27",
+   "new": "4.9",
+   "text": "Hình 4.9. Key Visual “Thiên Linh Tranh Vũ” Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026"
+  },
+  {
+   "key": "c66",
+   "kind": "Hình",
+   "old": "28",
+   "new": "4.10",
+   "text": "Hình 4.10. Key Visual bản ngang “Thiên Linh Tranh Vũ” Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026"
+  },
+  {
+   "key": "c67",
+   "kind": "Hình",
+   "old": "29",
+   "new": "4.11",
+   "text": "Hình 4.11. Backdrop sân khấu “Thiên Linh Tranh Vũ” Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026"
+  },
+  {
+   "key": "c68",
+   "kind": "Hình",
+   "old": "30",
+   "new": "4.12",
+   "text": "Hình 4.12. Backdrop check-in tại giải"
+  },
+  {
+   "key": "c69",
+   "kind": "Hình",
+   "old": "31",
+   "new": "4.13",
+   "text": "Hình 4.13. Màn TV sử dụng tại giải"
+  },
+  {
+   "key": "c70",
+   "kind": "Hình",
+   "old": "32",
+   "new": "4.14",
+   "text": "Hình 4.14. Cờ lưu niệm"
+  },
+  {
+   "key": "c71",
+   "kind": "Hình",
+   "old": "33",
+   "new": "4.15",
+   "text": "Hình 4.15. Cờ giải thưởng"
+  },
+  {
+   "key": "c72",
+   "kind": "Hình",
+   "old": "34",
+   "new": "4.16",
+   "text": "Hình 4.16. Cúp"
+  },
+  {
+   "key": "c73",
+   "kind": "Hình",
+   "old": "35",
+   "new": "4.17",
+   "text": "Hình 4.17. Huy chương"
+  },
+  {
+   "key": "c74",
+   "kind": "Hình",
+   "old": "36",
+   "new": "4.18",
+   "text": "Hình 4.18. Dây huy chương"
+  },
+  {
+   "key": "c75",
+   "kind": "Hình",
+   "old": "37",
+   "new": "4.19",
+   "text": "Hình 4.19. Certificate"
+  },
+  {
+   "key": "c76",
+   "kind": "Hình",
+   "old": "38",
+   "new": "4.20",
+   "text": "Hình 4.20. Bảng tên đội"
+  },
+  {
+   "key": "c77",
+   "kind": "Hình",
+   "old": "39",
+   "new": "4.21",
+   "text": "Hình 4.21. Thẻ tên (nametag) đại biểu"
+  },
+  {
+   "key": "c78",
+   "kind": "Hình",
+   "old": "40",
+   "new": "4.22",
+   "text": "Hình 4.22. Cờ Tam Linh Kỳ Nguyện mặt trước"
+  },
+  {
+   "key": "c79",
+   "kind": "Hình",
+   "old": "41",
+   "new": "4.23",
+   "text": "Hình 4.23. Cờ Tam Linh Kỳ Nguyện mặt sau"
+  },
+  {
+   "key": "c80",
+   "kind": "Bảng",
+   "old": "56",
+   "new": "4.3",
+   "text": "Bảng 4.3. Danh sách đầu việc booth Tam Linh Kỳ Nguyện"
+  },
+  {
+   "key": "c81",
+   "kind": "Bảng",
+   "old": "57",
+   "new": "4.4",
+   "text": "Bảng 4.4. Phân công nhân sự booth Tam Linh Kỳ Nguyện"
+  },
+  {
+   "key": "c82",
+   "kind": "Bảng",
+   "old": "51",
+   "new": "4.5",
+   "text": "Bảng 4.5. Danh sách đầu việc “Thiên Linh Tranh Vũ” Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026"
+  },
+  {
+   "key": "c83",
+   "kind": "Bảng",
+   "old": "52",
+   "new": "4.6",
+   "text": "Bảng 4.6. Phân công nhân sự “Thiên Linh Tranh Vũ” Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026"
+  },
+  {
+   "key": "c84",
+   "kind": "Hình",
+   "old": "48",
+   "new": "4.24",
+   "text": "Hình 4.24. Các bài đợt đầu của chuỗi \"Tam Linh Khí Fact\" trên kênh TikTok"
+  },
+  {
+   "key": "c85",
+   "kind": "Hình",
+   "old": "49",
+   "new": "4.25",
+   "text": "Hình 4.25. Các video được ghim trên kênh TikTok, gồm hai tập của chuỗi \"Tam Linh Khí Fact\""
+  },
+  {
+   "key": "c86",
+   "kind": "Bảng",
+   "old": "68",
+   "new": "4.7",
+   "text": "Bảng 4.7. Danh sách đầu việc chuỗi “Tam Linh Khí Fact”"
+  },
+  {
+   "key": "c87",
+   "kind": "Bảng",
+   "old": "69",
+   "new": "4.8",
+   "text": "Bảng 4.8. Phân công nhân sự chuỗi “Tam Linh Khí Fact”"
+  },
+  {
+   "key": "c88",
+   "kind": "Bảng",
+   "old": "37",
+   "new": "4.9",
+   "text": "Bảng 4.9. Tổng quan cuộc thi “Tam Linh Khắc Họa”"
+  },
+  {
+   "key": "c89",
+   "kind": "Bảng",
+   "old": "38",
+   "new": "4.10",
+   "text": "Bảng 4.10. Thể lệ cuộc thi “Tam Linh Khắc Họa”"
+  },
+  {
+   "key": "c90",
+   "kind": "Bảng",
+   "old": "39",
+   "new": "4.11",
+   "text": "Bảng 4.11. Kế hoạch triển khai cuộc thi “Tam Linh Khắc Họa”"
+  },
+  {
+   "key": "c91",
+   "kind": "Bảng",
+   "old": "40",
+   "new": "4.12",
+   "text": "Bảng 4.12. Quản lý rủi ro cuộc thi “Tam Linh Khắc Họa”"
+  },
+  {
+   "key": "c92",
+   "kind": "Hình",
+   "old": "42",
+   "new": "4.26",
+   "text": "Hình 4.26. Một số cảnh trong phim tài liệu \"Tam Linh Bách Luyện\""
+  },
+  {
+   "key": "c93",
+   "kind": "Hình",
+   "old": "43",
+   "new": "4.27",
+   "text": "Hình 4.27. Hậu trường buổi quay tại sân tập Đoàn Lân Sư Rồng Tứ Kỳ – Hà Nội (20/10/2026)"
+  },
+  {
+   "key": "c94",
+   "kind": "Hình",
+   "old": "44",
+   "new": "4.28",
+   "text": "Hình 4.28. Poster dọc phim tài liệu \"Tam Linh Bách Luyện\""
+  },
+  {
+   "key": "c95",
+   "kind": "Hình",
+   "old": "45",
+   "new": "4.29",
+   "text": "Hình 4.29. Thumbnail phim tài liệu \"Tam Linh Bách Luyện\""
+  },
+  {
+   "key": "c96",
+   "kind": "Bảng",
+   "old": "62",
+   "new": "4.13",
+   "text": "Bảng 4.13. Danh sách đầu việc phim tài liệu “Tam Linh Bách Luyện”"
+  },
+  {
+   "key": "c97",
+   "kind": "Bảng",
+   "old": "63",
+   "new": "4.14",
+   "text": "Bảng 4.14. Phân công nhân sự phim tài liệu “Tam Linh Bách Luyện”"
+  },
+  {
+   "key": "c98",
+   "kind": "Bảng",
+   "old": "70",
+   "new": "4.15",
+   "text": "Bảng 4.15. Danh sách đầu việc nội dung do người dùng tạo (UGC)"
+  },
+  {
+   "key": "c99",
+   "kind": "Bảng",
+   "old": "71",
+   "new": "4.16",
+   "text": "Bảng 4.16. Danh sách đầu việc truyền miệng (WOM)"
+  },
+  {
+   "key": "c100",
+   "kind": "Bảng",
+   "old": "72",
+   "new": "4.17",
+   "text": "Bảng 4.17. Danh sách đầu việc người có ảnh hưởng (KOLs)"
+  },
+  {
+   "key": "c101",
+   "kind": "Bảng",
+   "old": "73",
+   "new": "4.18",
+   "text": "Bảng 4.18. Danh sách đầu việc truyền thông lan truyền (Earned Media)"
+  },
+  {
+   "key": "c102",
+   "kind": "Bảng",
+   "old": "5.x",
+   "new": "4.19",
+   "text": "Bảng 4.19. Lịch trình chi tiết hoạt động tại Booth \"Tam Linh Kỳ Nguyện\""
+  },
+  {
+   "key": "c103",
+   "kind": "Bảng",
+   "old": "5.x",
+   "new": "4.20",
+   "text": "Bảng 4.20."
+  },
+  {
+   "key": "c104",
+   "kind": "Hình",
+   "old": "50",
+   "new": "4.30",
+   "text": "Hình 4.30. Ảnh chụp kết thúc giải đấu"
+  },
+  {
+   "key": "c105",
+   "kind": "Bảng",
+   "old": "74",
+   "new": "4.21",
+   "text": "Bảng 4.21. Agenda ngày thi đấu “Thiên Linh Tranh Vũ” Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026"
+  },
+  {
+   "key": "c106",
+   "kind": "Hình",
+   "old": "51",
+   "new": "4.31",
+   "text": "Hình 4.31. Poster “Thiên Linh Tranh Vũ” Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026"
+  },
+  {
+   "key": "c107",
+   "kind": "Hình",
+   "old": "52",
+   "new": "4.32",
+   "text": "Hình 4.32. Không gian tổ chức tại tòa Omega Hub, Trường Đại học FPT Hà Nội trong ngày thi đấu"
+  },
+  {
+   "key": "c108",
+   "kind": "Hình",
+   "old": "53",
+   "new": "4.33",
+   "text": "Hình 4.33. Khoảnh khắc check-in, giao lưu và không khí khán đài tại giải"
+  },
+  {
+   "key": "c109",
+   "kind": "Bảng",
+   "old": "75",
+   "new": "4.22",
+   "text": "Bảng 4.22. Lịch trình truyền thông (communication timeline) cho “Thiên Linh Tranh Vũ” Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026"
+  },
+  {
+   "key": "c110",
+   "kind": "Hình",
+   "old": "54",
+   "new": "4.34",
+   "text": "Hình 4.34. Một số hình ảnh nổi bật tại giải"
+  },
+  {
+   "key": "c111",
+   "kind": "Bảng",
+   "old": "76",
+   "new": "4.23",
+   "text": "Bảng 4.23. Các rủi ro phát sinh tại “Thiên Linh Tranh Vũ” Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026"
+  },
+  {
+   "key": "c112",
+   "kind": "Bảng",
+   "old": "79",
+   "new": "4.24",
+   "text": "Bảng 4.24. Các bài đăng của chuỗi “Tam Linh Khí Fact”"
+  },
+  {
+   "key": "c113",
+   "kind": "Bảng",
+   "old": "80",
+   "new": "4.25",
+   "text": "Bảng 4.25. Lịch trình truyền thông chuỗi “Tam Linh Khí Fact”"
+  },
+  {
+   "key": "c114",
+   "kind": "Bảng",
+   "old": "81",
+   "new": "4.26",
+   "text": "Bảng 4.26. Các bài đăng của cuộc thi “Tam Linh Khắc Họa”"
+  },
+  {
+   "key": "c115",
+   "kind": "Bảng",
+   "old": "82",
+   "new": "4.27",
+   "text": "Bảng 4.27. Tiến trình cuộc thi “Tam Linh Khắc Họa”: kế hoạch và thực tế"
+  },
+  {
+   "key": "c116",
+   "kind": "Bảng",
+   "old": "83",
+   "new": "4.28",
+   "text": "Bảng 4.28. Điều chỉnh thực tế trong quá trình triển khai cuộc thi “Tam Linh Khắc Họa”"
+  },
+  {
+   "key": "c117",
+   "kind": "Bảng",
+   "old": "84",
+   "new": "4.29",
+   "text": "Bảng 4.29. Rủi ro thực tế và cách xử lý của cuộc thi “Tam Linh Khắc Họa”"
+  },
+  {
+   "key": "c118",
+   "kind": "Bảng",
+   "old": "81",
+   "new": "4.30",
+   "text": "Bảng 4.30. Mạch truyện và nhân vật trọng tâm trong phim tài liệu “Tam Linh Bách Luyện”"
+  },
+  {
+   "key": "c119",
+   "kind": "Bảng",
+   "old": "82",
+   "new": "4.31",
+   "text": "Bảng 4.31. Lịch trình truyền thông phim tài liệu “Tam Linh Bách Luyện”"
+  },
+  {
+   "key": "c120",
+   "kind": "Hình",
+   "old": "56",
+   "new": "4.35",
+   "text": "Hình 4.35. Thư mời các đoàn đăng trên TikTok"
+  },
+  {
+   "key": "c121",
+   "kind": "Hình",
+   "old": "57",
+   "new": "4.36",
+   "text": "Hình 4.36. Video do khán giả và vận động viên đăng trên TikTok tại giải"
+  },
+  {
+   "key": "c122",
+   "kind": "Hình",
+   "old": "58",
+   "new": "4.37",
+   "text": "Hình 4.37. Lượt sử dụng, đăng lại nội dung từ các đoàn Lân Sư Rồng"
+  },
+  {
+   "key": "c123",
+   "kind": "Hình",
+   "old": "59",
+   "new": "4.38",
+   "text": "Hình 4.38. Truyền miệng cá nhân (Personal WOM)"
+  },
+  {
+   "key": "c124",
+   "kind": "Hình",
+   "old": "60",
+   "new": "4.39",
+   "text": "Hình 4.39. Truyền miệng hội nhóm trực tuyến (Online Group WOM)"
+  },
+  {
+   "key": "c125",
+   "kind": "Hình",
+   "old": "61",
+   "new": "4.40",
+   "text": "Hình 4.40. Truyền miệng trực tiếp (Offline WOM)"
+  },
+  {
+   "key": "c126",
+   "kind": "Bảng",
+   "old": "83",
+   "new": "4.32",
+   "text": "Bảng 4.32. Tổng kết thành tích và dấu ấn nổi bật theo kênh, hoạt động"
+  },
+  {
+   "key": "c127",
+   "kind": "Bảng",
+   "old": "84",
+   "new": "4.33",
+   "text": "Bảng 4.33. Chi phí tổ chức “Thiên Linh Tranh Vũ” Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026"
+  },
+  {
+   "key": "c128",
+   "kind": "Bảng",
+   "old": "85",
+   "new": "4.34",
+   "text": "Bảng 4.34. Chi phí vận hành hai kênh truyền thông trực tuyến"
+  },
+  {
+   "key": "c129",
+   "kind": "Bảng",
+   "old": "86",
+   "new": "4.35",
+   "text": "Bảng 4.35. Chi phí triển khai chuỗi “Tam Linh Khí Fact”"
+  },
+  {
+   "key": "c130",
+   "kind": "Bảng",
+   "old": "87",
+   "new": "4.36",
+   "text": "Bảng 4.36. Chi phí triển khai phim tài liệu “Tam Linh Bách Luyện”"
+  },
+  {
+   "key": "c131",
+   "kind": "Bảng",
+   "old": "88",
+   "new": "4.37",
+   "text": "Bảng 4.37. Tổng chi phí toàn dự án Tam Linh Vũ Khúc"
+  },
+  {
+   "key": "c132",
+   "kind": "Hình",
+   "old": "5.1",
+   "new": "5.1",
+   "text": "Hình 5.1. Tổng quan số liệu fanpage Tam Linh Vũ Khúc trên Meta Business Suite (19/09 – 07/12/2026)"
+  },
+  {
+   "key": "c133",
+   "kind": "Bảng",
+   "old": "5.1",
+   "new": "5.1",
+   "text": "Bảng 5.1. Kết quả fanpage Facebook \"Tam Linh Vũ Khúc\""
+  },
+  {
+   "key": "c134",
+   "kind": "Hình",
+   "old": "5.2",
+   "new": "5.2",
+   "text": "Hình 5.2. Tổng quan số liệu kênh TikTok Tam Linh Vũ Khúc trên TikTok Studio"
+  },
+  {
+   "key": "c135",
+   "kind": "Hình",
+   "old": "5.3",
+   "new": "5.3",
+   "text": "Hình 5.3. Các video có lượt xem cao nhất trên kênh TikTok Tam Linh Vũ Khúc"
+  },
+  {
+   "key": "c136",
+   "kind": "Bảng",
+   "old": "5.2",
+   "new": "5.2",
+   "text": "Bảng 5.2. Kết quả kênh TikTok \"Tam Linh Vũ Khúc\""
+  },
+  {
+   "key": "c137",
+   "kind": "Hình",
+   "old": "5.4",
+   "new": "5.4",
+   "text": "Hình 5.4. Số liệu hai video \"Đầu Lân hay đuôi Lân\" và \"Ai điều khiển linh hồn của Lân\" trên TikTok Studio"
+  },
+  {
+   "key": "c138",
+   "kind": "Bảng",
+   "old": "5.3",
+   "new": "5.3",
+   "text": "Bảng 5.3. Kết quả chuỗi video \"Tam Linh Khí Fact\""
+  },
+  {
+   "key": "c139",
+   "kind": "Hình",
+   "old": "5.5",
+   "new": "5.5",
+   "text": "Hình 5.5. Số liệu bài công bố Ban giám khảo cuộc thi Tam Linh Khắc Họa (15/10/2026)"
+  },
+  {
+   "key": "c140",
+   "kind": "Hình",
+   "old": "5.6",
+   "new": "5.6",
+   "text": "Hình 5.6. Booth Tam Linh Kỳ Nguyện tại sảnh Alpha (26/10) và sảnh Delta (27/10/2026)"
+  },
+  {
+   "key": "c141",
+   "kind": "Hình",
+   "old": "5.7",
+   "new": "5.7",
+   "text": "Hình 5.7. Cờ Tam Linh Kỳ Nguyện được trao cho các đoàn tại lễ khai mạc giải (22/11/2026)"
+  },
+  {
+   "key": "c142",
+   "kind": "Bảng",
+   "old": "5.4",
+   "new": "5.4",
+   "text": "Bảng 5.4. Kết quả \"Tam Linh Khắc Họa\" và \"Tam Linh Kỳ Nguyện\""
+  },
+  {
+   "key": "c143",
+   "kind": "Hình",
+   "old": "5.8",
+   "new": "5.8",
+   "text": "Hình 5.8. Số liệu bài công chiếu phim tài liệu Tam Linh Bách Luyện trên Meta Business Suite (04/11/2026)"
+  },
+  {
+   "key": "c144",
+   "kind": "Bảng",
+   "old": "5.5",
+   "new": "5.5",
+   "text": "Bảng 5.5. Kết quả phim tài liệu \"Tam Linh Bách Luyện\""
+  },
+  {
+   "key": "c145",
+   "kind": "Hình",
+   "old": "5.9",
+   "new": "5.9",
+   "text": "Hình 5.9. Toàn cảnh sàn đấu Omega Hub ngày thi đấu 22/11/2026"
+  },
+  {
+   "key": "c146",
+   "kind": "Hình",
+   "old": "5.10",
+   "new": "5.10",
+   "text": "Hình 5.10. Số liệu bài kick-off giải (09/11) và bài công bố kết quả nội dung Lân Địa Bửu (23/11/2026)"
+  },
+  {
+   "key": "c147",
+   "kind": "Bảng",
+   "old": "5.6",
+   "new": "5.6",
+   "text": "Bảng 5.6. Kết quả “Thiên Linh Tranh Vũ” Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026"
+  },
+  {
+   "key": "c148",
+   "kind": "Bảng",
+   "old": "5.7",
+   "new": "5.7",
+   "text": "Bảng 5.7. Số liệu Facebook của “Thiên Linh Tranh Vũ” Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026 theo từng chặng"
+  },
+  {
+   "key": "c149",
+   "kind": "Hình",
+   "old": "5.11",
+   "new": "5.11",
+   "text": "Hình 5.11. Video các đoàn tự giới thiệu và ảnh ghép \"Khi hùng âm Tam Linh vang dội\" do các đoàn đăng trên TikTok"
+  },
+  {
+   "key": "c150",
+   "kind": "Hình",
+   "old": "5.12",
+   "new": "5.12",
+   "text": "Hình 5.12. Bài đăng của đại sứ truyền thông và đơn vị bảo trợ truyền thông"
+  },
+  {
+   "key": "c151",
+   "kind": "Bảng",
+   "old": "5.8",
+   "new": "5.8",
+   "text": "Bảng 5.8. Kết quả UGC, WOM, KOL và Earned Media"
+  },
+  {
+   "key": "c152",
+   "kind": "Bảng",
+   "old": "5.9",
+   "new": "5.9",
+   "text": "Bảng 5.9. Kết quả tổng thể so với mục tiêu"
+  },
+  {
+   "key": "c153",
+   "kind": "Bảng",
+   "old": "5.10",
+   "new": "5.10",
+   "text": "Bảng 5.10. Góp ý của giảng viên hướng dẫn và kết quả tiếp thu"
+  },
+  {
+   "key": "c154",
+   "kind": "Hình",
+   "old": "5.13",
+   "new": "5.13",
+   "text": "Hình 5.13. Hội đồng trọng tài và cố vấn chuyên môn tại “Thiên Linh Tranh Vũ” Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026"
+  },
+  {
+   "key": "c155",
+   "kind": "Hình",
+   "old": "5.14",
+   "new": "5.14",
+   "text": "Hình 5.14. Phỏng vấn vận động viên FPTU Cóc Gia Đường Club trước thềm giải đấu"
+  },
+  {
+   "key": "c156",
+   "kind": "Hình",
+   "old": "5.15",
+   "new": "5.15",
+   "text": "Hình 5.15. Video tự giới thiệu của các đoàn tham gia “Thiên Linh Tranh Vũ” Giải Lân Sư Rồng Trường Đại học FPT Hà Nội Mở rộng Lần thứ I Năm 2026"
+  },
+  {
+   "key": "c157",
+   "kind": "Hình",
+   "old": "5.16",
+   "new": "5.16",
+   "text": "Hình 5.16. Sinh viên viết lời chúc tại booth Tam Linh Kỳ Nguyện"
+  },
+  {
+   "key": "c158",
+   "kind": "Hình",
+   "old": "5.17",
+   "new": "5.17",
+   "text": "Hình 5.17. Khán giả theo dõi trận đấu tại Omega Hub ngày 22/11/2026"
+  },
+  {
+   "key": "c159",
+   "kind": "Hình",
+   "old": "5.18",
+   "new": "5.18",
+   "text": "Hình 5.18. Một số bình luận của người xem trên fanpage và kênh TikTok Tam Linh Vũ Khúc"
+  },
+  {
+   "key": "c160",
+   "kind": "Hình",
+   "old": "5.19",
+   "new": "5.19",
+   "text": "Hình 5.19. Biểu đồ kết quả khảo sát nhận thức và mức độ đánh giá của khán giả sau chiến dịch (n = 164)"
+  },
+  {
+   "key": "c161",
+   "kind": "Bảng",
+   "old": "5.11",
+   "new": "5.11",
+   "text": "Bảng 5.11. Các chỉ báo phản hồi của khán giả"
+  },
+  {
+   "key": "c162",
+   "kind": "Bảng",
+   "old": "80",
+   "new": "5.12",
+   "text": "Bảng 5.12. Đối chiếu kết quả với mục tiêu SMART"
+  },
+  {
+   "key": "c163",
+   "kind": "Bảng",
+   "old": "5.12",
+   "new": "5.13",
+   "text": "Bảng 5.13. Tóm tắt tác động theo ba tầng"
+  },
+  {
+   "key": "c164",
+   "kind": "Hình",
+   "old": "5.19",
+   "new": "5.20",
+   "text": "Hình 5.20. Một số bình luận tích cực của người xem trên fanpage và kênh TikTok Tam Linh Vũ Khúc"
+  },
+  {
+   "key": "c165",
+   "kind": "Hình",
+   "old": "5.20",
+   "new": "5.21",
+   "text": "Hình 5.21. Sinh viên viết lời chúc tại booth Tam Linh Kỳ Nguyện và khán giả tại sàn đấu Omega Hub"
+  },
+  {
+   "key": "c166",
+   "kind": "Bảng",
+   "old": "5.13",
+   "new": "5.14",
+   "text": "Bảng 5.14. Các hành vi tham gia của công chúng"
+  }
+ ],
+ "unres": [
+  "Bảng 15 (chương 2, 0 ứng viên)",
+  "Bảng 29 (chương 3, 0 ứng viên)",
+  "Bảng 28 (chương 3, 0 ứng viên)",
+  "Bảng 12 (chương 4, 0 ứng viên)",
+  "Hình 46 (chương 4, 0 ứng viên)",
+  "Hình 46 (chương 4, 0 ứng viên)",
+  "Hình 47 (chương 4, 0 ứng viên)",
+  "Hình 47 (chương 4, 0 ứng viên)",
+  "Bảng 10 (chương None, 2 ứng viên)",
+  "Bảng 78 (chương None, 0 ứng viên)"
+ ],
+ "hits": {
+  "name": 49,
+  "label": 0,
+  "sens": 1,
+  "ch6": 1
+ }
+}
