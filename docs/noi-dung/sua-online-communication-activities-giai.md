@@ -10,4 +10,4 @@ Căn cứ:
 
 ## Bản sửa (chỉ thay gạch đầu dòng cuối)
 
-• Partner channels (media ambassadors, partners, supporters) – BEFORE: shared the kick-off; DURING and AFTER: the FCOC fanpage and the university's official channels posted in parallel with the project, the troupes reposted live updates, photos and their own performance clips (Figure 4.37), and the Faculty of Communication, FPT University shared the project's posts (Figure 5.11).
+• Partner channels (media ambassadors, partners, supporters) – BEFORE: shared the kick-off; DURING and AFTER: the FCOC fanpage and the university's official channels posted in parallel with the project, the troupes used and reposted the project’s content (Figure 4.37), and the Faculty of Communication, FPT University shared the project's posts (Figure 5.11).
